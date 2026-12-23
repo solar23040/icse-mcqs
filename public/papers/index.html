@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ICSE Class 10 (2027) — Compiled 80-Mark Papers &amp; Specimen Hub</title>
+  <meta name="description" content="Clean, printable ICSE Class 10 (2027) study website with compiled full-marks practice papers based on CISCE 2027 specimen papers and past 10 years' board exams for History &amp; Civics, English Language, English Literature, Geography, Economics, Hindi, and Physical Education." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Noto+Sans+Devanagari:wght@400;500;600;700&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;0,8..60,700;1,8..60,400&display=swap" rel="stylesheet" />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 36 36'%3E%3Crect width='36' height='36' rx='8' fill='%231b365d'/%3E%3Ctext x='18' y='25' text-anchor='middle' font-family='Georgia,serif' font-size='21' font-weight='700' fill='%23ffffff'%3EX%3C/text%3E%3C/svg%3E" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header" role="banner">
+    <div class="container header-inner">
+      <div class="brand">
+        <div class="brand-emblem" aria-hidden="true">X</div>
+        <div class="brand-text">
+          <h1>ICSE Class 10 · 2027 Papers</h1>
+          <p class="brand-sub">Compiled 80-mark &amp; 100-mark board-pattern papers with marking schemes</p>
+        </div>
+      </div>
+
+      <nav class="main-nav" aria-label="Primary navigation">
+        <a class="back-home-link" href="/">← MCQs</a>
+        <button id="nav-papers" class="nav-tab active" data-view="papers" type="button">Compiled Papers</button>
+        <button id="nav-archive" class="nav-tab" data-view="archive" type="button">2027 Specimen &amp; PYQs</button>
+        <button id="nav-rules" class="nav-tab" data-view="rules" type="button">Pattern &amp; Rules</button>
+      </nav>
+    </div>
+  </header>
+
+  <main id="app-main" class="container main-content" role="main">
+    <!-- View 1: Compiled Papers -->
+    <section id="view-papers" class="view active" aria-label="Compiled Exam Papers">
+      <div class="subject-strip" role="tablist" aria-label="Subjects">
+        <button id="subj-history" class="subject-btn active" role="tab" aria-selected="true" data-subject="history" type="button">
+          <span class="subj-title">History &amp; Civics</span>
+          <span class="subj-meta">80 marks · 2 hrs</span>
+        </button>
+        <button id="subj-english-lang" class="subject-btn" role="tab" aria-selected="false" data-subject="english-lang" type="button">
+          <span class="subj-title">English Language</span>
+          <span class="subj-meta">Paper 1 · 80m</span>
+        </button>
+        <button id="subj-english-lit" class="subject-btn" role="tab" aria-selected="false" data-subject="english-lit" type="button">
+          <span class="subj-title">English Literature</span>
+          <span class="subj-meta">Paper 2 · 80m</span>
+        </button>
+        <button id="subj-geography" class="subject-btn" role="tab" aria-selected="false" data-subject="geography" type="button">
+          <span class="subj-title">Geography</span>
+          <span class="subj-meta">80 marks · 2 hrs</span>
+        </button>
+        <button id="subj-economics" class="subject-btn" role="tab" aria-selected="false" data-subject="economics" type="button">
+          <span class="subj-title">Economics</span>
+          <span class="subj-meta">80 marks · 2 hrs</span>
+        </button>
+        <button id="subj-hindi" class="subject-btn" role="tab" aria-selected="false" data-subject="hindi" type="button">
+          <span class="subj-title">Hindi</span>
+          <span class="subj-meta">80 marks · 3 hrs</span>
+        </button>
+        <button id="subj-pe" class="subject-btn" role="tab" aria-selected="false" data-subject="pe" type="button">
+          <span class="subj-title">Physical Ed.</span>
+          <span class="subj-meta">100 marks · 2 hrs</span>
+        </button>
+      </div>
+
+      <div id="english-note" class="inline-note hidden" role="note">
+        <strong>Note on ICSE English:</strong> Your English score averages two separate 80-mark papers — <em>English Language (Paper 1)</em> and <em>Literature in English (Paper 2)</em> — plus 20 marks internal assessment each. Both are compiled separately here.
+      </div>
+
+      <!-- Toolbar directly above the paper -->
+      <div class="paper-toolbar" role="region" aria-label="Paper controls">
+        <div class="toolbar-left">
+          <div id="set-switcher" class="set-switcher hidden" aria-label="Select compiled paper set"></div>
+          <div id="source-filter-wrap" class="filter-wrap">
+            <label for="source-filter" class="sr-only">Filter by source year</label>
+            <select id="source-filter" class="tool-select">
+              <option value="all">All sources</option>
+              <option value="2027">2027 Specimen</option>
+              <option value="2026">2026 Board</option>
+              <option value="2025">2025 Board / Specimen</option>
+              <option value="2024">2024 &amp; earlier</option>
+            </select>
+          </div>
+          <span id="mcq-score-chip" class="score-chip hidden" aria-live="polite">MCQs: 0 / 0</span>
+        </div>
+
+        <div class="toolbar-right">
+          <div class="timer-group" aria-label="Exam timer">
+            <span id="timer-display" class="timer-display">02:00:00</span>
+            <button id="timer-toggle" class="tool-btn" type="button">Start</button>
+            <button id="timer-reading" class="tool-btn ghost" type="button" title="Set 15-minute reading timer">15m Read</button>
+            <button id="timer-reset" class="tool-btn ghost" type="button" title="Reset timer">Reset</button>
+          </div>
+          <button id="toggle-all-answers" class="tool-btn secondary" type="button">Show All Answers</button>
+          <button id="print-paper" class="tool-btn primary" type="button">Print Paper</button>
+        </div>
+      </div>
+
+      <!-- The Printed Paper Sheet -->
+      <article id="paper-container" class="paper-sheet" aria-live="polite"></article>
+    </section>
+
+    <!-- View 2: 2027 Specimen Status & Past 10 Years Archive -->
+    <section id="view-archive" class="view" aria-label="2027 Specimen Papers and Past 10 Years Archive">
+      <div class="page-intro">
+        <h2>2027 Specimen Papers &amp; Past 10 Years (2016–2026)</h2>
+        <p>Verified status against CISCE Circular <strong>PV/N/2026-2027</strong> (9 October 2026) and the official ICSE 2027 timetable (10 November 2026). Exams run <strong>15 Feb – 31 Mar 2027</strong> starting at <strong>10:15 AM IST</strong> (reading time 10:00 AM).</p>
+      </div>
+      <div id="archive-container"></div>
+    </section>
+
+    <!-- View 3: Exam Pattern & Rules -->
+    <section id="view-rules" class="view" aria-label="ICSE 2027 Exam Pattern and Quick Rules">
+      <div class="page-intro">
+        <h2>ICSE 2027 Paper Patterns &amp; Exam Rules</h2>
+        <p>Key updates for the 2027 board cycle so you practise every compiled paper under realistic conditions.</p>
+      </div>
+      <div id="rules-container"></div>
+    </section>
+  </main>
+
+  <footer class="site-footer" role="contentinfo">
+    <div class="container footer-inner">
+      <p>Compiled for ICSE Class 10 (2027) preparation using official CISCE patterns, 2027 specimen releases, and past board question papers (2016–2026). Always double-check official notices &amp; your admit card on <a href="https://cisce.org" target="_blank" rel="noopener noreferrer">cisce.org</a>.</p>
+      <p class="footer-note">Unofficial student revision website · No tracking, no logins · Print-friendly</p>
+    </div>
+  </footer>
+
+  <!-- Data Modules -->
+  <script src="data/meta.js"></script>
+  <script src="data/history.js"></script>
+  <script src="data/english-lang.js"></script>
+  <script src="data/english-lit.js"></script>
+  <script src="data/geography.js"></script>
+  <script src="data/economics.js"></script>
+  <script src="data/hindi.js"></script>
+  <script src="data/pe.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

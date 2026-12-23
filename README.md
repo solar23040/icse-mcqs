@@ -78,6 +78,18 @@ npx tsx scripts/tag-topics.ts
 
 Only answered questions are written to stats, mastery, mistakes, and the leaderboard at submit time. Leaving the page mid-exam asks for confirmation first, and running out of time submits automatically.
 
+## 2027 Compiled Papers (`/papers/`)
+
+`/papers/` hosts a standalone, print-friendly hub of compiled full-marks board-pattern papers (`80` marks, or `100` marks theory for Physical Education) with marking schemes, interactive MCQs, source-year filtering, exam/reading countdown timers, inline SVG diagrams, Devanagari Hindi rendering, official 2027 specimen availability, and 2016–2026 PYQ archive links. Static files live in `public/papers/` and are copied straight into `dist/papers/` during `astro build` without altering any MCQ JSON data or API routes:
+
+- **History & Civics** (Code 501 — 2 sets, 80m, 2 hrs)
+- **English Language** (Paper 1, Code 011 — 80m, 2 hrs)
+- **Literature in English** (Paper 2, Code 012 — 80m, 2 hrs)
+- **Geography** (Code 502 — 80m, 2 hrs; 2027 Q2 6-mark + 4-identify checklist & SVG diagrams)
+- **Economics** (Code 641 — 80m, 2 hrs; SVG curves; notes no new 2027 specimen)
+- **Hindi** (Code 051 — 80m, 3 hrs; Devanagari script; notes no new 2027 specimen)
+- **Physical Education** (Code 721 — 100m theory, 2 hrs; all 6 games & SVG courts; notes no new 2027 specimen)
+
 ## Weekly summary
 
 The home page's **This week** card shows the last seven local days: questions answered, accuracy, active days, a small day-by-day bar chart, and the subjects practised. It also counts mistake and retry practice, so it reflects everything you did rather than only scored sessions.
