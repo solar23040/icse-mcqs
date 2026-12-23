@@ -89,6 +89,7 @@ Only answered questions are written to stats, mastery, mistakes, and the leaderb
 - **Economics** (Code 641 — 80m, 2 hrs; SVG curves; notes no new 2027 specimen)
 - **Hindi** (Code 051 — 80m, 3 hrs; Devanagari script; notes no new 2027 specimen)
 - **Physical Education** (Code 721 — 100m theory, 2 hrs; all 6 games & SVG courts; notes no new 2027 specimen)
+- **Mathematics** (Code 511 / T27 511 — 80m, 3 hrs; compiled 2017–2027 syllabus-matched paper with formatted fractions/matrices, 9 SVG diagrams, full step-by-step solutions & Syllabus Audit appendix)
 
 ## Weekly summary
 

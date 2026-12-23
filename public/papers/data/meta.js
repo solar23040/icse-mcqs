@@ -64,6 +64,24 @@ window.ICSE_META = {
       ]
     },
     {
+      id: "maths",
+      name: "Mathematics",
+      code: "Group II Compulsory · Code 511 (T27 511)",
+      group: "Group II (Compulsory)",
+      examDate: "Mon, 22 Feb 2027 · 10:15 AM",
+      marks: "80 Theory + 20 Internal",
+      duration: "3 hrs (+15m read)",
+      has2027Specimen: true,
+      specimenStatus: "Official 2027 Specimen (T27 511) + Draft Marking Scheme",
+      pattern: "Sec A (40m compulsory: Q1 15 MCQs incl. 2 A–R, Q2 4+4+4, Q3 4+4+5) · Sec B (40m: any 4 of Q4–Q10, 10m each)",
+      officialLinks: [
+        { label: "CISCE 2027 Specimen Portal", url: "https://cisce.org/specimen-question-papers-icse-class-x-2027/" },
+        { label: "Solved 2017–2026 Archive (Shaalaa)", url: "https://www.shaalaa.com/search-question-papers/cisce-icse-class-10-indian-certificate-of-secondary-education_661?subjects=mathematics_3240" },
+        { label: "2019–2026 PYQs (WriteByHand)", url: "https://writebyhand.in/pyq/school/cisce/" },
+        { label: "10-Year Archive (2016–2025)", url: "https://10yearsquestionpaper.com/icse-class-10" }
+      ]
+    },
+    {
       id: "geography",
       name: "Geography",
       code: "H.C.G. Paper 2 · Code 502",
