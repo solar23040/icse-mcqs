@@ -47,6 +47,24 @@ const allQuestionIds = Object.values(questionIds).flat();
     </span>
   </a>
 
+  <a
+    href="/papers/"
+    class="mb-8 flex flex-wrap items-center justify-between gap-4 rounded-3xl border border-amber-200 bg-amber-50 p-5 transition-colors hover:border-amber-400 hover:bg-amber-100 dark:border-amber-500/40 dark:bg-amber-950/30 dark:hover:border-amber-400 dark:hover:bg-amber-950/50 sm:p-6"
+  >
+    <div class="max-w-xl">
+      <p class="text-sm font-semibold uppercase tracking-wide text-amber-800 dark:text-amber-300">2027 Board Pattern</p>
+      <p class="mt-1 text-lg font-bold tracking-tight">Compiled 80-mark &amp; 100-mark Papers</p>
+      <p class="mt-1 text-sm text-amber-900/80 dark:text-amber-200/80">
+        Full printable papers with marking schemes, SVG diagrams, Hindi &amp; past-10-year archive for History, English Language &amp; Literature, Geography, Economics, Hindi &amp; PE.
+      </p>
+    </div>
+    <span
+      class="inline-flex min-h-11 items-center rounded-xl bg-amber-700 px-5 text-sm font-semibold text-white shadow-sm dark:bg-amber-600"
+    >
+      Open papers →
+    </span>
+  </a>
+
   <LeaderboardPanel client:load />
 
   <SubjectGrid client:load subjects={SUBJECTS} questionIds={questionIds} />
