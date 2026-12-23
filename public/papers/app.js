@@ -175,15 +175,19 @@
     return `<div class="diagram-box">${diagram.svg || ""}${cap}</div>`;
   }
 
-  function renderAnswerPanel(key, answerText, labelText) {
+  function renderAnswerPanel(key, answerText, labelText, answerHtml, answerDiagramSvg) {
     const isOpen = state.allAnswersOpen || !!state.openAnswers[key];
+    const hasRich = !!answerHtml;
+    const body = hasRich ? answerHtml : escapeHtml(answerText);
+    const diag = answerDiagramSvg ? renderDiagram(answerDiagramSvg) : "";
     return `
       <button class="ans-toggle-btn" type="button" data-answer-key="${escapeHtml(key)}" aria-expanded="${isOpen}">
         ${isOpen ? "Hide Answer" : "Show Answer"}
       </button>
-      <div class="answer-panel ${isOpen ? "open" : ""}" id="ans-${escapeHtml(key)}">
+      <div class="answer-panel ${hasRich ? "rich-html " : ""}${isOpen ? "open" : ""}" id="ans-${escapeHtml(key)}">
         <span class="answer-label">${escapeHtml(labelText || "Marking Scheme / Model Answer")}</span>
-        ${escapeHtml(answerText)}
+        ${body}
+        ${diag}
       </div>
     `;
   }
@@ -200,6 +204,10 @@
           if (oi === item.correct) cls.push("correct");
           else if (oi === chosen) cls.push("wrong");
         }
+        const optContent =
+          item.optionsHtml && item.optionsHtml[oi] !== undefined
+            ? item.optionsHtml[oi]
+            : escapeHtml(opt);
         return `
           <button
             type="button"
@@ -210,7 +218,7 @@
             aria-pressed="${chosen === oi}"
           >
             <span class="opt-letter">(${OPTION_LETTERS[oi] || oi + 1})</span>
-            <span>${escapeHtml(opt)}</span>
+            <span class="opt-body">${optContent}</span>
           </button>
         `;
       })
@@ -223,32 +231,34 @@
       ? `<span class="tag-chip comp">${escapeHtml(item.competency)}</span>`
       : "";
     const marksTag = item.marks ? `<span class="marks-bracket">[${item.marks}]</span>` : "";
+    const textContent = item.textHtml ? item.textHtml : escapeHtml(item.text);
 
     return `
       <div class="mcq-item" data-year="${escapeHtml(item.yearGroup || "")}">
         <div class="mcq-item-head">
-          <div class="mcq-item-text"><span class="subpart-label">${escapeHtml(item.sub || "")}</span> ${escapeHtml(item.text)}</div>
+          <div class="mcq-item-text"><span class="subpart-label">${escapeHtml(item.sub || "")}</span> ${textContent}</div>
           <div class="mcq-item-meta">${yearBadge}${compBadge}${marksTag}</div>
         </div>
         ${item.table ? renderTable(item.table) : ""}
         ${item.diagramSvg ? renderDiagram(item.diagramSvg) : ""}
         <div class="mcq-list ${isLongOptions ? "single-col" : ""}">${optsHtml}</div>
-        ${item.answer ? renderAnswerPanel(itemKey, item.answer, "Correct Option & Explanation") : ""}
+        ${item.answer || item.answerHtml ? renderAnswerPanel(itemKey, item.answer, "Correct Option & Explanation", item.answerHtml, item.answerDiagramSvg) : ""}
       </div>
     `;
   }
 
   function renderSubpart(sp, spKey) {
     const marksTag = sp.marks !== undefined ? `<span class="marks-bracket">[${sp.marks}]</span>` : "";
+    const textContent = sp.textHtml ? sp.textHtml : escapeHtml(sp.text);
     return `
       <div class="subpart">
         <div class="subpart-head">
-          <div class="subpart-text"><span class="subpart-label">${escapeHtml(sp.label || "")}</span> ${escapeHtml(sp.text)}</div>
+          <div class="subpart-text ${sp.textHtml ? "rich-html" : ""}"><span class="subpart-label">${escapeHtml(sp.label || "")}</span> ${textContent}</div>
           ${marksTag}
         </div>
         ${sp.table ? renderTable(sp.table) : ""}
         ${sp.diagramSvg ? renderDiagram(sp.diagramSvg) : ""}
-        ${sp.answer ? renderAnswerPanel(spKey, sp.answer, "Model Answer / Marking Points") : ""}
+        ${sp.answer || sp.answerHtml ? renderAnswerPanel(spKey, sp.answer, "Model Answer / Marking Points", sp.answerHtml, sp.answerDiagramSvg) : ""}
       </div>
     `;
   }
@@ -478,6 +488,22 @@
         `
         : "";
 
+    const auditHtml =
+      paper.auditTable && paper.auditTable.headers && paper.auditTable.rows
+        ? `
+          <section class="paper-section audit-section">
+            <div class="section-heading">
+              <h3>${escapeHtml(paper.auditTable.title || "Syllabus Audit")}</h3>
+              ${paper.auditTable.caption ? `<p>${escapeHtml(paper.auditTable.caption)}</p>` : ""}
+            </div>
+            ${renderTable({
+              headers: paper.auditTable.headers,
+              rows: paper.auditTable.rows
+            })}
+          </section>
+        `
+        : "";
+
     el.paperContainer.innerHTML = `
       <header class="paper-masthead">
         <p class="masthead-kicker">ICSE Class 10 · 2027 Board Examination Practice · ${escapeHtml(set.label)}</p>
@@ -501,6 +527,7 @@
 
       ${sectionsHtml}
       ${emptyNotice}
+      ${auditHtml}
     `;
 
     const clearBtn = document.getElementById("clear-filter-btn");
