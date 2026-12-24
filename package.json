@@ -7,7 +7,8 @@
     "dev": "astro dev",
     "build": "astro build",
     "validate": "tsx scripts/validate.ts",
-    "test": "vitest run"
+    "test": "vitest run",
+    "papers:json": "node scripts/export-papers-json.mjs"
   },
   "devDependencies": {
     "@astrojs/svelte": "^9.1.1",

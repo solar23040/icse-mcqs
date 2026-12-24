@@ -39,6 +39,7 @@
     timerReading: document.getElementById("timer-reading"),
     timerReset: document.getElementById("timer-reset"),
     toggleAllBtn: document.getElementById("toggle-all-answers"),
+    jsonPaperLink: document.getElementById("json-paper-link"),
     printBtn: document.getElementById("print-paper"),
     paperContainer: document.getElementById("paper-container"),
     archiveContainer: document.getElementById("archive-container"),
@@ -317,6 +318,11 @@
     // English explanatory note
     const showEnglishNote = state.subject === "english-lang" || state.subject === "english-lit";
     el.englishNote.classList.toggle("hidden", !showEnglishNote);
+
+    // Direct JSON link for LLM use
+    if (el.jsonPaperLink) {
+      el.jsonPaperLink.href = `json/${state.subject}.json`;
+    }
 
     // Hindi typography mode
     el.paperContainer.classList.toggle("hindi-mode", state.subject === "hindi");
