@@ -10,7 +10,8 @@ export type Subject =
   | 'biology'
   | 'computer-applications'
   | 'physical-education'
-  | 'mass-media';
+  | 'mass-media'
+  | 'hindi';
 
 export interface Question {
   id: string;

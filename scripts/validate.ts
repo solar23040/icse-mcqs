@@ -17,6 +17,7 @@ export const SUBJECTS = [
   { slug: 'computer-applications', title: 'Computer Applications' },
   { slug: 'physical-education', title: 'Physical Education' },
   { slug: 'mass-media', title: 'Mass Media & Communication' },
+  { slug: 'hindi', title: 'Hindi' },
 ] as const;
 
 export type SubjectSlug = (typeof SUBJECTS)[number]['slug'];
