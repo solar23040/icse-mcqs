@@ -427,14 +427,42 @@
     `;
   }
 
+  const BOOKMARKS_KEY = "icse_papers_bookmarks_v1";
+
+  function loadBookmarks() {
+    try {
+      const raw = localStorage.getItem(BOOKMARKS_KEY);
+      const arr = raw ? JSON.parse(raw) : [];
+      return new Set(Array.isArray(arr) ? arr : []);
+    } catch {
+      return new Set();
+    }
+  }
+
+  function saveBookmarks(set) {
+    try {
+      localStorage.setItem(BOOKMARKS_KEY, JSON.stringify(Array.from(set)));
+    } catch {
+      /* ignore */
+    }
+  }
+
   function renderSearchView(container, callbacks) {
     const allEntries = buildSearchIndex();
+    const bookmarks = loadBookmarks();
+    let initParams = null;
+    try {
+      initParams = new URLSearchParams(window.location.search);
+    } catch {
+      initParams = null;
+    }
+
     const state = {
-      query: "",
-      subject: "all",
-      kind: "all", // all | mcq | structured
-      year: "all",
-      activeChapter: "",
+      query: (initParams && initParams.get("q")) || "",
+      subject: (initParams && initParams.get("subj") && (initParams.get("subj") === "all" || SUBJECT_LABELS[initParams.get("subj")])) ? initParams.get("subj") : "all",
+      kind: (initParams && ["all", "mcq", "structured", "saved"].includes(initParams.get("kind"))) ? initParams.get("kind") : "all",
+      year: (initParams && ["all", "2027", "2026", "2025", "2024"].includes(initParams.get("syear"))) ? initParams.get("syear") : "all",
+      activeChapter: (initParams && initParams.get("chapter")) || "",
       allAnswersOpen: false,
       mcqChoices: {}
     };
@@ -474,9 +502,10 @@
             <option value="2024">2024 &amp; earlier</option>
           </select>
           <div class="search-kind-group" role="group" aria-label="Question type">
-            <button type="button" class="search-kind-btn active" data-kind="all">All Types</button>
-            <button type="button" class="search-kind-btn" data-kind="mcq">MCQs</button>
-            <button type="button" class="search-kind-btn" data-kind="structured">Structured / 80m</button>
+            <button type="button" class="search-kind-btn ${state.kind === "all" ? "active" : ""}" data-kind="all">All Types</button>
+            <button type="button" class="search-kind-btn ${state.kind === "mcq" ? "active" : ""}" data-kind="mcq">MCQs</button>
+            <button type="button" class="search-kind-btn ${state.kind === "structured" ? "active" : ""}" data-kind="structured">Structured / 80m</button>
+            <button type="button" class="search-kind-btn ${state.kind === "saved" ? "active" : ""}" data-kind="saved" id="ch-saved-btn">★ Saved (${bookmarks.size})</button>
           </div>
           <button id="ch-toggle-all-ans" class="tool-btn secondary" type="button">Show All Answers</button>
         </div>
@@ -501,12 +530,40 @@
     const barEl = container.querySelector("#ch-results-bar");
     const listEl = container.querySelector("#ch-results-list");
 
+    const savedBtn = container.querySelector("#ch-saved-btn");
+    inputEl.value = state.query;
+    subjSelect.value = state.subject;
+    yearSelect.value = state.year;
+
+    function syncSearchUrl() {
+      try {
+        const url = new URL(window.location.href);
+        if (state.query.trim()) url.searchParams.set("q", state.query.trim());
+        else url.searchParams.delete("q");
+        if (state.subject !== "all") url.searchParams.set("subj", state.subject);
+        else url.searchParams.delete("subj");
+        if (state.year !== "all") url.searchParams.set("syear", state.year);
+        else url.searchParams.delete("syear");
+        if (state.kind !== "all") url.searchParams.set("kind", state.kind);
+        else url.searchParams.delete("kind");
+        if (state.activeChapter) url.searchParams.set("chapter", state.activeChapter);
+        else url.searchParams.delete("chapter");
+        history.replaceState(null, "", url.toString());
+      } catch {
+        /* ignore */
+      }
+    }
+
+    function updateSavedLabel() {
+      if (savedBtn) savedBtn.textContent = `★ Saved (${bookmarks.size})`;
+    }
+
     function renderChips() {
       const counts = new Map();
       const base = allEntries.filter(
         (e) =>
           (state.subject === "all" || e.subjectId === state.subject) &&
-          (state.kind === "all" || e.kind === state.kind) &&
+          (state.kind === "all" || (state.kind === "saved" ? bookmarks.has(e.uid) : e.kind === state.kind)) &&
           matchesYear(e.yearGroup, state.year)
       );
       base.forEach((e) => {
@@ -535,7 +592,11 @@
       const tokens = normalizeText(state.query).split(" ").filter(Boolean);
       return allEntries.filter((e) => {
         if (state.subject !== "all" && e.subjectId !== state.subject) return false;
-        if (state.kind !== "all" && e.kind !== state.kind) return false;
+        if (state.kind === "saved") {
+          if (!bookmarks.has(e.uid)) return false;
+        } else if (state.kind !== "all" && e.kind !== state.kind) {
+          return false;
+        }
         if (!matchesYear(e.yearGroup, state.year)) return false;
         if (state.activeChapter && e.chapter !== state.activeChapter) return false;
         if (tokens.length && !tokens.every((tok) => e.searchBlob.includes(tok))) return false;
@@ -544,6 +605,8 @@
     }
 
     function renderResults() {
+      syncSearchUrl();
+      updateSavedLabel();
       renderChips();
       const matches = filterEntries();
       const mcqCount = matches.filter((m) => m.kind === "mcq").length;
@@ -571,8 +634,8 @@
       if (!matches.length) {
         listEl.innerHTML = `
           <div class="card search-empty">
-            <p><strong>No matching questions found.</strong></p>
-            <p>Try a broader keyword (e.g., <em>Parliament</em>, <em>Monsoon</em>, <em>Lens</em>, <em>Acid</em>, <em>Caesar</em>) or switch subject/year filters to “All”.</p>
+            <p><strong>${state.kind === "saved" ? "No saved questions yet." : "No matching questions found."}</strong></p>
+            <p>${state.kind === "saved" ? "Click the ☆ Save button on any question to bookmark it for revision." : "Try a broader keyword (e.g., <em>Parliament</em>, <em>Monsoon</em>, <em>Lens</em>, <em>Acid</em>, <em>Caesar</em>) or switch subject/year filters to “All”."}</p>
           </div>
         `;
         return;
@@ -586,12 +649,15 @@
       listEl.innerHTML = slice
         .map((e) => {
           const isMcq = e.kind === "mcq";
+          const isSaved = bookmarks.has(e.uid);
+          const saveBtn = `<button type="button" class="bookmark-btn ${isSaved ? "saved" : ""}" data-bookmark-uid="${escapeHtml(e.uid)}" aria-pressed="${isSaved}" title="${isSaved ? "Remove bookmark" : "Save for revision"}">${isSaved ? "★ Saved" : "☆ Save"}</button>`;
           const badges = [
             `<span class="tag-chip subj">${escapeHtml(e.subjectLabel)}</span>`,
             `<span class="tag-chip chap">${escapeHtml(e.chapter)}</span>`,
             `<span class="${yearChipClass(e.yearGroup)}">${escapeHtml(e.source)}</span>`,
             `<span class="tag-chip kind-${e.kind}">${isMcq ? "MCQ" : "Structured"}</span>`,
-            e.marks ? `<span class="marks-bracket">[${e.marks}]</span>` : ""
+            e.marks ? `<span class="marks-bracket">[${e.marks}]</span>` : "",
+            saveBtn
           ].join("");
 
           const openPaperBtn =
@@ -744,6 +810,25 @@
     });
 
     listEl.addEventListener("click", (e) => {
+      const bmBtn = e.target.closest(".bookmark-btn");
+      if (bmBtn) {
+        const uid = bmBtn.dataset.bookmarkUid;
+        if (!uid) return;
+        const willSave = !bookmarks.has(uid);
+        if (willSave) bookmarks.add(uid);
+        else bookmarks.delete(uid);
+        saveBookmarks(bookmarks);
+        bmBtn.classList.toggle("saved", willSave);
+        bmBtn.setAttribute("aria-pressed", String(willSave));
+        bmBtn.textContent = willSave ? "★ Saved" : "☆ Save";
+        bmBtn.title = willSave ? "Remove bookmark" : "Save for revision";
+        updateSavedLabel();
+        if (state.kind === "saved" && !willSave) {
+          renderResults();
+        }
+        return;
+      }
+
       const jump = e.target.closest(".search-jump-btn");
       if (jump && callbacks && typeof callbacks.onJumpToPaper === "function") {
         callbacks.onJumpToPaper(jump.dataset.jumpSubject, parseInt(jump.dataset.jumpSet, 10) || 0);

@@ -1048,5 +1048,455 @@
     "explanation": "The poem humorously exaggerates that the fishes 'dive below the lake in frantic search for silence' to escape Bhisma's piercing song.",
     "verified": true,
     "source": "icse-class-10-english-lit-specimen-2027"
+  },
+  {
+    "id": "lit-071",
+    "topic": "julius-caesar",
+    "question": "In Act III, Scene 1 of 'Julius Caesar', which conspirator strikes the very first blow against Caesar in the Capitol?",
+    "options": [
+      "Casca",
+      "Metellus Cimber",
+      "Brutus",
+      "Decius Brutus"
+    ],
+    "answer": 0,
+    "explanation": "Casca stabs Caesar first, crying out, 'Speak, hands, for me!' before the other conspirators join in.",
+    "verified": true,
+    "source": "Julius Caesar Act 3 Sc 1"
+  },
+  {
+    "id": "lit-072",
+    "topic": "julius-caesar",
+    "question": "In Act III, Scene 1, which condition does Brutus lay down when granting Antony permission to speak at Caesar's funeral?",
+    "options": [
+      "Antony must speak before Brutus leaves Rome",
+      "Antony must not blame the conspirators and must speak by their permission",
+      "Antony must read Caesar's will in private only",
+      "Antony must praise Cassius as Rome's new ruler"
+    ],
+    "answer": 1,
+    "explanation": "Brutus allows Antony to speak after him from the same pulpit, provided he does not blame the conspirators and states that he speaks with their permission.",
+    "verified": true,
+    "source": "Julius Caesar Act 3 Sc 1"
+  },
+  {
+    "id": "lit-073",
+    "topic": "julius-caesar",
+    "question": "In his funeral oration (Act III, Scene 2), how does Brutus justify his role in Caesar's assassination to the Roman crowd?",
+    "options": [
+      "He claims Caesar stole his family estate",
+      "He argues the Senate ordered him to act secretly",
+      "He says he loved Caesar less than he loved Rome",
+      "He insists Cassius forced him to take part"
+    ],
+    "answer": 2,
+    "explanation": "Brutus famously declares: 'Not that I loved Caesar less, but that I loved Rome more.'",
+    "verified": true,
+    "source": "Julius Caesar Act 3 Sc 2"
+  },
+  {
+    "id": "lit-074",
+    "topic": "julius-caesar",
+    "question": "To disprove Brutus's charge of ambition in Act III, Scene 2, how many times does Antony remind the citizens that Caesar refused the kingly crown on the Lupercal?",
+    "options": [
+      "Once",
+      "Twice",
+      "Four times",
+      "Thrice"
+    ],
+    "answer": 3,
+    "explanation": "Antony reminds the crowd, 'I thrice presented him a kingly crown, / Which he did thrice refuse.'",
+    "verified": true,
+    "source": "Julius Caesar Act 3 Sc 2"
+  },
+  {
+    "id": "lit-075",
+    "topic": "julius-caesar",
+    "question": "In Act IV, Scene 2, what sign tells Brutus that Cassius is becoming 'a hot friend cooling'?",
+    "options": [
+      "Cassius replaces plain affection with stiff, enforced ceremony",
+      "Cassius refuses to camp near Sardis",
+      "Cassius sends his armies home to Rome",
+      "Cassius threatens to surrender to Octavius"
+    ],
+    "answer": 0,
+    "explanation": "Brutus observes that when love begins to sicken and decay, it uses 'an enforced ceremony' instead of simple, honest faith.",
+    "verified": true,
+    "source": "Julius Caesar Act 4 Sc 2"
+  },
+  {
+    "id": "lit-076",
+    "topic": "julius-caesar",
+    "question": "In Act IV, Scene 3, why does Brutus insist on marching to Philippi instead of waiting for Antony and Octavius at Sardis?",
+    "options": [
+      "Brutus wants to reach the sea before winter storms begin",
+      "The people between Sardis and Philippi would join and strengthen the advancing enemy",
+      "Sardis lacks fresh water for the horses",
+      "Cassius promises reinforcements from Egypt at Philippi"
+    ],
+    "answer": 1,
+    "explanation": "Brutus warns that the people between Sardis and Philippi hold only a forced affection for them, so the enemy marching through would grow stronger in numbers.",
+    "verified": true,
+    "source": "Julius Caesar Act 4 Sc 3"
+  },
+  {
+    "id": "lit-077",
+    "topic": "julius-caesar",
+    "question": "Late at night in his tent (Act IV, Scene 3), what gentle request does Brutus make to his boy servant Lucius before the Ghost of Caesar appears?",
+    "options": [
+      "To sharpen his sword for the morning battle",
+      "To summon Cassius back immediately",
+      "To play a soothing tune on his musical instrument",
+      "To deliver a letter to Octavius"
+    ],
+    "answer": 2,
+    "explanation": "Brutus asks the sleepy Lucius to play him a strain on his instrument, then kindly lets the boy rest when he falls asleep.",
+    "verified": true,
+    "source": "Julius Caesar Act 4 Sc 3"
+  },
+  {
+    "id": "lit-078",
+    "topic": "julius-caesar",
+    "question": "During the dialogue before the Battle of Philippi (Act V, Scene 1), what does Brutus resolve when Cassius asks what he will do if they lose?",
+    "options": [
+      "He will flee to Greece and raise a new army",
+      "He will surrender peacefully to Antony",
+      "He will beg Octavius for a pardon",
+      "He will never go bound to Rome in chains"
+    ],
+    "answer": 3,
+    "explanation": "Although Brutus disapproves of Cato's suicide as a principle, he declares his mind is too great to be led in triumph through Rome's streets.",
+    "verified": true,
+    "source": "Julius Caesar Act 5 Sc 1"
+  },
+  {
+    "id": "lit-079",
+    "topic": "julius-caesar",
+    "question": "In Act V, Scene 3, why does Titinius kill himself with Cassius's sword upon returning from his scouting mission?",
+    "options": [
+      "He is overwhelmed with grief because Cassius died mistakenly believing he was captured",
+      "He is surrounded by Octavius's soldiers with no escape",
+      "He wants to prove his courage to Brutus",
+      "He learns that Antony has burned his home in Rome"
+    ],
+    "answer": 0,
+    "explanation": "Titinius returns with a garland of victory only to find Cassius dead from Pindarus's false report, so he slays himself in loyalty and sorrow.",
+    "verified": true,
+    "source": "Julius Caesar Act 5 Sc 3"
+  },
+  {
+    "id": "lit-080",
+    "topic": "julius-caesar",
+    "question": "In Act V, Scene 5, which loyal attendant finally holds the sword for Brutus to run upon and end his life?",
+    "options": [
+      "Clitus",
+      "Strato",
+      "Volumnius",
+      "Dardanius"
+    ],
+    "answer": 1,
+    "explanation": "After Clitus, Dardanius, and Volumnius refuse, Strato agrees to hold Brutus's sword while turning his face away.",
+    "verified": true,
+    "source": "Julius Caesar Act 5 Sc 5"
+  },
+  {
+    "id": "lit-081",
+    "topic": "poetry",
+    "question": "According to H.W. Longfellow in 'Haunted Houses', why are all houses where people have lived and died 'haunted'?",
+    "options": [
+      "They are cursed by angry ghosts seeking revenge",
+      "They are built over abandoned battlefields",
+      "They hold the quiet, harmless presences and memories of their former occupants",
+      "They echo with frightening footsteps every midnight"
+    ],
+    "answer": 2,
+    "explanation": "Longfellow presents these phantoms as gentle, harmless presences—memories of past owners gliding silently through familiar rooms.",
+    "verified": true,
+    "source": "Haunted Houses"
+  },
+  {
+    "id": "lit-082",
+    "topic": "poetry",
+    "question": "In 'Haunted Houses', how does Longfellow describe the quietness of the ghosts moving through the open doors?",
+    "options": [
+      "As fierce as a howling storm",
+      "As heavy as thunder over the ocean",
+      "As loud as a ringing church bell",
+      "As quiet as the pictures on the wall"
+    ],
+    "answer": 3,
+    "explanation": "He writes that 'the inoffensive ghosts / Glide silently along' and are 'as silent as the pictures on the wall.'",
+    "verified": true,
+    "source": "Haunted Houses"
+  },
+  {
+    "id": "lit-083",
+    "topic": "poetry",
+    "question": "In Leigh Hunt's 'The Glove and the Lions', how does the poet convey the ferocity of the lions fighting in the royal pit?",
+    "options": [
+      "They ramp and roar with horrid laughing jaws amid sand and foam",
+      "They sleep peacefully beneath the royal balcony",
+      "They pace quietly behind iron bars",
+      "They bow obediently before King Francis"
+    ],
+    "answer": 0,
+    "explanation": "Hunt uses vivid, terrifying imagery—ramping, roaring, 'horrid laughing jaws', and 'bloody foam above the bars'—to heighten the danger of the pit.",
+    "verified": true,
+    "source": "The Glove and the Lions"
+  },
+  {
+    "id": "lit-084",
+    "topic": "poetry",
+    "question": "What does King Francis mean by remarking 'No love, quoth he, but vanity, sets love a task like that' in 'The Glove and the Lions'?",
+    "options": [
+      "Count de Lorge lacked courage to face wild beasts",
+      "The lady's dangerous test was prompted by pride and desire for attention rather than genuine love",
+      "True love was proved by throwing the glove",
+      "Royal courts should ban all public tournaments"
+    ],
+    "answer": 1,
+    "explanation": "King Francis approves Count de Lorge throwing the glove in the lady's face because her request stemmed from vanity, not affection.",
+    "verified": true,
+    "source": "The Glove and the Lions"
+  },
+  {
+    "id": "lit-085",
+    "topic": "poetry",
+    "question": "In Maya Angelou's 'When Great Trees Fall', what suddenly sharpens in our memory after great souls die?",
+    "options": [
+      "Anger over political rivalries",
+      "Pride in material possessions left behind",
+      "Regret for kind words left unsaid and promised walks never taken",
+      "Indifference toward the passage of time"
+    ],
+    "answer": 2,
+    "explanation": "Angelou notes that 'our memory, suddenly sharpened, / examines, / gnaws on kind words / unsaid, / promised walks / never taken.'",
+    "verified": true,
+    "source": "When Great Trees Fall"
+  },
+  {
+    "id": "lit-086",
+    "topic": "poetry",
+    "question": "What message of resilience and hope concludes Maya Angelou's 'When Great Trees Fall'?",
+    "options": [
+      "Grief destroys all joy permanently",
+      "Nature never recovers from loss",
+      "Only silence remains after death",
+      "We can be, and be better, because those great souls existed"
+    ],
+    "answer": 3,
+    "explanation": "The closing lines affirm renewal: 'They existed. They existed. / We can be. Be and be / better. For they existed.'",
+    "verified": true,
+    "source": "When Great Trees Fall"
+  },
+  {
+    "id": "lit-087",
+    "topic": "poetry",
+    "question": "What makes the tiny mite pause and turn back in suspicion as it crosses the white sheet of paper in 'A Considerable Speck'?",
+    "options": [
+      "The smell or taste of wet ink from the poet's pen",
+      "A sudden gust of wind blowing through the study window",
+      "The loud ticking of a clock on the desk",
+      "A drop of water falling from the ceiling"
+    ],
+    "answer": 0,
+    "explanation": "The mite pauses at a spot where the poet's pen had paused, seemingly smelling or tasting the ink with loathing before fleeing in terror.",
+    "verified": true,
+    "source": "A Considerable Speck"
+  },
+  {
+    "id": "lit-088",
+    "topic": "poetry",
+    "question": "In the final stanza of 'A Considerable Speck', what does Frost gently satirise with the phrase 'tenderer-than-thou'?",
+    "options": [
+      "Farmers who protect their crops",
+      "Indiscriminate, sentimental collectivism that ignores individual worth",
+      "Teachers who grade essays harshly",
+      "Scientists who study microscopic life"
+    ],
+    "answer": 1,
+    "explanation": "Frost distances himself from 'collectivistic regimenting love', stating he spared the mite specifically because he recognised a distinct mind.",
+    "verified": true,
+    "source": "A Considerable Speck"
+  },
+  {
+    "id": "lit-089",
+    "topic": "poetry",
+    "question": "In Sukumar Ray's 'The Power of Music', how do the human listeners react to Bhisma Lochan Sharma's singing?",
+    "options": [
+      "They applaud enthusiastically and ask for an encore",
+      "They fall peacefully asleep beneath the trees",
+      "They are dazed and plead with him to stop before they die",
+      "They march together in a joyful parade"
+    ],
+    "answer": 2,
+    "explanation": "The poem describes people as 'dazed' and 'retiring amazed', begging, 'My friend, we're near our end, oh stop your singing quickly!'",
+    "verified": true,
+    "source": "The Power of Music"
+  },
+  {
+    "id": "lit-090",
+    "topic": "poetry",
+    "question": "Which literary device is most dominant in Sukumar Ray's 'The Power of Music' when mansions collapse and trees crash down from Bhisma's song?",
+    "options": [
+      "Irony",
+      "Apostrophe",
+      "Oxymoron",
+      "Hyperbole"
+    ],
+    "answer": 3,
+    "explanation": "The comic absurdity of buildings tumbling and birds turning turtle relies on deliberate exaggeration, or hyperbole.",
+    "verified": true,
+    "source": "The Power of Music"
+  },
+  {
+    "id": "lit-091",
+    "topic": "prose",
+    "question": "In Stephen Leacock's 'With the Photographer', what does the photographer initially complain is wrong with the narrator's appearance?",
+    "options": [
+      "His head is too small, ears too big, mouth too low, and his face is quite wrong",
+      "Only his clothing is too formal",
+      "He forgot to comb his hair before arriving",
+      "His spectacles reflect too much light"
+    ],
+    "answer": 0,
+    "explanation": "The photographer harshly criticises almost every feature of the narrator's face, undermining his confidence.",
+    "verified": true,
+    "source": "With the Photographer"
+  },
+  {
+    "id": "lit-092",
+    "topic": "prose",
+    "question": "Why did the narrator originally want his photograph taken in 'With the Photographer'?",
+    "options": [
+      "To submit it for a passport renewal",
+      "So his friends might keep his likeness after his death",
+      "To win a newspaper beauty contest",
+      "To impress his new employer"
+    ],
+    "answer": 1,
+    "explanation": "At the end, the narrator says he wanted a picture that looked like him—something his friends could keep after his death to remember him.",
+    "verified": true,
+    "source": "With the Photographer"
+  },
+  {
+    "id": "lit-093",
+    "topic": "prose",
+    "question": "In William Sleator's 'The Elevator', on which floor of the apartment building do Martin and his father live?",
+    "options": [
+      "Third floor",
+      "Tenth floor",
+      "Seventeenth floor",
+      "Fourteenth floor"
+    ],
+    "answer": 2,
+    "explanation": "Martin and his father live on the seventeenth floor, making walking up the stairs exhausting and pushing him toward the elevator.",
+    "verified": true,
+    "source": "The Elevator"
+  },
+  {
+    "id": "lit-094",
+    "topic": "prose",
+    "question": "What injury does Martin suffer in 'The Elevator' when he panics and runs down the dark stairs after seeing the fat lady?",
+    "options": [
+      "He dislocates his shoulder",
+      "He suffers a mild concussion",
+      "He sprains his wrist on the handrail",
+      "He breaks his leg and has to wear a cast"
+    ],
+    "answer": 3,
+    "explanation": "Fleeing in terror down the stairs, Martin slips and breaks his leg, leaving him unable to avoid taking the elevator afterward.",
+    "verified": true,
+    "source": "The Elevator"
+  },
+  {
+    "id": "lit-095",
+    "topic": "prose",
+    "question": "In Ama Ata Aidoo's 'The Girl Who Can', why does Adjoa's mother (Maami) rarely argue firmly against Nana's criticism of Adjoa's legs?",
+    "options": [
+      "She feels she lacks authority, partly because she never went to school",
+      "She completely agrees that thin legs are useless",
+      "She rarely visits Hasodzi",
+      "She is more interested in cooking than in Adjoa's future"
+    ],
+    "answer": 0,
+    "explanation": "Maami dislikes Nana's constant disapproval, but feels too intimidated and uneducated to challenge Nana's dominant voice.",
+    "verified": true,
+    "source": "The Girl Who Can"
+  },
+  {
+    "id": "lit-096",
+    "topic": "prose",
+    "question": "How does Nana proudly display Adjoa's gleaming trophy cup after the district sports meet in 'The Girl Who Can'?",
+    "options": [
+      "She locks it away inside a wooden trunk",
+      "She carries it on her back as if it were a baby",
+      "She sends it to the village school office",
+      "She places it outside the village well"
+    ],
+    "answer": 1,
+    "explanation": "Nana carries the cup strapped/held on her back like a baby, showing off the prize that changed her view of what legs can do.",
+    "verified": true,
+    "source": "The Girl Who Can"
+  },
+  {
+    "id": "lit-097",
+    "topic": "prose",
+    "question": "In what futuristic year is Ray Bradbury's short story 'The Pedestrian' set?",
+    "options": [
+      "1984 A.D.",
+      "2025 A.D.",
+      "2053 A.D.",
+      "2100 A.D."
+    ],
+    "answer": 2,
+    "explanation": "Bradbury opens the story on a misty November evening in the year 2053 A.D.",
+    "verified": true,
+    "source": "The Pedestrian"
+  },
+  {
+    "id": "lit-098",
+    "topic": "prose",
+    "question": "In 'The Pedestrian', why does the automated police car record Leonard Mead's occupation as 'No profession' when he says he is a writer?",
+    "options": [
+      "He admits he stopped writing decades ago",
+      "The police car's computer is broken",
+      "He refuses to give his real name",
+      "In that conformist society, nobody buys magazines or books anymore"
+    ],
+    "answer": 3,
+    "explanation": "Because people only watch viewing screens and no longer read books or magazines, writing is not recognised as a valid job.",
+    "verified": true,
+    "source": "The Pedestrian"
+  },
+  {
+    "id": "lit-099",
+    "topic": "prose",
+    "question": "In Alphonse Daudet's 'The Last Lesson', why is M. Hamel wearing his finest green coat, frilled shirt, and embroidered black silk cap?",
+    "options": [
+      "He wears them in honour of his final French lesson",
+      "It is an ordinary school inspection day",
+      "He is attending a wedding in the village",
+      "He is preparing to travel to Paris immediately after morning prayers"
+    ],
+    "answer": 0,
+    "explanation": "M. Hamel normally wore those Sunday clothes only on inspection and prize days, and puts them on to honour the last French lesson.",
+    "verified": true,
+    "source": "The Last Lesson"
+  },
+  {
+    "id": "lit-100",
+    "topic": "prose",
+    "question": "What two-word French phrase does M. Hamel write as large as he can on the blackboard at the close of 'The Last Lesson'?",
+    "options": [
+      "'Merci Beaucoup!'",
+      "'Vive La France!'",
+      "'Au Revoir!'",
+      "'Bon Voyage!'"
+    ],
+    "answer": 1,
+    "explanation": "Too overcome with emotion to speak, M. Hamel turns to the blackboard and writes 'Vive La France!' ('Long live France!').",
+    "verified": true,
+    "source": "The Last Lesson"
   }
 ]

@@ -1123,5 +1123,380 @@
     "explanation": "Here P = 1,000, n = 24 months, r = 10%. Using I = P × [n(n+1) / (2×12)] × (r/100) = 1,000 × [(24×25)/24] × (10/100) = 1,000 × 25 × 0.1 = ₹2,500.",
     "verified": true,
     "source": "icse-class-10-maths-2024"
+  },
+  {
+    "id": "math-076",
+    "topic": "geometry",
+    "question": "Line PT is tangent to a circle at point A. A chord AB makes an angle ∠PAB = 65° with the tangent. If C is a point on the major arc AB (in the alternate segment), then ∠ACB equals:",
+    "options": [
+      "25°",
+      "55°",
+      "65°",
+      "115°"
+    ],
+    "answer": 2,
+    "explanation": "By the alternate segment theorem, the angle between a tangent and a chord through the point of contact equals the angle subtended by the chord in the alternate segment, so ∠ACB = ∠PAB = 65°.",
+    "verified": true,
+    "source": "icse-class-10-maths-syllabus"
+  },
+  {
+    "id": "math-077",
+    "topic": "geometry",
+    "question": "ABCD is a cyclic quadrilateral and side AB is produced to a point E. If the exterior angle ∠CBE = 105°, then the measure of ∠ADC is:",
+    "options": [
+      "75°",
+      "90°",
+      "105°",
+      "115°"
+    ],
+    "answer": 2,
+    "explanation": "An exterior angle of a cyclic quadrilateral is equal to its interior opposite angle, so ∠ADC = ∠CBE = 105°.",
+    "verified": true,
+    "source": "icse-class-10-maths-syllabus"
+  },
+  {
+    "id": "math-078",
+    "topic": "geometry",
+    "question": "A chord AB of a circle with centre O subtends an angle of 130° at the centre. The angle subtended by AB at any point on the major arc is:",
+    "options": [
+      "50°",
+      "65°",
+      "130°",
+      "260°"
+    ],
+    "answer": 1,
+    "explanation": "The angle at the centre is twice the angle at the remaining part of the circumference, so the angle on the major arc is 130° / 2 = 65°.",
+    "verified": true,
+    "source": "icse-class-10-maths-syllabus"
+  },
+  {
+    "id": "math-079",
+    "topic": "geometry",
+    "question": "From an external point P, a tangent PA is drawn to a circle of radius 5 cm with centre O. If OP = 13 cm, the length of tangent PA is:",
+    "options": [
+      "8 cm",
+      "10 cm",
+      "12 cm",
+      "14 cm"
+    ],
+    "answer": 2,
+    "explanation": "Since OA ⊥ PA, by Pythagoras' theorem PA = √(OP² − OA²) = √(13² − 5²) = √(169 − 25) = √144 = 12 cm.",
+    "verified": true,
+    "source": "icse-class-10-maths-syllabus"
+  },
+  {
+    "id": "math-080",
+    "topic": "geometry",
+    "question": "ΔABC ~ ΔDEF with corresponding sides AB = 6 cm and DE = 9 cm. If the perimeter of ΔABC is 24 cm, the perimeter of ΔDEF is:",
+    "options": [
+      "30 cm",
+      "32 cm",
+      "36 cm",
+      "42 cm"
+    ],
+    "answer": 2,
+    "explanation": "For similar triangles, perimeters are in the ratio of corresponding sides: Perimeter(ΔDEF) = 24 × (9/6) = 36 cm.",
+    "verified": true,
+    "source": "icse-class-10-maths-syllabus"
+  },
+  {
+    "id": "math-081",
+    "topic": "mensuration",
+    "question": "Using π = 22/7, the volume of a right circular cylinder of base radius 7 cm and height 10 cm is:",
+    "options": [
+      "440 cm³",
+      "770 cm³",
+      "1540 cm³",
+      "2200 cm³"
+    ],
+    "answer": 2,
+    "explanation": "V = πr²h = (22/7) × 7² × 10 = 22 × 7 × 10 = 1540 cm³.",
+    "verified": true,
+    "source": "icse-class-10-maths-syllabus"
+  },
+  {
+    "id": "math-082",
+    "topic": "mensuration",
+    "question": "The volume of a solid sphere of radius 3 cm (in terms of π) is:",
+    "options": [
+      "12π cm³",
+      "27π cm³",
+      "36π cm³",
+      "48π cm³"
+    ],
+    "answer": 2,
+    "explanation": "V = (4/3)πr³ = (4/3)π × 3³ = 4 × 9π = 36π cm³.",
+    "verified": true,
+    "source": "icse-class-10-maths-syllabus"
+  },
+  {
+    "id": "math-083",
+    "topic": "mensuration",
+    "question": "A solid metallic cone of radius 6 cm and height 12 cm is melted and recast into a solid cylinder of the same radius 6 cm. The height of the cylinder is:",
+    "options": [
+      "2 cm",
+      "4 cm",
+      "6 cm",
+      "8 cm"
+    ],
+    "answer": 1,
+    "explanation": "Equating volumes: πr²h_cyl = (1/3)πr²h_cone. Since r is the same, h_cyl = h_cone / 3 = 12 / 3 = 4 cm.",
+    "verified": true,
+    "source": "icse-class-10-maths-syllabus"
+  },
+  {
+    "id": "math-084",
+    "topic": "mensuration",
+    "question": "Using π = 22/7, the curved surface area of a cylinder of radius 14 cm and height 5 cm is:",
+    "options": [
+      "220 cm²",
+      "350 cm²",
+      "440 cm²",
+      "616 cm²"
+    ],
+    "answer": 2,
+    "explanation": "CSA = 2πrh = 2 × (22/7) × 14 × 5 = 2 × 22 × 2 × 5 = 440 cm².",
+    "verified": true,
+    "source": "icse-class-10-maths-syllabus"
+  },
+  {
+    "id": "math-085",
+    "topic": "trigonometry",
+    "question": "The exact value of tan 60° × cos 30° is:",
+    "options": [
+      "1/2",
+      "√3/2",
+      "3/2",
+      "√3"
+    ],
+    "answer": 2,
+    "explanation": "tan 60° = √3 and cos 30° = √3/2, so tan 60° × cos 30° = √3 × (√3/2) = 3/2.",
+    "verified": true,
+    "source": "icse-class-10-maths-syllabus"
+  },
+  {
+    "id": "math-086",
+    "topic": "trigonometry",
+    "question": "For any acute angle A, the expression (1 + tan²A) cos²A simplifies to:",
+    "options": [
+      "sin²A",
+      "cos²A",
+      "1",
+      "tan²A"
+    ],
+    "answer": 2,
+    "explanation": "Using 1 + tan²A = sec²A, we get sec²A × cos²A = (1/cos²A) × cos²A = 1.",
+    "verified": true,
+    "source": "icse-class-10-maths-syllabus"
+  },
+  {
+    "id": "math-087",
+    "topic": "trigonometry",
+    "question": "If θ is an acute angle and cos θ = 5/13, then the value of cot θ is:",
+    "options": [
+      "5/12",
+      "12/5",
+      "12/13",
+      "13/5"
+    ],
+    "answer": 0,
+    "explanation": "Since sin θ = √(1 − (5/13)²) = 12/13, cot θ = cos θ / sin θ = (5/13) / (12/13) = 5/12.",
+    "verified": true,
+    "source": "icse-class-10-maths-syllabus"
+  },
+  {
+    "id": "math-088",
+    "topic": "trigonometry",
+    "question": "A 10 m long ladder leans against a vertical wall, making an angle of 60° with the horizontal ground. The height of the top of the ladder above the ground is:",
+    "options": [
+      "5 m",
+      "5√2 m",
+      "5√3 m",
+      "10√3 m"
+    ],
+    "answer": 2,
+    "explanation": "Height = hypotenuse × sin 60° = 10 × (√3/2) = 5√3 m.",
+    "verified": true,
+    "source": "icse-class-10-maths-syllabus"
+  },
+  {
+    "id": "math-089",
+    "topic": "coordinate",
+    "question": "The distance between the points A(-3, 4) and B(5, -2) is:",
+    "options": [
+      "6 units",
+      "8 units",
+      "10 units",
+      "14 units"
+    ],
+    "answer": 2,
+    "explanation": "d = √[(5 − (-3))² + (-2 − 4)²] = √(8² + (-6)²) = √(64 + 36) = √100 = 10 units.",
+    "verified": true,
+    "source": "icse-class-10-maths-syllabus"
+  },
+  {
+    "id": "math-090",
+    "topic": "coordinate",
+    "question": "The midpoint of the line segment joining P(4, -6) and Q(-2, 8) is:",
+    "options": [
+      "(1, 1)",
+      "(2, 2)",
+      "(3, -7)",
+      "(1, -1)"
+    ],
+    "answer": 0,
+    "explanation": "Midpoint = ((4 + (-2))/2, (-6 + 8)/2) = (2/2, 2/2) = (1, 1).",
+    "verified": true,
+    "source": "icse-class-10-maths-syllabus"
+  },
+  {
+    "id": "math-091",
+    "topic": "coordinate",
+    "question": "The equation of a straight line having slope 2 and y-intercept -3 is:",
+    "options": [
+      "y = 2x + 3",
+      "y = 2x − 3",
+      "y = −3x + 2",
+      "2y = x − 3"
+    ],
+    "answer": 1,
+    "explanation": "Using slope-intercept form y = mx + c with m = 2 and c = −3 gives y = 2x − 3.",
+    "verified": true,
+    "source": "icse-class-10-maths-syllabus"
+  },
+  {
+    "id": "math-092",
+    "topic": "coordinate",
+    "question": "The image of the point (-5, 7) under reflection in the origin is:",
+    "options": [
+      "(-5, -7)",
+      "(5, 7)",
+      "(5, -7)",
+      "(7, -5)"
+    ],
+    "answer": 2,
+    "explanation": "Reflection in the origin transforms (x, y) to (−x, −y), so (−5, 7) becomes (5, −7).",
+    "verified": true,
+    "source": "icse-class-10-maths-syllabus"
+  },
+  {
+    "id": "math-093",
+    "topic": "statistics",
+    "question": "The arithmetic mean of the observations 8, 12, 15, 20, and 25 is:",
+    "options": [
+      "14",
+      "15",
+      "16",
+      "18"
+    ],
+    "answer": 2,
+    "explanation": "Sum = 8 + 12 + 15 + 20 + 25 = 80. Mean = 80 / 5 = 16.",
+    "verified": true,
+    "source": "icse-class-10-maths-syllabus"
+  },
+  {
+    "id": "math-094",
+    "topic": "statistics",
+    "question": "The median of the ordered dataset 14, 18, 22, 26, 30, 34 is:",
+    "options": [
+      "22",
+      "24",
+      "25",
+      "26"
+    ],
+    "answer": 1,
+    "explanation": "With n = 6 (even), the median is the average of the 3rd and 4th terms: (22 + 26) / 2 = 24.",
+    "verified": true,
+    "source": "icse-class-10-maths-syllabus"
+  },
+  {
+    "id": "math-095",
+    "topic": "statistics",
+    "question": "In the short-cut (assumed mean) method for finding the mean of a frequency distribution, if A = 50, Σfᵢdᵢ = −40, and Σfᵢ = 20, then the mean is:",
+    "options": [
+      "46",
+      "48",
+      "50",
+      "52"
+    ],
+    "answer": 1,
+    "explanation": "Mean = A + (Σfᵢdᵢ / Σfᵢ) = 50 + (−40 / 20) = 50 − 2 = 48.",
+    "verified": true,
+    "source": "icse-class-10-maths-syllabus"
+  },
+  {
+    "id": "math-096",
+    "topic": "probability",
+    "question": "A bag contains 4 red, 5 blue, and 3 green balls. One ball is drawn at random. What is the probability that the ball drawn is NOT blue?",
+    "options": [
+      "5/12",
+      "1/2",
+      "7/12",
+      "3/4"
+    ],
+    "answer": 2,
+    "explanation": "Total balls = 4 + 5 + 3 = 12. Non-blue balls = 4 + 3 = 7. Therefore P(not blue) = 7/12.",
+    "verified": true,
+    "source": "icse-class-10-maths-syllabus"
+  },
+  {
+    "id": "math-097",
+    "topic": "probability",
+    "question": "A fair six-sided die is rolled once. The probability of obtaining a prime number is:",
+    "options": [
+      "1/6",
+      "1/3",
+      "1/2",
+      "2/3"
+    ],
+    "answer": 2,
+    "explanation": "The prime numbers on a standard die are {2, 3, 5} (3 outcomes out of 6). Thus P(prime) = 3/6 = 1/2.",
+    "verified": true,
+    "source": "icse-class-10-maths-syllabus"
+  },
+  {
+    "id": "math-098",
+    "topic": "probability",
+    "question": "One card is drawn at random from a well-shuffled deck of 52 playing cards. What is the probability of drawing a black queen?",
+    "options": [
+      "1/52",
+      "1/26",
+      "1/13",
+      "2/13"
+    ],
+    "answer": 1,
+    "explanation": "There are 2 black queens (Spades and Clubs) in a 52-card deck, so P(black queen) = 2/52 = 1/26.",
+    "verified": true,
+    "source": "icse-class-10-maths-syllabus"
+  },
+  {
+    "id": "math-099",
+    "topic": "commercial",
+    "question": "An investor holds 100 shares of face value ₹50 each in a company declaring an 8% annual dividend. The total annual dividend received is:",
+    "options": [
+      "₹250",
+      "₹400",
+      "₹500",
+      "₹800"
+    ],
+    "answer": 1,
+    "explanation": "Annual dividend = number of shares × face value × (dividend % / 100) = 100 × 50 × (8/100) = ₹400.",
+    "verified": true,
+    "source": "icse-class-10-maths-syllabus"
+  },
+  {
+    "id": "math-100",
+    "topic": "commercial",
+    "question": "An article has a marked price of ₹2,000 and is sold intra-state at a 10% discount. If the GST rate is 18%, the SGST payable is:",
+    "options": [
+      "₹144",
+      "₹162",
+      "₹180",
+      "₹324"
+    ],
+    "answer": 1,
+    "explanation": "Discounted price = ₹2,000 − 10% of ₹2,000 = ₹1,800. For intra-state sale, SGST = half of 18% = 9% of ₹1,800 = ₹162.",
+    "verified": true,
+    "source": "icse-class-10-maths-syllabus"
   }
 ]

@@ -1123,5 +1123,380 @@
     "explanation": "It does not create any income-generating asset to pay for its own interest or repayment.",
     "verified": true,
     "source": "icse-class-10-economics-2025-board"
+  },
+  {
+    "id": "econ-076",
+    "topic": "consumer",
+    "question": "Under the Consumer Protection Act, which right guarantees protection against goods and services hazardous to life and property?",
+    "options": [
+      "Right to Choose",
+      "Right to Safety",
+      "Right to Seek Redressal",
+      "Right to Consumer Education"
+    ],
+    "answer": 1,
+    "explanation": "The Right to Safety protects consumers against the marketing of goods and services that are hazardous to health, life, and property.",
+    "verified": true,
+    "source": "icse-class-10-economics-syllabus"
+  },
+  {
+    "id": "econ-077",
+    "topic": "consumer",
+    "question": "Which certification mark is used in India to guarantee the quality and purity of gold and silver jewellery?",
+    "options": [
+      "AGMARK",
+      "FPO",
+      "BIS Hallmark",
+      "Ecomark"
+    ],
+    "answer": 2,
+    "explanation": "The BIS Hallmark certifies the fineness and purity of precious metal jewellery such as gold and silver in India.",
+    "verified": true,
+    "source": "icse-class-10-economics-syllabus"
+  },
+  {
+    "id": "econ-078",
+    "topic": "consumer",
+    "question": "Which quality certification mark is primarily associated with agricultural food products like pulses, spices, honey, and ghee in India?",
+    "options": [
+      "ISI",
+      "AGMARK",
+      "Hallmark",
+      "ISO 9000"
+    ],
+    "answer": 1,
+    "explanation": "AGMARK is a certification mark employed on agricultural products in India, assuring compliance with standards approved by the Directorate of Marketing and Inspection.",
+    "verified": true,
+    "source": "icse-class-10-economics-syllabus"
+  },
+  {
+    "id": "econ-079",
+    "topic": "consumer",
+    "question": "A shopkeeper insists that a customer must buy a gas stove along with a new LPG cylinder connection. Which consumer right is being violated?",
+    "options": [
+      "Right to Safety",
+      "Right to Choose",
+      "Right to be Heard",
+      "Right to Consumer Education"
+    ],
+    "answer": 1,
+    "explanation": "Forcing a buyer to purchase an unwanted product along with another violates the Right to Choose freely from available alternatives.",
+    "verified": true,
+    "source": "icse-class-10-economics-syllabus"
+  },
+  {
+    "id": "econ-080",
+    "topic": "consumer",
+    "question": "Which consumer right entitles a buyer to know the MRP, ingredients, manufacturing date, and expiry date of a packaged product?",
+    "options": [
+      "Right to be Informed",
+      "Right to Seek Redressal",
+      "Right to Safety",
+      "Right to Choose"
+    ],
+    "answer": 0,
+    "explanation": "The Right to be Informed ensures consumers receive accurate details about quality, quantity, potency, purity, standard, and price of goods.",
+    "verified": true,
+    "source": "icse-class-10-economics-syllabus"
+  },
+  {
+    "id": "econ-081",
+    "topic": "consumer",
+    "question": "The Consumer Protection Act originally enacted in India in 1986 is commonly referred to as:",
+    "options": [
+      "MRTP",
+      "FERA",
+      "COPRA",
+      "SEBI"
+    ],
+    "answer": 2,
+    "explanation": "COPRA stands for the Consumer Protection Act (1986), later replaced by the Consumer Protection Act, 2019.",
+    "verified": true,
+    "source": "icse-class-10-economics-syllabus"
+  },
+  {
+    "id": "econ-082",
+    "topic": "consumer",
+    "question": "The Ecomark label (depicted by an earthen pot) is awarded by BIS to products that are:",
+    "options": [
+      "Imported from abroad",
+      "Environment-friendly",
+      "Made exclusively of silk",
+      "Exempt from GST"
+    ],
+    "answer": 1,
+    "explanation": "Ecomark identifies consumer products that have minimal adverse impact on the environment.",
+    "verified": true,
+    "source": "icse-class-10-economics-syllabus"
+  },
+  {
+    "id": "econ-083",
+    "topic": "consumer",
+    "question": "If a consumer receives defective goods and claims compensation or replacement through a Consumer Commission, which right is exercised?",
+    "options": [
+      "Right to Seek Redressal",
+      "Right to Safety",
+      "Right to Choose",
+      "Right to be Informed"
+    ],
+    "answer": 0,
+    "explanation": "The Right to Seek Redressal allows consumers to claim fair settlement, repair, replacement, or compensation for defective goods or unfair trade practices.",
+    "verified": true,
+    "source": "icse-class-10-economics-syllabus"
+  },
+  {
+    "id": "econ-084",
+    "topic": "market",
+    "question": "Product differentiation through branding, packaging, and advertising is a hallmark feature of:",
+    "options": [
+      "Perfect competition",
+      "Pure monopoly",
+      "Monopolistic competition",
+      "Bilateral monopoly"
+    ],
+    "answer": 2,
+    "explanation": "In monopolistic competition, many firms sell close substitutes that are differentiated by brand, quality, design, or packaging.",
+    "verified": true,
+    "source": "icse-class-10-economics-syllabus"
+  },
+  {
+    "id": "econ-085",
+    "topic": "market",
+    "question": "In which market structure is there a single buyer for a product or factor service?",
+    "options": [
+      "Monopoly",
+      "Monopsony",
+      "Oligopoly",
+      "Perfect competition"
+    ],
+    "answer": 1,
+    "explanation": "Monopsony refers to a market situation in which there is only a single buyer facing many sellers.",
+    "verified": true,
+    "source": "icse-class-10-economics-syllabus"
+  },
+  {
+    "id": "econ-086",
+    "topic": "market",
+    "question": "Under which market form do firms experience the highest degree of mutual interdependence in pricing and output decisions?",
+    "options": [
+      "Perfect competition",
+      "Monopoly",
+      "Oligopoly",
+      "Monopolistic competition"
+    ],
+    "answer": 2,
+    "explanation": "Because oligopoly has only a few large sellers, one firm's price or output change strongly affects its rivals, creating mutual interdependence.",
+    "verified": true,
+    "source": "icse-class-10-economics-syllabus"
+  },
+  {
+    "id": "econ-087",
+    "topic": "market",
+    "question": "Selling costs such as heavy television advertising and free samples are largely absent in:",
+    "options": [
+      "Monopolistic competition",
+      "Oligopoly",
+      "Perfect competition",
+      "Duopoly"
+    ],
+    "answer": 2,
+    "explanation": "Under perfect competition, products are homogeneous and buyers have perfect knowledge, so individual firms have no need for selling costs.",
+    "verified": true,
+    "source": "icse-class-10-economics-syllabus"
+  },
+  {
+    "id": "econ-088",
+    "topic": "market",
+    "question": "Which of the following is the BEST real-world example of monopolistic competition?",
+    "options": [
+      "Indian Railways passenger network",
+      "Toothpaste and soap brands",
+      "Atomic energy generation",
+      "Crude oil cartel"
+    ],
+    "answer": 1,
+    "explanation": "Toothpaste and soaps have numerous competing brands selling differentiated but closely substitutable products.",
+    "verified": true,
+    "source": "icse-class-10-economics-syllabus"
+  },
+  {
+    "id": "econ-089",
+    "topic": "market",
+    "question": "In a perfectly competitive market, the demand curve faced by an individual firm is:",
+    "options": [
+      "Upward sloping",
+      "Vertical straight line",
+      "Horizontal straight line parallel to the X-axis",
+      "Downward sloping and steep"
+    ],
+    "answer": 2,
+    "explanation": "An individual firm is a price taker and can sell any quantity at the prevailing market price, so its demand curve is perfectly elastic (horizontal).",
+    "verified": true,
+    "source": "icse-class-10-economics-syllabus"
+  },
+  {
+    "id": "econ-090",
+    "topic": "production",
+    "question": "In economics, the supply of land for an economy as a whole is considered to be:",
+    "options": [
+      "Perfectly elastic",
+      "Perfectly inelastic (fixed)",
+      "Unitary elastic",
+      "Negatively sloped"
+    ],
+    "answer": 1,
+    "explanation": "Land is a fixed gift of nature; its total quantity cannot be increased or decreased in response to price changes.",
+    "verified": true,
+    "source": "icse-class-10-economics-syllabus"
+  },
+  {
+    "id": "econ-091",
+    "topic": "production",
+    "question": "Machinery, factory buildings, and tools that are used repeatedly in production are classified as:",
+    "options": [
+      "Working capital",
+      "Circulating capital",
+      "Fixed capital",
+      "Debt capital"
+    ],
+    "answer": 2,
+    "explanation": "Fixed capital consists of durable producer goods like machines and buildings that can be used over multiple production cycles.",
+    "verified": true,
+    "source": "icse-class-10-economics-syllabus"
+  },
+  {
+    "id": "econ-092",
+    "topic": "production",
+    "question": "The economic term 'capital formation' refers directly to the creation and growth of:",
+    "options": [
+      "Paper currency circulation",
+      "Physical capital stock such as plants and equipment",
+      "Consumer credit limits",
+      "Government tax receipts"
+    ],
+    "answer": 1,
+    "explanation": "Capital formation is the process of adding to a country's stock of real physical capital like machinery, factories, and infrastructure through saving and investment.",
+    "verified": true,
+    "source": "icse-class-10-economics-syllabus"
+  },
+  {
+    "id": "econ-093",
+    "topic": "production",
+    "question": "The reward earned by an entrepreneur for bearing non-insurable risks and uncertainties of business is:",
+    "options": [
+      "Rent",
+      "Wages",
+      "Interest",
+      "Profit"
+    ],
+    "answer": 3,
+    "explanation": "Entrepreneurs receive profit as their residual reward for organising factors of production and bearing uncertainty.",
+    "verified": true,
+    "source": "icse-class-10-economics-syllabus"
+  },
+  {
+    "id": "econ-094",
+    "topic": "money-banking",
+    "question": "The minimum percentage of total deposits that commercial banks must hold as liquid reserves with the Central Bank is known as:",
+    "options": [
+      "Statutory Liquidity Ratio (SLR)",
+      "Cash Reserve Ratio (CRR)",
+      "Repo Rate",
+      "Bank Rate"
+    ],
+    "answer": 1,
+    "explanation": "CRR is the mandatory fraction of Net Demand and Time Liabilities that commercial banks must keep as cash reserves with the RBI.",
+    "verified": true,
+    "source": "icse-class-10-economics-syllabus"
+  },
+  {
+    "id": "econ-095",
+    "topic": "money-banking",
+    "question": "The open market sale of government securities by the Central Bank during inflation aims to:",
+    "options": [
+      "Increase credit creation by banks",
+      "Absorb excess liquidity and reduce money supply",
+      "Lower the bank rate automatically",
+      "Increase consumer borrowing"
+    ],
+    "answer": 1,
+    "explanation": "Selling securities pulls cash out of the banking system, shrinking excess reserves and curbing inflationary credit expansion.",
+    "verified": true,
+    "source": "icse-class-10-economics-syllabus"
+  },
+  {
+    "id": "econ-096",
+    "topic": "money-banking",
+    "question": "Which type of bank account is generally operated by business firms and offers no interest while allowing unlimited daily withdrawals?",
+    "options": [
+      "Savings Account",
+      "Recurring Deposit Account",
+      "Current Account",
+      "Fixed Deposit Account"
+    ],
+    "answer": 2,
+    "explanation": "Current accounts cater to frequent business transactions with no restriction on withdrawals, typically carrying zero interest.",
+    "verified": true,
+    "source": "icse-class-10-economics-syllabus"
+  },
+  {
+    "id": "econ-097",
+    "topic": "money-banking",
+    "question": "A sustained and general rise in the price level accompanied by a fall in the purchasing power of money is called:",
+    "options": [
+      "Deflation",
+      "Inflation",
+      "Devaluation",
+      "Demonetisation"
+    ],
+    "answer": 1,
+    "explanation": "Inflation denotes a persistent increase in the general price level, meaning each unit of currency buys fewer goods and services.",
+    "verified": true,
+    "source": "icse-class-10-economics-syllabus"
+  },
+  {
+    "id": "econ-098",
+    "topic": "public-finance",
+    "question": "In India, the Goods and Services Tax (GST) is classified as:",
+    "options": [
+      "A direct tax on income",
+      "An indirect tax on goods and services",
+      "A capital receipt",
+      "A non-tax revenue"
+    ],
+    "answer": 1,
+    "explanation": "GST is an indirect tax because its burden can be shifted by the seller onto the final consumer.",
+    "verified": true,
+    "source": "icse-class-10-economics-syllabus"
+  },
+  {
+    "id": "econ-099",
+    "topic": "public-finance",
+    "question": "When the burden (incidence) and impact of a tax fall on the same person, it is known as a:",
+    "options": [
+      "Direct tax",
+      "Indirect tax",
+      "Regressive tax",
+      "Specific duty"
+    ],
+    "answer": 0,
+    "explanation": "Direct taxes like income tax cannot be shifted to someone else; the person legally assessed also bears the final burden.",
+    "verified": true,
+    "source": "icse-class-10-economics-syllabus"
+  },
+  {
+    "id": "econ-100",
+    "topic": "public-finance",
+    "question": "Public debt raised by a government to construct hydroelectric dams, railways, and ports that generate revenue is called:",
+    "options": [
+      "Unproductive debt",
+      "Deadweight debt",
+      "Productive debt",
+      "Compulsory debt"
+    ],
+    "answer": 2,
+    "explanation": "Productive debt creates income-yielding assets that help service the interest and repay the principal over time.",
+    "verified": true,
+    "source": "icse-class-10-economics-syllabus"
   }
 ]

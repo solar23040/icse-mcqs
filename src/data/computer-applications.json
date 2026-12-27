@@ -1,1 +1,902 @@
-[]
+[
+  {
+    "id": "ca-001",
+    "topic": "basics",
+    "question": "Which principle of Object-Oriented Programming wraps data and the methods that operate on it into a single unit called a class?",
+    "options": [
+      "Encapsulation",
+      "Inheritance",
+      "Polymorphism",
+      "Dynamic binding"
+    ],
+    "answer": 0,
+    "explanation": "Encapsulation binds data members and member functions together inside a class, protecting data from outside interference.",
+    "verified": true,
+    "source": "icse-class-10-specimen-computer-2027"
+  },
+  {
+    "id": "ca-002",
+    "topic": "basics",
+    "question": "Which OOP feature allows a class to acquire the properties and behaviours of another existing class?",
+    "options": [
+      "Data abstraction",
+      "Inheritance",
+      "Message passing",
+      "Tokenization"
+    ],
+    "answer": 1,
+    "explanation": "Inheritance enables code reusability by letting a subclass inherit fields and methods from a superclass.",
+    "verified": true,
+    "source": "icse-class-10-computer-2026"
+  },
+  {
+    "id": "ca-003",
+    "topic": "basics",
+    "question": "Representing only the essential features of an object while hiding the background implementation details is known as:",
+    "options": [
+      "Polymorphism",
+      "Abstraction",
+      "Type casting",
+      "Overloading"
+    ],
+    "answer": 1,
+    "explanation": "Abstraction focuses on what an object does rather than how it does it internally.",
+    "verified": true,
+    "source": "icse-class-10-computer-2025"
+  },
+  {
+    "id": "ca-004",
+    "topic": "basics",
+    "question": "In Java, which component translates compiled bytecode into machine code for a specific operating system at runtime?",
+    "options": [
+      "BlueJ editor",
+      "Javadoc tool",
+      "Java Virtual Machine (JVM)",
+      "Java archive (JAR)"
+    ],
+    "answer": 2,
+    "explanation": "The JVM interprets/JIT-compiles platform-independent bytecode into native machine instructions for the host platform.",
+    "verified": true,
+    "source": "icse-class-10-computer-2024"
+  },
+  {
+    "id": "ca-005",
+    "topic": "basics",
+    "question": "How many bytes of memory does a `double` primitive data type occupy in Java?",
+    "options": [
+      "2 bytes",
+      "4 bytes",
+      "6 bytes",
+      "8 bytes"
+    ],
+    "answer": 3,
+    "explanation": "A Java `double` is a 64-bit IEEE 754 floating-point number, which occupies 8 bytes.",
+    "verified": true,
+    "source": "icse-class-10-computer-2023"
+  },
+  {
+    "id": "ca-006",
+    "topic": "basics",
+    "question": "How many bytes are allocated for a `char` primitive variable in Java because it uses Unicode?",
+    "options": [
+      "2 bytes",
+      "1 byte",
+      "4 bytes",
+      "8 bytes"
+    ],
+    "answer": 0,
+    "explanation": "Unlike C/C++ ASCII chars, Java uses 16-bit Unicode characters, so `char` occupies 2 bytes.",
+    "verified": true,
+    "source": "icse-class-10-computer-2022"
+  },
+  {
+    "id": "ca-007",
+    "topic": "basics",
+    "question": "Which of the following is the default value of a `boolean` instance variable in Java?",
+    "options": [
+      "true",
+      "false",
+      "0",
+      "null"
+    ],
+    "answer": 1,
+    "explanation": "Java initializes `boolean` instance variables to `false` by default if no explicit value is assigned.",
+    "verified": true,
+    "source": "icse-class-10-computer-2021"
+  },
+  {
+    "id": "ca-008",
+    "topic": "basics",
+    "question": "Which of the following is NOT a valid Java identifier?",
+    "options": [
+      "_totalScore",
+      "sum$1",
+      "2ndValue",
+      "className"
+    ],
+    "answer": 2,
+    "explanation": "Identifiers in Java cannot begin with a digit, so `2ndValue` is invalid.",
+    "verified": true,
+    "source": "icse-class-10-computer-2020"
+  },
+  {
+    "id": "ca-009",
+    "topic": "basics",
+    "question": "Which escape sequence moves the cursor to a horizontal tab stop in Java output?",
+    "options": [
+      "\\n",
+      "\\b",
+      "\\r",
+      "\\t"
+    ],
+    "answer": 3,
+    "explanation": "`\\t` inserts a horizontal tab character, whereas `\\n` inserts a newline, `\\b` a backspace, and `\\r` a carriage return.",
+    "verified": true,
+    "source": "icse-class-10-computer-2019"
+  },
+  {
+    "id": "ca-010",
+    "topic": "basics",
+    "question": "Converting a primitive value into its corresponding wrapper class object automatically by the compiler is called:",
+    "options": [
+      "Autoboxing",
+      "Unboxing",
+      "Explicit casting",
+      "Type demotion"
+    ],
+    "answer": 0,
+    "explanation": "Autoboxing automatically wraps a primitive (like `int`) into its wrapper object (like `Integer`).",
+    "verified": true,
+    "source": "icse-class-10-specimen-computer-2027"
+  },
+  {
+    "id": "ca-011",
+    "topic": "basics",
+    "question": "What is the value of `b` after executing the statements: `int a = 5; int b = a++ + ++a + a;`?",
+    "options": [
+      "17",
+      "19",
+      "18",
+      "20"
+    ],
+    "answer": 1,
+    "explanation": "`a++` evaluates to 5 (`a` becomes 6), `++a` increments `a` to 7 and evaluates to 7, and the final `a` is 7; total is 5 + 7 + 7 = 19.",
+    "verified": true,
+    "source": "icse-class-10-computer-2026"
+  },
+  {
+    "id": "ca-012",
+    "topic": "basics",
+    "question": "Evaluate the Java expression `x / y * 2 + x % y` when `int x = 17, y = 5;`:",
+    "options": [
+      "6",
+      "9",
+      "8",
+      "10"
+    ],
+    "answer": 2,
+    "explanation": "Integer division gives `17 / 5 = 3`, then `3 * 2 = 6`, and `17 % 5 = 2`, so `6 + 2 = 8`.",
+    "verified": true,
+    "source": "icse-class-10-computer-2025"
+  },
+  {
+    "id": "ca-013",
+    "topic": "basics",
+    "question": "What is the final value of `n` after running: `int n = 7; n += n++ + ++n + --n;`?",
+    "options": [
+      "29",
+      "30",
+      "32",
+      "31"
+    ],
+    "answer": 3,
+    "explanation": "`n += expr` expands to `n = 7 + (n++ + ++n + --n)`. Inside parentheses: `7 + 9 + 8 = 24`. Adding the initial `7` gives `31`.",
+    "verified": true,
+    "source": "icse-class-10-computer-2024"
+  },
+  {
+    "id": "ca-014",
+    "topic": "basics",
+    "question": "Which of the following is the output of `char c = 'A'; System.out.println((char)(c + 32) + \" \" + (c + 2));`?",
+    "options": [
+      "a 67",
+      "97 67",
+      "a C",
+      "65 67"
+    ],
+    "answer": 0,
+    "explanation": "ASCII `'A'` is 65. Casting `65 + 32 = 97` to `char` gives `'a'`, while `c + 2` remains the `int` value `67`.",
+    "verified": true,
+    "source": "icse-class-10-computer-2023"
+  },
+  {
+    "id": "ca-015",
+    "topic": "basics",
+    "question": "What is stored in `max` by `int p = 8, q = 12, r = 6; int max = (p > q) ? (p > r ? p : r) : (q > r ? q : r);`?",
+    "options": [
+      "8",
+      "12",
+      "6",
+      "26"
+    ],
+    "answer": 1,
+    "explanation": "`p > q` (8 > 12) is false, so the second branch `q > r ? q : r` executes, giving `12`.",
+    "verified": true,
+    "source": "icse-class-10-computer-2022"
+  },
+  {
+    "id": "ca-016",
+    "topic": "basics",
+    "question": "What is printed by: `int s = 5; boolean res = (s > 10) && (++s > 5); System.out.println(res + \" \" + s);`?",
+    "options": [
+      "true 6",
+      "false 6",
+      "false 5",
+      "true 5"
+    ],
+    "answer": 2,
+    "explanation": "Because `&&` is short-circuiting and `s > 10` is false, `++s > 5` is never evaluated, so `s` remains `5`.",
+    "verified": true,
+    "source": "icse-class-10-computer-2021"
+  },
+  {
+    "id": "ca-017",
+    "topic": "basics",
+    "question": "Which output is produced by `System.out.println(10 + 20 + \"Java\");` followed by `System.out.println(\"Java\" + 10 + 20);`?",
+    "options": [
+      "1020Java and Java1020",
+      "30Java and Java30",
+      "1020Java and Java30",
+      "30Java and Java1020"
+    ],
+    "answer": 3,
+    "explanation": "The `+` operator evaluates left-to-right: `10 + 20` adds as integers to `30` before concatenating `\"Java\"`, whereas `\"Java\" + 10` becomes a string first.",
+    "verified": true,
+    "source": "icse-class-10-computer-2018"
+  },
+  {
+    "id": "ca-018",
+    "topic": "basics",
+    "question": "Which `Scanner` method is used to read an entire line of text including spaces until the Enter key is pressed?",
+    "options": [
+      "nextLine()",
+      "next()",
+      "nextChar()",
+      "nextWord()"
+    ],
+    "answer": 0,
+    "explanation": "`nextLine()` consumes and returns all characters up to the newline, whereas `next()` stops at whitespace.",
+    "verified": true,
+    "source": "icse-class-10-specimen-computer-2027"
+  },
+  {
+    "id": "ca-019",
+    "topic": "basics",
+    "question": "Which package must be explicitly imported to use the `Scanner` class in a Java program?",
+    "options": [
+      "java.lang",
+      "java.util",
+      "java.io",
+      "java.net"
+    ],
+    "answer": 1,
+    "explanation": "`Scanner` belongs to the `java.util` package, while `java.lang` is imported automatically by default.",
+    "verified": true,
+    "source": "icse-class-10-computer-2026"
+  },
+  {
+    "id": "ca-020",
+    "topic": "basics",
+    "question": "Which of the following data types is NOT permitted as the controlling expression of a `switch` statement in Java?",
+    "options": [
+      "int",
+      "char",
+      "double",
+      "String"
+    ],
+    "answer": 2,
+    "explanation": "Java `switch` statements do not support floating-point types (`float` or `double`).",
+    "verified": true,
+    "source": "icse-class-10-computer-2025"
+  },
+  {
+    "id": "ca-021",
+    "topic": "basics",
+    "question": "What is the value of `out` after executing: `int ch = 2, out = 0; switch (ch) { case 1: out += 10; case 2: out += 20; case 3: out += 30; break; default: out += 40; }`?",
+    "options": [
+      "20",
+      "60",
+      "90",
+      "50"
+    ],
+    "answer": 3,
+    "explanation": "Execution enters `case 2` (`out = 20`) and falls through into `case 3` (`out = 50`) because there is no `break` after `case 2`.",
+    "verified": true,
+    "source": "icse-class-10-computer-2024"
+  },
+  {
+    "id": "ca-022",
+    "topic": "basics",
+    "question": "Which loop in Java is guaranteed to execute its body at least once, even when the test condition is initially false?",
+    "options": [
+      "do-while loop",
+      "while loop",
+      "for loop",
+      "Enhanced for-each loop"
+    ],
+    "answer": 0,
+    "explanation": "A `do-while` loop is an exit-controlled loop that checks its condition only after executing the loop body once.",
+    "verified": true,
+    "source": "icse-class-10-computer-2023"
+  },
+  {
+    "id": "ca-023",
+    "topic": "basics",
+    "question": "How many times does the loop body execute and what is `i` afterwards in: `int i = 10, c = 0; do { c++; i += 2; } while (i < 10);`?",
+    "options": [
+      "0 times, i = 10",
+      "1 time, i = 12",
+      "1 time, i = 10",
+      "Infinite loop"
+    ],
+    "answer": 1,
+    "explanation": "Because `do-while` checks the condition at the end, the body executes once (`c = 1`, `i = 12`), and then `12 < 10` is false so the loop terminates.",
+    "verified": true,
+    "source": "icse-class-10-computer-2022"
+  },
+  {
+    "id": "ca-024",
+    "topic": "basics",
+    "question": "What is the value of `sum` after: `int sum = 0; for (int i = 1; i <= 6; i++) { if (i % 3 == 0) continue; sum += i; }`?",
+    "options": [
+      "21",
+      "9",
+      "12",
+      "15"
+    ],
+    "answer": 2,
+    "explanation": "`continue` skips `i = 3` and `i = 6`, so `sum` accumulates `1 + 2 + 4 + 5 = 12`.",
+    "verified": true,
+    "source": "icse-class-10-computer-2021"
+  },
+  {
+    "id": "ca-025",
+    "topic": "basics",
+    "question": "How many times does `cnt++` run in: `int cnt = 0; for (int i = 1; i <= 4; i++) { for (int j = 1; j <= i; j++) { cnt++; } }`?",
+    "options": [
+      "16",
+      "8",
+      "12",
+      "10"
+    ],
+    "answer": 3,
+    "explanation": "The inner loop runs `1 + 2 + 3 + 4 = 10` times across the four outer iterations.",
+    "verified": true,
+    "source": "icse-class-10-computer-2020"
+  },
+  {
+    "id": "ca-026",
+    "topic": "basics",
+    "question": "What are the values returned by `Math.ceil(-4.3)` and `Math.floor(-4.3)` respectively in Java?",
+    "options": [
+      "-4.0 and -5.0",
+      "-5.0 and -4.0",
+      "-4.0 and -4.0",
+      "-5.0 and -5.0"
+    ],
+    "answer": 0,
+    "explanation": "`Math.ceil()` rounds up toward positive infinity (`-4.0`), and `Math.floor()` rounds down toward negative infinity (`-5.0`).",
+    "verified": true,
+    "source": "icse-class-10-computer-2019"
+  },
+  {
+    "id": "ca-027",
+    "topic": "basics",
+    "question": "What do `Math.rint(3.5)` and `Math.rint(2.5)` return in Java?",
+    "options": [
+      "4.0 and 3.0",
+      "4.0 and 2.0",
+      "3.0 and 2.0",
+      "3.0 and 3.0"
+    ],
+    "answer": 1,
+    "explanation": "`Math.rint()` rounds half-way values to the nearest even integer as a `double`, giving `4.0` for `3.5` and `2.0` for `2.5`.",
+    "verified": true,
+    "source": "icse-class-10-specimen-computer-2027"
+  },
+  {
+    "id": "ca-028",
+    "topic": "basics",
+    "question": "What is the output of `System.out.println(Math.round(-3.5) + \" \" + Math.round(3.5));`?",
+    "options": [
+      "-4 4",
+      "-4 3",
+      "-3 4",
+      "-3 3"
+    ],
+    "answer": 2,
+    "explanation": "`Math.round(x)` returns the closest integer using `floor(x + 0.5)`, so `floor(-3.0) = -3` and `floor(4.0) = 4`.",
+    "verified": true,
+    "source": "icse-class-10-computer-2026"
+  },
+  {
+    "id": "ca-029",
+    "topic": "basics",
+    "question": "What values are returned by `Math.pow(2, 3)` and `Math.cbrt(-27)` in Java?",
+    "options": [
+      "8 and -3",
+      "8.0 and NaN",
+      "6.0 and -3.0",
+      "8.0 and -3.0"
+    ],
+    "answer": 3,
+    "explanation": "Both `Math.pow()` and `Math.cbrt()` return `double` values; `2^3 = 8.0` and the cube root of `-27` is `-3.0`.",
+    "verified": true,
+    "source": "icse-class-10-computer-2025"
+  },
+  {
+    "id": "ca-030",
+    "topic": "basics",
+    "question": "What is returned by `Character.isLetterOrDigit('@')` and `Integer.parseInt(\"42\") + 8`?",
+    "options": [
+      "false and 50",
+      "true and 50",
+      "false and 428",
+      "true and 428"
+    ],
+    "answer": 0,
+    "explanation": "`'@'` is neither a letter nor a digit so it returns `false`, and `Integer.parseInt(\"42\")` returns the `int` `42`, giving `42 + 8 = 50`.",
+    "verified": true,
+    "source": "icse-class-10-computer-2018"
+  },
+  {
+    "id": "ca-031",
+    "topic": "general",
+    "question": "Which combination uniquely defines a method signature in Java?",
+    "options": [
+      "Method name and parameter list",
+      "Return type and method name",
+      "Access specifier and return type",
+      "Return type and parameter names"
+    ],
+    "answer": 0,
+    "explanation": "A Java method signature consists strictly of the method's name and the number, order, and types of its parameters.",
+    "verified": true,
+    "source": "icse-class-10-specimen-computer-2027"
+  },
+  {
+    "id": "ca-032",
+    "topic": "general",
+    "question": "A method that does NOT modify the state of the calling object and always returns the same output for the same inputs is called:",
+    "options": [
+      "An impure method",
+      "A pure method",
+      "A recursive method",
+      "A constructor"
+    ],
+    "answer": 1,
+    "explanation": "Pure functions (accessors) have no side effects and do not alter object state.",
+    "verified": true,
+    "source": "icse-class-10-computer-2026"
+  },
+  {
+    "id": "ca-033",
+    "topic": "general",
+    "question": "When a primitive data type such as `int` is passed to a method in Java, which parameter-passing mechanism is used?",
+    "options": [
+      "Pass by reference",
+      "Pass by pointer",
+      "Pass by value",
+      "Pass by address"
+    ],
+    "answer": 2,
+    "explanation": "Java copies the value of primitive arguments into the formal parameters, so changes inside the method do not affect the original variable.",
+    "verified": true,
+    "source": "icse-class-10-computer-2025"
+  },
+  {
+    "id": "ca-034",
+    "topic": "general",
+    "question": "Defining multiple methods in the same class with the same name but different parameter lists is an example of:",
+    "options": [
+      "Method overriding",
+      "Data hiding",
+      "Encapsulation",
+      "Method overloading"
+    ],
+    "answer": 3,
+    "explanation": "Method overloading implements compile-time polymorphism by differentiating methods via their parameter count or types.",
+    "verified": true,
+    "source": "icse-class-10-computer-2024"
+  },
+  {
+    "id": "ca-035",
+    "topic": "general",
+    "question": "Which statement about a `static` method in a Java class is true?",
+    "options": [
+      "It can be called using the class name without creating an object",
+      "It can directly access non-static instance variables without an object",
+      "It must always have a `void` return type",
+      "It cannot accept parameters"
+    ],
+    "answer": 0,
+    "explanation": "`static` methods belong to the class rather than any instance, so they are invoked via `ClassName.methodName()`.",
+    "verified": true,
+    "source": "icse-class-10-computer-2023"
+  },
+  {
+    "id": "ca-036",
+    "topic": "general",
+    "question": "How many values can a single Java method return directly using a `return` statement?",
+    "options": [
+      "Unlimited values",
+      "At most one value",
+      "Two values",
+      "Only primitive values"
+    ],
+    "answer": 1,
+    "explanation": "A Java method can return only one value (or object/array reference) at a time, or none if declared `void`.",
+    "verified": true,
+    "source": "icse-class-10-computer-2022"
+  },
+  {
+    "id": "ca-037",
+    "topic": "general",
+    "question": "Which of the following statements about Java constructors is true?",
+    "options": [
+      "A constructor must declare `void` as its return type",
+      "A constructor is inherited by subclasses",
+      "A constructor has the exact same name as its class and no return type",
+      "A constructor can only be called explicitly after object creation"
+    ],
+    "answer": 2,
+    "explanation": "Constructors initialize new objects, must match the class name exactly, and never specify a return type (not even `void`).",
+    "verified": true,
+    "source": "icse-class-10-computer-2021"
+  },
+  {
+    "id": "ca-038",
+    "topic": "general",
+    "question": "When is a constructor automatically invoked in Java?",
+    "options": [
+      "When the program exits",
+      "When a class is compiled",
+      "When a static variable is declared",
+      "When an object is created using the `new` keyword"
+    ],
+    "answer": 3,
+    "explanation": "The `new` operator allocates memory for the object and immediately invokes the matching constructor to initialize it.",
+    "verified": true,
+    "source": "icse-class-10-computer-2020"
+  },
+  {
+    "id": "ca-039",
+    "topic": "general",
+    "question": "Which keyword is used inside a constructor or instance method to refer to the current object when a parameter shadows an instance variable?",
+    "options": [
+      "this",
+      "super",
+      "static",
+      "final"
+    ],
+    "answer": 0,
+    "explanation": "`this.variable` disambiguates the current object's instance field from a local variable or parameter with the same name.",
+    "verified": true,
+    "source": "icse-class-10-computer-2019"
+  },
+  {
+    "id": "ca-040",
+    "topic": "general",
+    "question": "What happens if a class defines a parameterized constructor but no non-parameterized constructor, and code executes `new MyClass()`?",
+    "options": [
+      "Java still supplies the default constructor automatically",
+      "A compile-time error occurs",
+      "All fields are initialized to -1",
+      "It runs the parameterized constructor with zeroes"
+    ],
+    "answer": 1,
+    "explanation": "Java provides a default no-arg constructor only when no constructors are explicitly defined in the class.",
+    "verified": true,
+    "source": "icse-class-10-specimen-computer-2027"
+  },
+  {
+    "id": "ca-041",
+    "topic": "general",
+    "question": "Which access specifier restricts a class member so that it is accessible ONLY within the same class where it is declared?",
+    "options": [
+      "protected",
+      "default (package-private)",
+      "private",
+      "public"
+    ],
+    "answer": 2,
+    "explanation": "`private` members provide the strictest encapsulation and cannot be accessed directly from outside their declaring class.",
+    "verified": true,
+    "source": "icse-class-10-computer-2026"
+  },
+  {
+    "id": "ca-042",
+    "topic": "general",
+    "question": "Which access specifier allows a member to be accessed within the same package AND by subclasses in other packages?",
+    "options": [
+      "private",
+      "default",
+      "static",
+      "protected"
+    ],
+    "answer": 3,
+    "explanation": "`protected` grants visibility to classes in the same package as well as subclasses located in different packages.",
+    "verified": true,
+    "source": "icse-class-10-computer-2025"
+  },
+  {
+    "id": "ca-043",
+    "topic": "general",
+    "question": "Which type of variable has only ONE shared copy created per class regardless of how many objects are instantiated?",
+    "options": [
+      "Class (static) variable",
+      "Instance variable",
+      "Local variable",
+      "Parameter variable"
+    ],
+    "answer": 0,
+    "explanation": "A `static` (class) variable is stored once at the class level and shared by every instance of that class.",
+    "verified": true,
+    "source": "icse-class-10-computer-2024"
+  },
+  {
+    "id": "ca-044",
+    "topic": "general",
+    "question": "Given `int[] arr = {12, 5, 19, 8, 25};`, what are the values of `arr.length`, `arr[3]`, and `arr[1] + arr[4]`?",
+    "options": [
+      "4, 19, 30",
+      "5, 8, 30",
+      "5, 19, 33",
+      "4, 8, 33"
+    ],
+    "answer": 1,
+    "explanation": "The array has 5 elements (indices 0–4): `arr[3]` is `8`, `arr[1]` is `5`, and `arr[4]` is `25`, so `5 + 25 = 30`.",
+    "verified": true,
+    "source": "icse-class-10-computer-2023"
+  },
+  {
+    "id": "ca-045",
+    "topic": "general",
+    "question": "Which runtime exception is thrown when a program tries to access `arr[5]` on an array declared as `int[] arr = new int[5];`?",
+    "options": [
+      "NullPointerException",
+      "ArithmeticException",
+      "ArrayIndexOutOfBoundsException",
+      "NumberFormatException"
+    ],
+    "answer": 2,
+    "explanation": "Valid indices for a 5-element array are `0` through `4`; accessing index `5` throws `ArrayIndexOutOfBoundsException`.",
+    "verified": true,
+    "source": "icse-class-10-computer-2022"
+  },
+  {
+    "id": "ca-046",
+    "topic": "general",
+    "question": "Given `int[][] m = {{1, 2, 3}, {4, 5, 6}};`, what are `m.length`, `m[0].length`, and `m[1][2]`?",
+    "options": [
+      "3, 2, 5",
+      "2, 3, 5",
+      "3, 2, 6",
+      "2, 3, 6"
+    ],
+    "answer": 3,
+    "explanation": "`m` has 2 rows (`m.length = 2`), each with 3 columns (`m[0].length = 3`), and row 1 column 2 holds `6`.",
+    "verified": true,
+    "source": "icse-class-10-computer-2021"
+  },
+  {
+    "id": "ca-047",
+    "topic": "general",
+    "question": "What are the elements of `b` after: `int[] b = {2, 4, 6, 8}; for (int i = 0; i < b.length - 1; i++) { b[i] = b[i] + b[i + 1]; }`?",
+    "options": [
+      "6, 10, 14, 8",
+      "6, 10, 14, 16",
+      "2, 6, 12, 20",
+      "6, 8, 10, 8"
+    ],
+    "answer": 0,
+    "explanation": "Each element up to index 2 becomes the sum of itself and the next element: `2+4=6`, `4+6=10`, `6+8=14`; `b[3]` remains `8`.",
+    "verified": true,
+    "source": "icse-class-10-computer-2020"
+  },
+  {
+    "id": "ca-048",
+    "topic": "general",
+    "question": "What is the key syntactic difference between finding the length of an array and the length of a `String` in Java?",
+    "options": [
+      "Arrays use `.length()` and Strings use `.length`",
+      "Arrays use `.length` (property) and Strings use `.length()` (method)",
+      "Both use `.size()`",
+      "Arrays use `.count()` and Strings use `.length()`"
+    ],
+    "answer": 1,
+    "explanation": "Array size is stored in the `length` field, while `String` exposes length via the `length()` method.",
+    "verified": true,
+    "source": "icse-class-10-computer-2019"
+  },
+  {
+    "id": "ca-049",
+    "topic": "general",
+    "question": "What does `\"COMPUTER\".substring(2, 5)` return in Java?",
+    "options": [
+      "OMPU",
+      "MPUT",
+      "MPU",
+      "OMP"
+    ],
+    "answer": 2,
+    "explanation": "`substring(beginIndex, endIndex)` includes index `2` (`M`) up to `endIndex - 1 = 4` (`U`), returning `\"MPU\"`.",
+    "verified": true,
+    "source": "icse-class-10-specimen-computer-2027"
+  },
+  {
+    "id": "ca-050",
+    "topic": "general",
+    "question": "What does `\"INFORMATION\".substring(4)` return in Java?",
+    "options": [
+      "ORMATION",
+      "MATION",
+      "NFORMATION",
+      "RMATION"
+    ],
+    "answer": 3,
+    "explanation": "Indices of `\"INFORMATION\"`: 0=I, 1=N, 2=F, 3=O, 4=R; starting at index 4 through the end yields `\"RMATION\"`.",
+    "verified": true,
+    "source": "icse-class-10-computer-2026"
+  },
+  {
+    "id": "ca-051",
+    "topic": "general",
+    "question": "Given `String s = \"COMPUTER\";`, what does `s.charAt(s.length() - 1)` return?",
+    "options": [
+      "'R'",
+      "'E'",
+      "'T'",
+      "StringIndexOutOfBoundsException"
+    ],
+    "answer": 0,
+    "explanation": "`s.length()` is 8, so index `8 - 1 = 7` returns the last character `'R'`.",
+    "verified": true,
+    "source": "icse-class-10-computer-2025"
+  },
+  {
+    "id": "ca-052",
+    "topic": "general",
+    "question": "For `String s = \"APPLICATIONS\";`, what are `s.indexOf('P')` and `s.lastIndexOf('P')`?",
+    "options": [
+      "1 and 3",
+      "1 and 2",
+      "2 and 3",
+      "0 and 2"
+    ],
+    "answer": 1,
+    "explanation": "In `\"APPLICATIONS\"`, `'P'` first appears at index `1` and last appears at index `2`.",
+    "verified": true,
+    "source": "icse-class-10-computer-2024"
+  },
+  {
+    "id": "ca-053",
+    "topic": "general",
+    "question": "What values are returned by `\"BLUE\".compareTo(\"BLUEJ\")` and `\"CAT\".compareTo(\"BAT\")`?",
+    "options": [
+      "1 and -1",
+      "0 and 1",
+      "-1 and 1",
+      "-1 and 0"
+    ],
+    "answer": 2,
+    "explanation": "When one string is a prefix of the other, `compareTo()` returns the length difference (`4 - 5 = -1`). Otherwise it returns the Unicode difference of the first mismatching characters (`'C' - 'B' = 1`).",
+    "verified": true,
+    "source": "icse-class-10-computer-2023"
+  },
+  {
+    "id": "ca-054",
+    "topic": "general",
+    "question": "What is the output of `System.out.println(\"MALAYALAM\".replace('A', 'E'));`?",
+    "options": [
+      "MELAYALAM",
+      "MELEYALAM",
+      "MALEYELEM",
+      "MELEYELEM"
+    ],
+    "answer": 3,
+    "explanation": "`replace(char oldChar, char newChar)` replaces every occurrence of `'A'` with `'E'`, producing `\"MELEYELEM\"`.",
+    "verified": true,
+    "source": "icse-class-10-computer-2022"
+  },
+  {
+    "id": "ca-055",
+    "topic": "general",
+    "question": "What is returned by `\"  ICSE 2026  \".trim().length()`?",
+    "options": [
+      "9",
+      "13",
+      "8",
+      "11"
+    ],
+    "answer": 0,
+    "explanation": "`trim()` removes leading and trailing spaces only, leaving `\"ICSE 2026\"` (including the internal space), whose length is `9`.",
+    "verified": true,
+    "source": "icse-class-10-computer-2021"
+  },
+  {
+    "id": "ca-056",
+    "topic": "general",
+    "question": "What is printed by `System.out.println(String.valueOf(25) + 15);`?",
+    "options": [
+      "40",
+      "2515",
+      "25 15",
+      "1525"
+    ],
+    "answer": 1,
+    "explanation": "`String.valueOf(25)` converts `25` to the string `\"25\"`, so `+ 15` performs string concatenation and yields `\"2515\"`.",
+    "verified": true,
+    "source": "icse-class-10-computer-2020"
+  },
+  {
+    "id": "ca-057",
+    "topic": "general",
+    "question": "What is the output of `System.out.println(\"java\".equals(\"Java\") + \" \" + \"java\".equalsIgnoreCase(\"Java\"));`?",
+    "options": [
+      "true true",
+      "false false",
+      "false true",
+      "true false"
+    ],
+    "answer": 2,
+    "explanation": "`equals()` is case-sensitive (`false`), while `equalsIgnoreCase()` ignores letter casing (`true`).",
+    "verified": true,
+    "source": "icse-class-10-computer-2019"
+  },
+  {
+    "id": "ca-058",
+    "topic": "general",
+    "question": "What is the array `{64, 34, 25, 12, 22}` after ONE complete pass of ascending bubble sort?",
+    "options": [
+      "12, 34, 25, 64, 22",
+      "12, 22, 25, 34, 64",
+      "34, 25, 12, 64, 22",
+      "34, 25, 12, 22, 64"
+    ],
+    "answer": 3,
+    "explanation": "In pass 1, the largest value `64` swaps rightward past each smaller neighbour until it settles at the end: `{34, 25, 12, 22, 64}`.",
+    "verified": true,
+    "source": "icse-class-10-specimen-computer-2027"
+  },
+  {
+    "id": "ca-059",
+    "topic": "general",
+    "question": "Which prerequisite MUST hold true for Binary Search to work correctly on a 1D array?",
+    "options": [
+      "The array elements must be sorted in ascending or descending order",
+      "The array length must be a power of 2",
+      "All elements must be distinct positive integers",
+      "The array must contain an even number of elements"
+    ],
+    "answer": 0,
+    "explanation": "Binary search repeatedly discards half of the search space based on order comparison, which only works on sorted arrays.",
+    "verified": true,
+    "source": "icse-class-10-computer-2026"
+  },
+  {
+    "id": "ca-060",
+    "topic": "general",
+    "question": "When performing binary search for key `60` in `{10, 20, 30, 40, 50, 60, 70}` using `mid = (low + high) / 2`, which `mid` indices are checked?",
+    "options": [
+      "Index 3, then index 4",
+      "Index 3, then index 5",
+      "Index 4, then index 5",
+      "Index 3, then index 6"
+    ],
+    "answer": 1,
+    "explanation": "Step 1: `low=0, high=6, mid=3` (`40 < 60`), so `low` becomes `4`. Step 2: `low=4, high=6, mid=5` (`60 == 60`), found!",
+    "verified": true,
+    "source": "icse-class-10-computer-2018"
+  }
+]

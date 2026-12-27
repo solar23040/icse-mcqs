@@ -10,6 +10,17 @@
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Noto+Sans+Devanagari:wght@400;500;600;700&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;0,8..60,700;1,8..60,400&display=swap" rel="stylesheet" />
   <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 36 36'%3E%3Crect width='36' height='36' rx='8' fill='%231b365d'/%3E%3Ctext x='18' y='25' text-anchor='middle' font-family='Georgia,serif' font-size='21' font-weight='700' fill='%23ffffff'%3EX%3C/text%3E%3C/svg%3E" />
   <link rel="stylesheet" href="styles.css" />
+  <script>
+    (function () {
+      try {
+        var stored = localStorage.getItem("theme");
+        var prefersDark = window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches;
+        var isDark = stored === "dark" || (stored !== "light" && prefersDark);
+        document.documentElement.classList.toggle("dark", isDark);
+        document.documentElement.style.colorScheme = isDark ? "dark" : "light";
+      } catch (e) {}
+    })();
+  </script>
 </head>
 <body>
   <header class="site-header" role="banner">
@@ -28,6 +39,7 @@
         <button id="nav-search" class="nav-tab" data-view="search" type="button">Chapter Search</button>
         <button id="nav-archive" class="nav-tab" data-view="archive" type="button">2027 Specimen &amp; PYQs</button>
         <button id="nav-rules" class="nav-tab" data-view="rules" type="button">Pattern &amp; Rules</button>
+        <button id="theme-toggle" class="tool-btn ghost theme-toggle-btn" type="button" title="Toggle dark mode" aria-label="Toggle dark mode">🌙</button>
       </nav>
     </div>
   </header>
@@ -105,6 +117,7 @@
             </select>
           </div>
           <span id="mcq-score-chip" class="score-chip hidden" aria-live="polite">MCQs: 0 / 0</span>
+          <span id="total-score-chip" class="score-chip total hidden" aria-live="polite" title="Combined MCQ + self-graded structured marks">Total: 0 / 80</span>
         </div>
 
         <div class="toolbar-right">
@@ -125,7 +138,8 @@
           </button>
           <button id="toggle-all-answers" class="tool-btn secondary" type="button">Show All Answers</button>
           <a id="json-paper-link" class="tool-btn ghost" href="json/history.json" target="_blank" rel="noopener noreferrer" title="Open raw JSON for this subject paper">JSON ↗</a>
-          <button id="print-paper" class="tool-btn primary" type="button">Print Paper</button>
+          <button id="print-paper" class="tool-btn primary" type="button" title="Print question paper only (answers hidden)">Print Paper</button>
+          <button id="print-key" class="tool-btn secondary" type="button" title="Print paper with full marking scheme and answers">Print Key</button>
         </div>
       </div>
 
@@ -179,9 +193,15 @@
   <script src="data/biology.js"></script>
   <script src="data/mass-media.js"></script>
   <script src="data/syllabus-rules.js"></script>
-  <script src="data/reshuffle-pool.js"></script>
   <script src="generator.js"></script>
   <script src="search.js"></script>
   <script src="app.js"></script>
+  <script>
+    if ("serviceWorker" in navigator && location.protocol.startsWith("http")) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register("/sw.js").catch(function () {});
+      });
+    }
+  </script>
 </body>
 </html>

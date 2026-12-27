@@ -1318,5 +1318,185 @@
     "explanation": "Prevent injuries and prepare muscles, joints, and cardiovascular system for intense activity.",
     "verified": true,
     "source": "icse-class-10-physical-education-2025-board"
+  },
+  {
+    "id": "pe-089",
+    "topic": "nutrition",
+    "question": "Which vitamin deficiency causes rickets in children, leading to soft and weak bones?",
+    "options": [
+      "Vitamin A",
+      "Vitamin B1",
+      "Vitamin C",
+      "Vitamin D"
+    ],
+    "answer": 3,
+    "explanation": "Vitamin D is essential for calcium absorption and bone mineralisation; its deficiency causes rickets in children.",
+    "verified": true,
+    "source": "icse-class-10-physical-education-syllabus"
+  },
+  {
+    "id": "pe-090",
+    "topic": "nutrition",
+    "question": "Which macronutrient serves as the body's primary and quickest source of energy during moderate-to-vigorous exercise?",
+    "options": [
+      "Proteins",
+      "Carbohydrates",
+      "Vitamins",
+      "Minerals"
+    ],
+    "answer": 1,
+    "explanation": "Carbohydrates are broken down rapidly into glucose and glycogen to fuel working muscles during physical activity.",
+    "verified": true,
+    "source": "icse-class-10-physical-education-syllabus"
+  },
+  {
+    "id": "pe-091",
+    "topic": "nutrition",
+    "question": "An athlete experiencing iron deficiency is most likely to suffer from reduced oxygen transport and fatigue due to:",
+    "options": [
+      "Scurvy",
+      "Anaemia",
+      "Goitre",
+      "Beriberi"
+    ],
+    "answer": 1,
+    "explanation": "Iron is a key component of haemoglobin; iron deficiency lowers haemoglobin levels and causes anaemia, impairing endurance.",
+    "verified": true,
+    "source": "icse-class-10-physical-education-syllabus"
+  },
+  {
+    "id": "pe-092",
+    "topic": "games",
+    "question": "In football (soccer), how many players from a single team are on the field at the start of a match, including the goalkeeper?",
+    "options": [
+      "9",
+      "10",
+      "11",
+      "12"
+    ],
+    "answer": 2,
+    "explanation": "According to the Laws of the Game, each football team starts with 11 players on the pitch, one of whom must be the goalkeeper.",
+    "verified": true,
+    "source": "icse-class-10-physical-education-syllabus"
+  },
+  {
+    "id": "pe-093",
+    "topic": "games",
+    "question": "In volleyball, a standard team on the court consists of how many active players during a rally?",
+    "options": [
+      "5",
+      "6",
+      "7",
+      "9"
+    ],
+    "answer": 1,
+    "explanation": "Each volleyball team plays with 6 players on the court at a time (three in the front row and three in the back row).",
+    "verified": true,
+    "source": "icse-class-10-physical-education-syllabus"
+  },
+  {
+    "id": "pe-094",
+    "topic": "games",
+    "question": "In basketball, how many points are awarded for a successful field goal taken from behind the three-point arc?",
+    "options": [
+      "1 point",
+      "2 points",
+      "3 points",
+      "4 points"
+    ],
+    "answer": 2,
+    "explanation": "A basket scored from outside the three-point arc counts for 3 points, inside the arc counts for 2, and a free throw counts for 1.",
+    "verified": true,
+    "source": "icse-class-10-physical-education-syllabus"
+  },
+  {
+    "id": "pe-095",
+    "topic": "biomechanics",
+    "question": "According to Newton's Third Law of Motion, when a sprinter pushes backward against the starting blocks, the blocks exert:",
+    "options": [
+      "No force on the sprinter",
+      "A downward force only",
+      "An equal and opposite forward reaction force",
+      "A smaller backward drag force"
+    ],
+    "answer": 2,
+    "explanation": "Every action has an equal and opposite reaction; the forward reaction force from the blocks propels the sprinter out of the start.",
+    "verified": true,
+    "source": "icse-class-10-physical-education-syllabus"
+  },
+  {
+    "id": "pe-096",
+    "topic": "biomechanics",
+    "question": "Which class of lever is exemplified by a bicep curl at the elbow joint, where effort is applied between the fulcrum and the load?",
+    "options": [
+      "First-class lever",
+      "Second-class lever",
+      "Third-class lever",
+      "Pulley system"
+    ],
+    "answer": 2,
+    "explanation": "In a third-class lever, the effort lies between the fulcrum (elbow joint) and the resistance (hand/weight), favouring speed and range of motion.",
+    "verified": true,
+    "source": "icse-class-10-physical-education-syllabus"
+  },
+  {
+    "id": "pe-097",
+    "topic": "biomechanics",
+    "question": "Lowering the body's centre of gravity and widening the base of support in wrestling directly helps to increase:",
+    "options": [
+      "Air resistance",
+      "Stability and balance",
+      "Reaction time",
+      "Flexion angle"
+    ],
+    "answer": 1,
+    "explanation": "A lower centre of gravity and broader base of support make an athlete harder to topple, improving equilibrium and stability.",
+    "verified": true,
+    "source": "icse-class-10-physical-education-syllabus"
+  },
+  {
+    "id": "pe-098",
+    "topic": "psychology",
+    "question": "In sports psychology, intrinsic motivation refers to participating in a sport primarily for:",
+    "options": [
+      "Cash prizes and sponsorships",
+      "Trophies and media fame",
+      "Personal enjoyment, satisfaction, and love of the game",
+      "Avoiding punishment from a coach"
+    ],
+    "answer": 2,
+    "explanation": "Intrinsic motivation comes from within the athlete—driven by joy, challenge, and personal mastery rather than external rewards.",
+    "verified": true,
+    "source": "icse-class-10-physical-education-syllabus"
+  },
+  {
+    "id": "pe-099",
+    "topic": "psychology",
+    "question": "According to the SMART goal-setting principle in sports training, what does the letter 'M' stand for?",
+    "options": [
+      "Muscular",
+      "Measurable",
+      "Motivational",
+      "Mandatory"
+    ],
+    "answer": 1,
+    "explanation": "SMART stands for Specific, Measurable, Achievable, Relevant, and Time-bound goals so progress can be tracked objectively.",
+    "verified": true,
+    "source": "icse-class-10-physical-education-syllabus"
+  },
+  {
+    "id": "pe-100",
+    "topic": "psychology",
+    "question": "A feeling of nervousness, tension, and worry experienced by an athlete just before a major competition is known as:",
+    "options": [
+      "Adaptation",
+      "Pre-competition anxiety",
+      "Supercompensation",
+      "Periodisation"
+    ],
+    "answer": 1,
+    "explanation": "Pre-competition anxiety is a psychological state of apprehension before an event that can be managed through relaxation and mental rehearsal.",
+    "verified": true,
+    "source": "icse-class-10-physical-education-syllabus"
   }
 ]

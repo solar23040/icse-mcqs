@@ -5,6 +5,40 @@
   const OPTION_LETTERS = ["a", "b", "c", "d", "e"];
   const ROMAN_ORDER = { i: 1, ii: 2, iii: 3, iv: 4, v: 5, vi: 6, vii: 7, viii: 8, ix: 9, x: 10 };
 
+  const SELF_MARKS_KEY = "icse_papers_self_marks_v1";
+
+  function loadSelfMarks() {
+    try {
+      const raw = localStorage.getItem(SELF_MARKS_KEY);
+      return raw ? JSON.parse(raw) : {};
+    } catch {
+      return {};
+    }
+  }
+
+  function saveSelfMarks(marks) {
+    try {
+      localStorage.setItem(SELF_MARKS_KEY, JSON.stringify(marks));
+    } catch {
+      /* ignore storage errors */
+    }
+  }
+
+  let poolLoadPromise = null;
+  function ensurePoolLoaded() {
+    if (window.ICSE_RESHUFFLE_POOL) return Promise.resolve();
+    if (poolLoadPromise) return poolLoadPromise;
+    poolLoadPromise = new Promise((resolve) => {
+      const s = document.createElement("script");
+      s.src = "data/reshuffle-pool.js";
+      s.async = true;
+      s.onload = () => resolve();
+      s.onerror = () => resolve();
+      document.head.appendChild(s);
+    });
+    return poolLoadPromise;
+  }
+
   const state = {
     view: "papers",
     subject: "history",
@@ -12,7 +46,9 @@
     sourceFilter: "all",
     allAnswersOpen: false,
     mcqChoices: {}, // key -> chosen option index
+    selfMarks: loadSelfMarks(), // subpartKey -> awarded numeric mark
     openAnswers: {}, // key -> boolean
+    searchInitialized: false,
     generatedPapers: {}, // subjectId -> { paperSet, report }
     generationCounts: {}, // subjectId -> number
     timer: {
@@ -26,6 +62,7 @@
   // DOM Elements
   const el = {
     navTabs: document.querySelectorAll(".nav-tab"),
+    themeToggle: document.getElementById("theme-toggle"),
     views: {
       papers: document.getElementById("view-papers"),
       search: document.getElementById("view-search"),
@@ -37,6 +74,7 @@
     setSwitcher: document.getElementById("set-switcher"),
     sourceFilter: document.getElementById("source-filter"),
     mcqScoreChip: document.getElementById("mcq-score-chip"),
+    totalScoreChip: document.getElementById("total-score-chip"),
     timerDisplay: document.getElementById("timer-display"),
     timerToggle: document.getElementById("timer-toggle"),
     timerReading: document.getElementById("timer-reading"),
@@ -45,6 +83,7 @@
     toggleAllBtn: document.getElementById("toggle-all-answers"),
     jsonPaperLink: document.getElementById("json-paper-link"),
     printBtn: document.getElementById("print-paper"),
+    printKeyBtn: document.getElementById("print-key"),
     paperContainer: document.getElementById("paper-container"),
     searchContainer: document.getElementById("search-container"),
     archiveContainer: document.getElementById("archive-container"),
@@ -256,13 +295,27 @@
   }
 
   function renderSubpart(sp, spKey) {
+    const marksVal = typeof sp.marks === "number" ? sp.marks : parseInt(sp.marks, 10);
+    const hasNumMarks = !isNaN(marksVal) && marksVal > 0;
+    const saved = Object.prototype.hasOwnProperty.call(state.selfMarks, spKey)
+      ? state.selfMarks[spKey]
+      : "";
+    let gradeSelect = "";
+    if (hasNumMarks) {
+      const opts = ['<option value="">—</option>'];
+      for (let m = 0; m <= marksVal; m += 1) {
+        const sel = saved !== "" && Number(saved) === m ? " selected" : "";
+        opts.push(`<option value="${m}"${sel}>${m}/${marksVal}</option>`);
+      }
+      gradeSelect = `<label class="self-grade-wrap" title="Self-grade your answer for this subpart"><span class="self-grade-lbl">Score:</span><select class="self-grade-select" data-grade-key="${escapeHtml(spKey)}">${opts.join("")}</select></label>`;
+    }
     const marksTag = sp.marks !== undefined ? `<span class="marks-bracket">[${sp.marks}]</span>` : "";
     const textContent = sp.textHtml ? sp.textHtml : escapeHtml(sp.text);
     return `
       <div class="subpart">
         <div class="subpart-head">
           <div class="subpart-text ${sp.textHtml ? "rich-html" : ""}"><span class="subpart-label">${escapeHtml(sp.label || "")}</span> ${textContent}</div>
-          ${marksTag}
+          <div class="subpart-meta">${gradeSelect}${marksTag}</div>
         </div>
         ${sp.table ? renderTable(sp.table) : ""}
         ${sp.diagramSvg ? renderDiagram(sp.diagramSvg) : ""}
@@ -276,12 +329,15 @@
     const set = getCurrentSet();
     if (!paper || !set) {
       el.mcqScoreChip.classList.add("hidden");
+      if (el.totalScoreChip) el.totalScoreChip.classList.add("hidden");
       return;
     }
 
     let total = 0;
     let answered = 0;
     let correct = 0;
+    let gradedPoints = 0;
+    let gradedCount = 0;
 
     set.sections.forEach((sec, sIdx) => {
       sec.questions.forEach((q, qIdx) => {
@@ -295,19 +351,41 @@
             if (state.mcqChoices[key] === item.correct) correct += 1;
           }
         });
+        const sps = q.subparts || [];
+        sps.forEach((sp, spIdx) => {
+          const spKey = `${paper.id}_${set.setId}_${sIdx}_${qIdx}_s${spIdx}`;
+          if (Object.prototype.hasOwnProperty.call(state.selfMarks, spKey)) {
+            const val = Number(state.selfMarks[spKey]);
+            if (!isNaN(val)) {
+              gradedPoints += val;
+              gradedCount += 1;
+            }
+          }
+        });
       });
     });
 
     if (total === 0) {
       el.mcqScoreChip.classList.add("hidden");
-      return;
+    } else {
+      el.mcqScoreChip.classList.remove("hidden");
+      el.mcqScoreChip.textContent =
+        answered > 0
+          ? `MCQs: ${correct} / ${total} (${answered} tried)`
+          : `MCQs: 0 / ${total}`;
     }
 
-    el.mcqScoreChip.classList.remove("hidden");
-    el.mcqScoreChip.textContent =
-      answered > 0
-        ? `MCQs: ${correct} / ${total} (${answered} tried)`
-        : `MCQs: 0 / ${total}`;
+    if (el.totalScoreChip) {
+      const maxMarks = paper.totalMarks || 80;
+      const combined = correct + gradedPoints;
+      if (answered > 0 || gradedCount > 0) {
+        const pct = Math.round((combined / maxMarks) * 100);
+        el.totalScoreChip.classList.remove("hidden");
+        el.totalScoreChip.textContent = `Total: ${combined} / ${maxMarks} (${pct}%)`;
+      } else {
+        el.totalScoreChip.classList.add("hidden");
+      }
+    }
   }
 
   // Render Active Paper
@@ -731,8 +809,72 @@
     `;
   }
 
+  function syncUrlParams() {
+    try {
+      const url = new URL(window.location.href);
+      url.searchParams.set("view", state.view);
+      if (state.view === "papers") {
+        url.searchParams.set("subject", state.subject);
+        if (state.setIndex > 0) url.searchParams.set("set", String(state.setIndex));
+        else url.searchParams.delete("set");
+        if (state.sourceFilter !== "all") url.searchParams.set("year", state.sourceFilter);
+        else url.searchParams.delete("year");
+      }
+      history.replaceState(null, "", url.toString());
+    } catch {
+      /* ignore URL errors on file:// */
+    }
+  }
+
+  function updateThemeButton() {
+    if (!el.themeToggle) return;
+    const isDark = document.documentElement.classList.contains("dark");
+    el.themeToggle.textContent = isDark ? "☀️" : "🌙";
+    el.themeToggle.title = isDark ? "Switch to light mode" : "Switch to dark mode";
+  }
+
+  function initSearchLazy() {
+    if (state.searchInitialized || !el.searchContainer || !window.ICSESearch) return;
+    el.searchContainer.innerHTML = `<div class="card search-empty"><p>Loading board &amp; specimen question bank…</p></div>`;
+    ensurePoolLoaded().then(() => {
+      if (state.searchInitialized) return;
+      state.searchInitialized = true;
+      window.ICSESearch.renderSearchView(el.searchContainer, {
+        onJumpToPaper(subjectId, setIdx) {
+          state.view = "papers";
+          state.subject = subjectId;
+          state.setIndex = setIdx || 0;
+          delete state.generatedPapers[subjectId];
+          state.allAnswersOpen = false;
+          resetTimer(false);
+          el.navTabs.forEach((t) => t.classList.toggle("active", t.dataset.view === "papers"));
+          Object.keys(el.views).forEach((k) => {
+            el.views[k].classList.toggle("active", k === "papers");
+          });
+          renderPaper();
+          syncUrlParams();
+          window.scrollTo({ top: 0, behavior: "smooth" });
+        }
+      });
+    });
+  }
+
   // Event Wiring
   function bindEvents() {
+    if (el.themeToggle) {
+      el.themeToggle.addEventListener("click", () => {
+        const nextDark = !document.documentElement.classList.contains("dark");
+        document.documentElement.classList.toggle("dark", nextDark);
+        document.documentElement.style.colorScheme = nextDark ? "dark" : "light";
+        try {
+          localStorage.setItem("theme", nextDark ? "dark" : "light");
+        } catch {
+          /* ignore */
+        }
+        updateThemeButton();
+      });
+    }
+
     el.navTabs.forEach((tab) => {
       tab.addEventListener("click", () => {
         const target = tab.dataset.view;
@@ -741,6 +883,8 @@
         Object.keys(el.views).forEach((k) => {
           el.views[k].classList.toggle("active", k === target);
         });
+        if (target === "search") initSearchLazy();
+        syncUrlParams();
         window.scrollTo({ top: 0, behavior: "smooth" });
       });
     });
@@ -754,6 +898,7 @@
         state.allAnswersOpen = false;
         resetTimer(false);
         renderPaper();
+        syncUrlParams();
         window.scrollTo({ top: 0, behavior: "smooth" });
       });
     });
@@ -766,6 +911,7 @@
       delete state.generatedPapers[state.subject];
       state.setIndex = idx;
       renderPaper();
+      syncUrlParams();
     });
 
     if (el.refreshBtn) {
@@ -773,29 +919,31 @@
         const paper = getCurrentPaper();
         if (!paper || !window.ICSEPaperGenerator) return;
 
-        const nextCount = (state.generationCounts[state.subject] || 0) + 1;
-        state.generationCounts[state.subject] = nextCount;
-        state.sourceFilter = "all";
-        el.sourceFilter.value = "all";
-        state.allAnswersOpen = false;
-
-        const result = window.ICSEPaperGenerator.generatePaper(paper, state.subject, nextCount);
-        state.generatedPapers[state.subject] = result;
-
-        // Spin icon briefly for crisp tactile feedback
         el.refreshBtn.classList.remove("spinning");
         void el.refreshBtn.offsetWidth;
         el.refreshBtn.classList.add("spinning");
-        setTimeout(() => el.refreshBtn && el.refreshBtn.classList.remove("spinning"), 420);
 
-        renderPaper();
-        window.scrollTo({ top: 0, behavior: "smooth" });
+        ensurePoolLoaded().then(() => {
+          const nextCount = (state.generationCounts[state.subject] || 0) + 1;
+          state.generationCounts[state.subject] = nextCount;
+          state.sourceFilter = "all";
+          el.sourceFilter.value = "all";
+          state.allAnswersOpen = false;
+
+          const result = window.ICSEPaperGenerator.generatePaper(paper, state.subject, nextCount);
+          state.generatedPapers[state.subject] = result;
+
+          setTimeout(() => el.refreshBtn && el.refreshBtn.classList.remove("spinning"), 420);
+          renderPaper();
+          window.scrollTo({ top: 0, behavior: "smooth" });
+        });
       });
     }
 
     el.sourceFilter.addEventListener("change", () => {
       state.sourceFilter = el.sourceFilter.value;
       renderPaper();
+      syncUrlParams();
     });
 
     el.timerToggle.addEventListener("click", toggleTimer);
@@ -819,7 +967,40 @@
     });
 
     el.printBtn.addEventListener("click", () => {
+      document.body.dataset.printMode = "paper";
       window.print();
+    });
+
+    if (el.printKeyBtn) {
+      el.printKeyBtn.addEventListener("click", () => {
+        document.body.dataset.printMode = "key";
+        const prevOpen = state.allAnswersOpen;
+        el.paperContainer.querySelectorAll(".answer-panel").forEach((p) => p.classList.add("open"));
+        const cleanup = () => {
+          delete document.body.dataset.printMode;
+          if (!prevOpen) {
+            el.paperContainer.querySelectorAll(".answer-panel").forEach((p) => {
+              const key = p.id.replace(/^ans-/, "");
+              if (!state.openAnswers[key]) p.classList.remove("open");
+            });
+          }
+          window.removeEventListener("afterprint", cleanup);
+        };
+        window.addEventListener("afterprint", cleanup);
+        window.print();
+      });
+    }
+
+    // Self-grading score selector change inside paper container
+    el.paperContainer.addEventListener("change", (e) => {
+      const sel = e.target.closest(".self-grade-select");
+      if (!sel) return;
+      const key = sel.dataset.gradeKey;
+      if (!key) return;
+      if (sel.value === "") delete state.selfMarks[key];
+      else state.selfMarks[key] = Number(sel.value);
+      saveSelfMarks(state.selfMarks);
+      updateMcqScoreChip();
     });
 
     // Delegated clicks inside paper container (MCQs + individual answer toggles)
@@ -876,29 +1057,43 @@
     });
   }
 
+  function hydrateFromUrl() {
+    try {
+      const params = new URLSearchParams(window.location.search);
+      const subj = params.get("subject");
+      if (subj && window.ICSE_PAPERS && window.ICSE_PAPERS[subj]) {
+        state.subject = subj;
+      }
+      const setIdx = parseInt(params.get("set") || "", 10);
+      if (!isNaN(setIdx) && setIdx >= 0) state.setIndex = setIdx;
+      const year = params.get("year");
+      if (year && ["all", "2027", "2026", "2025", "2024"].includes(year)) {
+        state.sourceFilter = year;
+        if (el.sourceFilter) el.sourceFilter.value = year;
+      }
+      const view = params.get("view");
+      if (view && ["papers", "search", "archive", "rules"].includes(view)) {
+        state.view = view;
+      }
+    } catch {
+      /* ignore */
+    }
+  }
+
   // Initialize
   function init() {
+    hydrateFromUrl();
+    updateThemeButton();
     resetTimer(false);
+    el.navTabs.forEach((t) => t.classList.toggle("active", t.dataset.view === state.view));
+    Object.keys(el.views).forEach((k) => {
+      el.views[k].classList.toggle("active", k === state.view);
+    });
     renderPaper();
     renderArchive();
     renderRules();
-    if (window.ICSESearch && el.searchContainer) {
-      window.ICSESearch.renderSearchView(el.searchContainer, {
-        onJumpToPaper(subjectId, setIdx) {
-          state.view = "papers";
-          state.subject = subjectId;
-          state.setIndex = setIdx || 0;
-          delete state.generatedPapers[subjectId];
-          state.allAnswersOpen = false;
-          resetTimer(false);
-          el.navTabs.forEach((t) => t.classList.toggle("active", t.dataset.view === "papers"));
-          Object.keys(el.views).forEach((k) => {
-            el.views[k].classList.toggle("active", k === "papers");
-          });
-          renderPaper();
-          window.scrollTo({ top: 0, behavior: "smooth" });
-        }
-      });
+    if (state.view === "search") {
+      initSearchLazy();
     }
     bindEvents();
   }
