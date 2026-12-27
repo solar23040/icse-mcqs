@@ -473,6 +473,7 @@ const LIVE_SUBJECTS = [
   'biology',
   'physical-education',
   'mass-media',
+  'hindi',
 ];
 
 function awardBadges(state: GameState, today: string, events: GameEvent[]): void {

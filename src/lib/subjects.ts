@@ -17,7 +17,8 @@ export const SUBJECTS: SubjectInfo[] = [
   { slug: 'physics', title: 'Physics' },
   { slug: 'chemistry', title: 'Chemistry' },
   { slug: 'biology', title: 'Biology' },
-  { slug: 'computer-applications', title: 'Computer Applications', placeholder: true },
+  { slug: 'computer-applications', title: 'Computer Applications' },
   { slug: 'physical-education', title: 'Physical Education' },
   { slug: 'mass-media', title: 'Mass Media & Communication' },
+  { slug: 'hindi', title: 'Hindi' },
 ];

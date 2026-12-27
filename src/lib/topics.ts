@@ -117,6 +117,15 @@ export const TOPICS: Record<Subject, TopicInfo[]> = {
     { slug: 'broadcast', label: 'Radio & Television' },
     { slug: 'advertising-pr', label: 'Advertising & PR' },
     { slug: 'general', label: 'General' }
+  ],
+  hindi: [
+    { slug: 'vyakaran', label: 'व्याकरण (Grammar)' },
+    { slug: 'sahitya-gadya', label: 'साहित्य सागर (गद्य)' },
+    { slug: 'sahitya-padya', label: 'साहित्य सागर (पद्य)' },
+    { slug: 'ekanki', label: 'एकांकी संचय' },
+    { slug: 'naya-rasta', label: 'नया रास्ता' },
+    { slug: 'apathit', label: 'अपठित गद्यांश' },
+    { slug: 'general', label: 'General' }
   ]
 };
 

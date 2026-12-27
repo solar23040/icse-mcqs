@@ -46,6 +46,7 @@
       'computer-applications': { attempted: 0, correct: 0 },
       'physical-education': { attempted: 0, correct: 0 },
       'mass-media': { attempted: 0, correct: 0 },
+      hindi: { attempted: 0, correct: 0 },
     };
   }
 

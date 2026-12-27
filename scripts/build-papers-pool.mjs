@@ -17,7 +17,8 @@ const SOURCES = [
   { file: "src/data/chemistry.json", subjectId: "chemistry" },
   { file: "src/data/biology.json", subjectId: "biology" },
   { file: "src/data/physical-education.json", subjectId: "pe" },
-  { file: "src/data/mass-media.json", subjectId: "mass-media" }
+  { file: "src/data/mass-media.json", subjectId: "mass-media" },
+  { file: "src/data/hindi.json", subjectId: "hindi" }
 ];
 
 function parseSource(rawSource, subjectId) {
