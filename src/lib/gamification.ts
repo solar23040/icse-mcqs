@@ -466,10 +466,13 @@ const LIVE_SUBJECTS = [
   'economics',
   'geography',
   'maths',
+  'english-lang',
   'english-lit',
   'physics',
   'chemistry',
+  'biology',
   'physical-education',
+  'mass-media',
 ];
 
 function awardBadges(state: GameState, today: string, events: GameEvent[]): void {

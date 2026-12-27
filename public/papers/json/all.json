@@ -248,6 +248,106 @@
             "url": "https://collegedunia.com/articles/e-898-icse-board-class-10-2026-physical-education-group-iii-section-a-question-paper-with-solutions"
           }
         ]
+      },
+      {
+        "id": "physics",
+        "name": "Physics",
+        "code": "Science Paper 1 · Code 521",
+        "group": "Group II (Science)",
+        "examDate": "Mon, 8 Mar 2027 · 10:15 AM",
+        "marks": "80 Theory + 20 Internal",
+        "duration": "2 hrs (+15m read)",
+        "has2027Specimen": true,
+        "specimenStatus": "Official 2027 Specimen + Draft Marking Scheme",
+        "pattern": "Sec A (40m compulsory: Q1 15 MCQs + Q2 15m + Q3 5×2m) · Sec B (40m: any 4 of 6 Qs, 3+3+4m)",
+        "officialLinks": [
+          {
+            "label": "CISCE 2027 Specimen Portal",
+            "url": "https://cisce.org/specimen-question-papers-icse-class-x-2027/"
+          },
+          {
+            "label": "Solved 2027 Specimen (KnowledgeBoat)",
+            "url": "https://www.knowledgeboat.com/learn/icse-class-10-physics-previous-year-question-papers/solutions/m0Mxw/specimen-2027"
+          },
+          {
+            "label": "2027 Specimen Guide (AglaSem)",
+            "url": "https://schools.aglasem.com/icse-class-10-model-paper-physics/"
+          }
+        ]
+      },
+      {
+        "id": "chemistry",
+        "name": "Chemistry",
+        "code": "Science Paper 2 · Code 522",
+        "group": "Group II (Science)",
+        "examDate": "Fri, 12 Mar 2027 · 10:15 AM",
+        "marks": "80 Theory + 20 Internal",
+        "duration": "2 hrs (+15m read)",
+        "has2027Specimen": true,
+        "specimenStatus": "Official 2027 Specimen + Draft Marking Scheme",
+        "pattern": "Sec A (40m compulsory: Q1 15 MCQs + Q2 5×5m) · Sec B (40m: any 4 of 6 Qs, 10m each)",
+        "officialLinks": [
+          {
+            "label": "CISCE 2027 Specimen Portal",
+            "url": "https://cisce.org/specimen-question-papers-icse-class-x-2027/"
+          },
+          {
+            "label": "Solved 2027 Specimen (KnowledgeBoat)",
+            "url": "https://www.knowledgeboat.com/learn/icse-class-10-chemistry-previous-year-question-papers/solutions/kJQ9Z/specimen-2027"
+          },
+          {
+            "label": "2027 Specimen Overview (Future Topper)",
+            "url": "https://www.futuretopper.in/icse-and-isc/class-10-chemistry-specimen-paper"
+          }
+        ]
+      },
+      {
+        "id": "biology",
+        "name": "Biology",
+        "code": "Science Paper 3 · Code 523",
+        "group": "Group II (Science)",
+        "examDate": "Mon, 15 Mar 2027 · 10:15 AM",
+        "marks": "80 Theory + 20 Internal",
+        "duration": "2 hrs (+15m read)",
+        "has2027Specimen": true,
+        "specimenStatus": "Official 2027 Specimen + Draft Marking Scheme",
+        "pattern": "Sec A (40m compulsory: Q1 15 MCQs + Q2 5×5m) · Sec B (40m: any 4 of 6 Qs, 10m each)",
+        "officialLinks": [
+          {
+            "label": "CISCE 2027 Specimen Portal",
+            "url": "https://cisce.org/specimen-question-papers-icse-class-x-2027/"
+          },
+          {
+            "label": "Solved 2027 Specimen (KnowledgeBoat)",
+            "url": "https://www.knowledgeboat.com/learn/icse-class-10-biology-previous-year-question-papers/solutions/JMvpy/specimen-2027"
+          },
+          {
+            "label": "2027 Specimen Overview (Future Topper)",
+            "url": "https://www.futuretopper.in/icse-and-isc/class-10-biology-specimen-paper"
+          }
+        ]
+      },
+      {
+        "id": "mass-media",
+        "name": "Mass Media & Communication",
+        "code": "Group III Sec A · Code 901",
+        "group": "Group III (Elective)",
+        "examDate": "Wed, 17 Mar 2027 · 10:15 AM",
+        "marks": "100 Theory + 100 Internal",
+        "duration": "2 hrs (+15m read)",
+        "has2027Specimen": true,
+        "specimenStatus": "Official CISCE Group III (Code 901) Pattern",
+        "pattern": "Sec A (40m compulsory: Q1 20 MCQs + Q2–Q3 ten 2m Qs) · Sec B (60m: any 4 of 6 Qs, 5+5+5m)",
+        "officialLinks": [
+          {
+            "label": "2027 Specimen (AglaSem)",
+            "url": "https://schools.aglasem.com/icse-class-10-model-paper-mass-media-communication/"
+          },
+          {
+            "label": "2026 Paper Summary (CollegeDunia)",
+            "url": "https://collegedunia.com/articles/e-898-icse-board-class-10-2026-mass-media-and-communication-group-iii-section-a-question-paper-with-solutions"
+          }
+        ]
       }
     ],
     "past10YearsNote": "Past 10 years span 2016–2026 (note: 2021 board exams were cancelled during COVID-19; 2022 was conducted in two semesters — Semester 1 MCQ and Semester 2 descriptive; full annual board papers resumed from 2023 onward).",
@@ -319,6 +419,1084 @@
     ]
   },
   "papers": {
+    "biology": {
+      "id": "biology",
+      "name": "Biology",
+      "code": "Science Paper 3 (Code 523)",
+      "maxMarks": 80,
+      "durationMinutes": 120,
+      "examDate": "Monday, 15 March 2027 · 10:15 AM IST",
+      "hasOfficial2027Specimen": true,
+      "specimenNote": "Official CISCE 2027 Specimen Question Paper & Draft Marking Scheme released (Circular PV/N/2026-2027). 50% approximate weightage on higher-order analysis & diagram-based questions.",
+      "instructions": [
+        "Answers to this Paper must be written on the paper provided separately.",
+        "You will not be allowed to write during the first 15 minutes. This time is to be spent in reading the question paper.",
+        "Section A (40 Marks) is compulsory. Attempt Question 1 (15 MCQs) and Question 2 (5 × 5 = 25 Marks).",
+        "Section B (40 Marks): Attempt any four questions out of six (Q3–Q8, 10 marks each).",
+        "The intended marks for questions or parts of questions are given in brackets [ ]."
+      ],
+      "patternSummary": [
+        {
+          "label": "Section A · Q1",
+          "value": "15 Marks",
+          "desc": "15 compulsory MCQs"
+        },
+        {
+          "label": "Section A · Q2",
+          "value": "25 Marks",
+          "desc": "5 blocks × 5m each"
+        },
+        {
+          "label": "Section B (Choice)",
+          "value": "40 Marks",
+          "desc": "Any 4 of 6 Qs (10m each)"
+        },
+        {
+          "label": "Total Attempted",
+          "value": "80 Marks",
+          "desc": "2 hrs · 100m printed"
+        }
+      ],
+      "sets": [
+        {
+          "setId": "set-1",
+          "label": "Set 1 (2027 Specimen Pattern + PYQs)",
+          "subtitle": "Full 80-mark Science Paper 3 covering Plant Physiology, Genetics, Human Systems, Endocrine/Nervous, Reproduction, Evolution & Pollution",
+          "sections": [
+            {
+              "title": "SECTION A (40 Marks)",
+              "subtitle": "Attempt all questions from this Section.",
+              "questions": [
+                {
+                  "num": "Question 1",
+                  "stem": "Choose the correct answers to the questions from the given options. (Do not copy the question, write the correct answers only.)",
+                  "marks": 15,
+                  "source": "2027 Specimen & PYQs",
+                  "yearGroup": "2027",
+                  "competency": "Mixed",
+                  "type": "mcq-group",
+                  "items": [
+                    {
+                      "sub": "(i)",
+                      "text": "The movement of water molecules across a semi-permeable membrane from a hypotonic to a hypertonic solution is:",
+                      "options": [
+                        "Osmosis",
+                        "Diffusion",
+                        "Active transport",
+                        "Imbibition"
+                      ],
+                      "correct": 0,
+                      "marks": 1,
+                      "source": "2027 Specimen",
+                      "yearGroup": "2027",
+                      "competency": "Recall",
+                      "answer": "(a) Osmosis."
+                    },
+                    {
+                      "sub": "(ii)",
+                      "text": "Which plant hormone causes stomatal closure during drought conditions?",
+                      "options": [
+                        "Auxin",
+                        "Gibberellin",
+                        "Abscisic acid",
+                        "Cytokinin"
+                      ],
+                      "correct": 2,
+                      "marks": 1,
+                      "source": "2024 Board",
+                      "yearGroup": "2024",
+                      "competency": "Recall",
+                      "answer": "(c) Abscisic acid (stress hormone)."
+                    },
+                    {
+                      "sub": "(iii)",
+                      "text": "The valve located between the left auricle and the left ventricle is the:",
+                      "options": [
+                        "Tricuspid valve",
+                        "Bicuspid (mitral) valve",
+                        "Pulmonary semilunar valve",
+                        "Aortic semilunar valve"
+                      ],
+                      "correct": 1,
+                      "marks": 1,
+                      "source": "2027 Specimen",
+                      "yearGroup": "2027",
+                      "competency": "Recall",
+                      "answer": "(b) Bicuspid (mitral) valve."
+                    },
+                    {
+                      "sub": "(iv)",
+                      "text": "Assertion (A): Colour blindness is more common in males than in females.\nReason (R): The gene responsible for colour blindness is carried on the Y chromosome.",
+                      "options": [
+                        "(A) is true, (R) is false.",
+                        "(A) is false, (R) is true.",
+                        "Both (A) and (R) are true, and (R) explains (A).",
+                        "Both (A) and (R) are true, but (R) does not explain (A)."
+                      ],
+                      "correct": 0,
+                      "marks": 1,
+                      "source": "2027 Specimen",
+                      "yearGroup": "2027",
+                      "competency": "Assertion–Reason",
+                      "answer": "(a) (A) is true, (R) is false — The gene lies on the X chromosome (X-linked recessive), not the Y."
+                    },
+                    {
+                      "sub": "(v)",
+                      "text": "The permanent surgical contraceptive method in males is:",
+                      "options": [
+                        "Tubectomy",
+                        "Vasectomy",
+                        "Copper-T",
+                        "Diaphragm"
+                      ],
+                      "correct": 1,
+                      "marks": 1,
+                      "source": "2027 Specimen",
+                      "yearGroup": "2027",
+                      "competency": "Recall",
+                      "answer": "(b) Vasectomy (vas deferens cut and ligated)."
+                    },
+                    {
+                      "sub": "(vi)",
+                      "text": "Which human ancestor had the smallest cranial capacity (~450–600 cm³)?",
+                      "options": [
+                        "Homo erectus",
+                        "Australopithecus",
+                        "Neanderthal man",
+                        "Cro-Magnon man"
+                      ],
+                      "correct": 1,
+                      "marks": 1,
+                      "source": "2027 Specimen",
+                      "yearGroup": "2027",
+                      "competency": "Recall",
+                      "answer": "(b) Australopithecus."
+                    },
+                    {
+                      "sub": "(vii)",
+                      "text": "DNA replication occurs during which phase of the cell cycle?",
+                      "options": [
+                        "G₁ phase",
+                        "S phase",
+                        "G₂ phase",
+                        "M phase"
+                      ],
+                      "correct": 1,
+                      "marks": 1,
+                      "source": "2025 Board",
+                      "yearGroup": "2025",
+                      "competency": "Recall",
+                      "answer": "(b) S (Synthesis) phase."
+                    },
+                    {
+                      "sub": "(viii)",
+                      "text": "Loss of water in liquid droplet form along leaf margins through hydathodes is:",
+                      "options": [
+                        "Transpiration",
+                        "Guttation",
+                        "Bleeding",
+                        "Plasmolysis"
+                      ],
+                      "correct": 1,
+                      "marks": 1,
+                      "source": "2025 Board",
+                      "yearGroup": "2025",
+                      "competency": "Understanding",
+                      "answer": "(b) Guttation."
+                    },
+                    {
+                      "sub": "(ix)",
+                      "text": "Which mineral ion is essential for converting prothrombin into thrombin during blood clotting?",
+                      "options": [
+                        "Na⁺",
+                        "K⁺",
+                        "Ca²⁺",
+                        "Fe²⁺"
+                      ],
+                      "correct": 2,
+                      "marks": 1,
+                      "source": "2024 Board",
+                      "yearGroup": "2024",
+                      "competency": "Recall",
+                      "answer": "(c) Calcium (Ca²⁺)."
+                    },
+                    {
+                      "sub": "(x)",
+                      "text": "The part of the brain maintaining posture, balance, and muscular coordination is:",
+                      "options": [
+                        "Cerebrum",
+                        "Cerebellum",
+                        "Medulla oblongata",
+                        "Pons"
+                      ],
+                      "correct": 1,
+                      "marks": 1,
+                      "source": "2024 Board",
+                      "yearGroup": "2024",
+                      "competency": "Recall",
+                      "answer": "(b) Cerebellum."
+                    },
+                    {
+                      "sub": "(xi)",
+                      "text": "Myopia (short-sightedness) is corrected using a:",
+                      "options": [
+                        "Convex lens",
+                        "Concave lens",
+                        "Cylindrical lens",
+                        "Bifocal lens"
+                      ],
+                      "correct": 1,
+                      "marks": 1,
+                      "source": "2024 Board",
+                      "yearGroup": "2024",
+                      "competency": "Application",
+                      "answer": "(b) Concave (diverging) lens."
+                    },
+                    {
+                      "sub": "(xii)",
+                      "text": "Deficiency of insulin causes:",
+                      "options": [
+                        "Diabetes insipidus",
+                        "Diabetes mellitus",
+                        "Goitre",
+                        "Cretinism"
+                      ],
+                      "correct": 1,
+                      "marks": 1,
+                      "source": "2025 Board",
+                      "yearGroup": "2025",
+                      "competency": "Recall",
+                      "answer": "(b) Diabetes mellitus."
+                    },
+                    {
+                      "sub": "(xiii)",
+                      "text": "Which blood vessel carries oxygenated blood from the lungs to the heart?",
+                      "options": [
+                        "Pulmonary artery",
+                        "Pulmonary vein",
+                        "Vena cava",
+                        "Hepatic vein"
+                      ],
+                      "correct": 1,
+                      "marks": 1,
+                      "source": "2025 Board",
+                      "yearGroup": "2025",
+                      "competency": "Recall",
+                      "answer": "(b) Pulmonary vein."
+                    },
+                    {
+                      "sub": "(xiv)",
+                      "text": "Excessive algal growth in lakes caused by nitrate/phosphate fertiliser runoff is:",
+                      "options": [
+                        "Biomagnification",
+                        "Eutrophication",
+                        "Nitrification",
+                        "Transpiration"
+                      ],
+                      "correct": 1,
+                      "marks": 1,
+                      "source": "2024 Board",
+                      "yearGroup": "2024",
+                      "competency": "Understanding",
+                      "answer": "(b) Eutrophication."
+                    },
+                    {
+                      "sub": "(xv)",
+                      "text": "In a Mendelian dihybrid cross, the F₂ phenotypic ratio is:",
+                      "options": [
+                        "3 : 1",
+                        "1 : 2 : 1",
+                        "9 : 3 : 3 : 1",
+                        "2 : 1"
+                      ],
+                      "correct": 2,
+                      "marks": 1,
+                      "source": "2023 Board",
+                      "yearGroup": "2023",
+                      "competency": "Recall",
+                      "answer": "(c) 9 : 3 : 3 : 1."
+                    }
+                  ]
+                },
+                {
+                  "num": "Question 2",
+                  "stem": "Answer all five compulsory parts (i)–(v) [5 × 5 = 25 Marks]:",
+                  "marks": 25,
+                  "source": "2027 Specimen",
+                  "yearGroup": "2027",
+                  "competency": "Recall & Analysis",
+                  "type": "subparts",
+                  "subparts": [
+                    {
+                      "label": "(i)",
+                      "marks": 5,
+                      "text": "Give the exact biological term for each:\n(a) Structural and functional unit of the kidney.\n(b) Double membrane enclosing the heart containing friction-reducing fluid.\n(c) Chemical released at the axon terminal to cross a synapse.\n(d) Pair of chromosomes similar in size, shape, and gene content (one from each parent).\n(e) Part of the chloroplast where the light-dependent phase occurs.",
+                      "answer": "(a) Nephron · (b) Pericardium · (c) Acetylcholine (neurotransmitter) · (d) Homologous chromosomes · (e) Thylakoids / Grana."
+                    },
+                    {
+                      "label": "(ii)",
+                      "marks": 5,
+                      "text": "Fill in the blanks:\nThe (a) _____ gland situated above each kidney secretes the emergency hormone (b) _____. The (c) _____ gland, known as the master gland, secretes growth hormone. Hyposecretion of this hormone in childhood causes (d) _____, while hypersecretion causes (e) _____.",
+                      "answer": "(a) Adrenal · (b) Adrenaline (epinephrine) · (c) Pituitary · (d) Dwarfism · (e) Gigantism."
+                    },
+                    {
+                      "label": "(iii)",
+                      "marks": 5,
+                      "text": "Arrange the following in logical sequence (starting with the underlined/first term):\n(a) Cortical cells, Root hair, Xylem, Soil water, Endodermis (water absorption).\n(b) Metaphase, Telophase, Prophase, Anaphase (mitosis).\n(c) Ovary, Vagina, Uterus, Fallopian tube (egg pathway).\n(d) Receptor, Motor neuron, Effector, Sensory neuron, Spinal cord (reflex arc).\n(e) Australopithecus, Homo sapiens, Homo erectus, Homo habilis (human evolution).",
+                      "answer": "(a) Soil water → Root hair → Cortical cells → Endodermis → Xylem.\n(b) Prophase → Metaphase → Anaphase → Telophase.\n(c) Ovary → Fallopian tube → Uterus → Vagina.\n(d) Receptor → Sensory neuron → Spinal cord → Motor neuron → Effector.\n(e) Australopithecus → Homo habilis → Homo erectus → Homo sapiens."
+                    },
+                    {
+                      "label": "(iv)",
+                      "marks": 5,
+                      "text": "Choose the odd one out and state the category of the remaining three:\n(a) Auxin, Gibberellin, Cytokinin, Insulin\n(b) Thymine, Cytosine, Adenine, Uracil (in DNA)\n(c) RBC, WBC, Platelets, Nephron\n(d) Retina, Cornea, Cochlea, Iris\n(e) DDT, Polythene, Plastic bottle, Vegetable peels",
+                      "answer": "(a) Odd: Insulin (others: plant hormones). (b) Odd: Uracil (others: DNA nitrogen bases). (c) Odd: Nephron (others: blood corpuscles/components). (d) Odd: Cochlea (others: parts of the human eye). (e) Odd: Vegetable peels (others: non-biodegradable pollutants)."
+                    },
+                    {
+                      "label": "(v)",
+                      "marks": 5,
+                      "text": "State the exact location of:\n(a) Sino-atrial (SA) node  (b) Organ of Corti  (c) Guard cells  (d) Corpus callosum  (e) Seminal vesicles.",
+                      "answer": "(a) Upper right wall of the right auricle. (b) Inside the cochlear canal (inner ear). (c) Epidermis of leaves surrounding stomata (mostly lower surface). (d) Between the two cerebral hemispheres. (e) Base of the urinary bladder in males."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "SECTION B (40 Marks)",
+              "subtitle": "Attempt any four questions from Questions 3 to 8 (10 Marks each).",
+              "questions": [
+                {
+                  "num": "Question 3",
+                  "stem": "Transpiration, Stomata & Photosynthesis",
+                  "marks": 10,
+                  "source": "2025 Board",
+                  "yearGroup": "2025",
+                  "competency": "Diagrams & Physiology",
+                  "diagramSvg": {
+                    "caption": "Open stomatal apparatus showing kidney-shaped guard cells (thicker inner walls) and stomatal pore.",
+                    "svg": "<svg viewBox=\"0 0 360 148\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Stomatal apparatus with guard cells and stomatal pore\">\n                  <rect width=\"360\" height=\"148\" fill=\"#fdfcfa\"/>\n                  <!-- Two curved guard cells -->\n                  <path d=\"M165,26 C112,26 112,122 165,122 C148,100 148,48 165,26 Z\" fill=\"#dff0e6\" stroke=\"#1e6b45\" stroke-width=\"2.2\"/>\n                  <path d=\"M175,26 C228,26 228,122 175,122 C192,100 192,48 175,26 Z\" fill=\"#dff0e6\" stroke=\"#1e6b45\" stroke-width=\"2.2\"/>\n                  <!-- Chloroplast dots -->\n                  <g fill=\"#1e6b45\">\n                    <circle cx=\"139\" cy=\"54\" r=\"3\"/><circle cx=\"133\" cy=\"74\" r=\"3\"/><circle cx=\"139\" cy=\"96\" r=\"3\"/>\n                    <circle cx=\"201\" cy=\"54\" r=\"3\"/><circle cx=\"207\" cy=\"74\" r=\"3\"/><circle cx=\"201\" cy=\"96\" r=\"3\"/>\n                  </g>\n                  <!-- Labels -->\n                  <line x1=\"170\" y1=\"74\" x2=\"262\" y2=\"54\" stroke=\"#1b365d\" stroke-width=\"1\"/>\n                  <text x=\"266\" y=\"57\" font-family=\"Inter, sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#1b365d\">Stomatal pore</text>\n                  <line x1=\"205\" y1=\"88\" x2=\"262\" y2=\"88\" stroke=\"#1e6b45\" stroke-width=\"1\"/>\n                  <text x=\"266\" y=\"92\" font-family=\"Inter, sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#1e6b45\">Guard cell</text>\n                  <line x1=\"133\" y1=\"74\" x2=\"96\" y2=\"74\" stroke=\"#1e6b45\" stroke-width=\"1\"/>\n                  <text x=\"92\" y=\"77\" font-family=\"Inter, sans-serif\" font-size=\"10.5\" fill=\"#1e6b45\" text-anchor=\"end\">Chloroplast</text>\n                </svg>"
+                  },
+                  "type": "subparts",
+                  "subparts": [
+                    {
+                      "label": "(i)",
+                      "marks": 2,
+                      "text": "Explain the role of guard cells in opening stomata during daylight.",
+                      "answer": "K⁺ ions enter guard cells (photosynthesis produces sugar), making them hypertonic; water enters by endosmosis, guard cells swell and bend outward (due to thicker inner walls), opening the stoma."
+                    },
+                    {
+                      "label": "(ii)",
+                      "marks": 2,
+                      "text": "State the balanced chemical equation for photosynthesis.",
+                      "answer": "6CO₂ + 12H₂O —(light, chlorophyll)→ C₆H₁₂O₆ + 6H₂O + 6O₂↑"
+                    },
+                    {
+                      "label": "(iii)",
+                      "marks": 3,
+                      "text": "List three adaptations in desert plants (xerophytes) to reduce transpiration.",
+                      "answer": "(1) Leaves modified into spines. (2) Thick waxy cuticle on stems. (3) Sunken stomata (fewer stomata)."
+                    },
+                    {
+                      "label": "(iv)",
+                      "marks": 3,
+                      "text": "Why is destarching done before photosynthesis experiments? Name the reagent used to test for starch and its positive colour.",
+                      "answer": "Removes pre-existing starch so any newly formed starch proves photosynthesis occurred during the experiment. Reagent: Iodine solution → turns blue-black."
+                    }
+                  ]
+                },
+                {
+                  "num": "Question 4",
+                  "stem": "Cell Division & Genetics",
+                  "marks": 10,
+                  "source": "2024 Board",
+                  "yearGroup": "2024",
+                  "competency": "Understanding & Analysis",
+                  "type": "subparts",
+                  "subparts": [
+                    {
+                      "label": "(i)",
+                      "marks": 3,
+                      "text": "State three differences between mitosis and meiosis.",
+                      "answer": "(1) Mitosis produces 2 identical diploid cells; meiosis produces 4 varied haploid gametes. (2) Mitosis occurs in somatic cells for growth/repair; meiosis in germ cells for reproduction. (3) No crossing over in mitosis; crossing over occurs in meiosis I."
+                    },
+                    {
+                      "label": "(ii)",
+                      "marks": 3,
+                      "text": "State Mendel's Law of Segregation.",
+                      "answer": "The two alleles of a gene pair separate (segregate) independently during gamete formation so each gamete receives only one allele."
+                    },
+                    {
+                      "label": "(iii)",
+                      "marks": 4,
+                      "text": "A pure tall pea plant (TT) is crossed with a pure dwarf plant (tt). Show the F₁ genotype/phenotype and the F₂ phenotypic & genotypic ratios.",
+                      "answer": "F₁: All Tt (tall). F₂ (Tt × Tt): Genotypic ratio = 1 TT : 2 Tt : 1 tt; Phenotypic ratio = 3 Tall : 1 Dwarf."
+                    }
+                  ]
+                },
+                {
+                  "num": "Question 5",
+                  "stem": "Circulatory System",
+                  "marks": 10,
+                  "source": "2025 Board",
+                  "yearGroup": "2025",
+                  "competency": "Understanding",
+                  "type": "subparts",
+                  "subparts": [
+                    {
+                      "label": "(i)",
+                      "marks": 3,
+                      "text": "Give three structural differences between arteries and veins.",
+                      "answer": "(1) Thick muscular walls (arteries) vs thinner walls (veins). (2) Narrow lumen (arteries) vs wider lumen (veins). (3) No valves (except aorta/pulmonary base) vs valves present to prevent backflow (veins)."
+                    },
+                    {
+                      "label": "(ii)",
+                      "marks": 3,
+                      "text": "Explain the 'LUBB' and 'DUP' heart sounds.",
+                      "answer": "LUBB (first, louder, longer): closure of AV valves (tricuspid & bicuspid) at start of ventricular systole. DUP (second, sharper, shorter): closure of semilunar valves at start of ventricular diastole."
+                    },
+                    {
+                      "label": "(iii)",
+                      "marks": 4,
+                      "text": "Trace the path of double circulation in humans (mention pulmonary and systemic circuits).",
+                      "answer": "Pulmonary: Right ventricle → pulmonary artery → lungs (oxygenated) → pulmonary veins → left auricle. Systemic: Left ventricle → aorta → body tissues → venae cavae → right auricle."
+                    }
+                  ]
+                },
+                {
+                  "num": "Question 6",
+                  "stem": "Excretory & Nervous Systems",
+                  "marks": 10,
+                  "source": "2024 Board",
+                  "yearGroup": "2024",
+                  "competency": "Understanding",
+                  "type": "subparts",
+                  "subparts": [
+                    {
+                      "label": "(i)",
+                      "marks": 3,
+                      "text": "Explain the three main steps of urine formation in a nephron.",
+                      "answer": "(1) Ultrafiltration in glomerulus/Bowman's capsule. (2) Selective reabsorption of glucose, amino acids, useful salts & water in PCT/DCT/Henle's loop. (3) Tubular secretion of wastes (K⁺, H⁺, drugs) into DCT."
+                    },
+                    {
+                      "label": "(ii)",
+                      "marks": 3,
+                      "text": "Define 'reflex action' and give two differences between simple (inborn) and conditioned (acquired) reflexes.",
+                      "answer": "Rapid, automatic, involuntary response to a stimulus via the spinal cord. Simple: inherited, no prior learning (blinking, knee-jerk); Conditioned: learned by practice/experience (playing piano, salivating at food smell)."
+                    },
+                    {
+                      "label": "(iii)",
+                      "marks": 4,
+                      "text": "State the main function of: (a) Medulla oblongata, (b) Iris, (c) Eustachian tube, (d) Myelin sheath.",
+                      "answer": "(a) Controls involuntary actions (heartbeat, breathing). (b) Regulates pupil size/amount of light entering eye. (c) Equalises air pressure across the eardrum. (d) Insulates axon and speeds up nerve impulse conduction."
+                    }
+                  ]
+                },
+                {
+                  "num": "Question 7",
+                  "stem": "Endocrine & Reproductive Systems",
+                  "marks": 10,
+                  "source": "2025 Board",
+                  "yearGroup": "2025",
+                  "competency": "Application",
+                  "type": "subparts",
+                  "subparts": [
+                    {
+                      "label": "(i)",
+                      "marks": 3,
+                      "text": "State the hormonal cause of: (a) Simple goitre, (b) Cretinism, (c) Addison's disease.",
+                      "answer": "(a) Iodine deficiency / low thyroxine (adults). (b) Hyposecretion of thyroxine in infants/children. (c) Hyposecretion of adrenal cortex hormones."
+                    },
+                    {
+                      "label": "(ii)",
+                      "marks": 3,
+                      "text": "State three functions of the placenta during human pregnancy.",
+                      "answer": "(1) Supplies oxygen and nutrients from mother's blood to foetus. (2) Removes CO₂ and urea wastes from foetus. (3) Acts as an endocrine organ secreting progesterone and oestrogen."
+                    },
+                    {
+                      "label": "(iii)",
+                      "marks": 4,
+                      "text": "Define: (a) Menarche, (b) Menopause, (c) Ovulation, (d) Implantation.",
+                      "answer": "(a) First menstrual flow at puberty. (b) Permanent cessation of menstruation (~45–50 yrs). (c) Release of mature ovum from Graafian follicle (~day 14). (d) Embedding of blastocyst into the uterine wall (endometrium)."
+                    }
+                  ]
+                },
+                {
+                  "num": "Question 8",
+                  "stem": "Human Evolution, Population & Pollution",
+                  "marks": 10,
+                  "source": "2024 Board",
+                  "yearGroup": "2024",
+                  "competency": "Evaluation & Analysis",
+                  "type": "subparts",
+                  "subparts": [
+                    {
+                      "label": "(i)",
+                      "marks": 3,
+                      "text": "State three postulates of Darwin's Theory of Natural Selection.",
+                      "answer": "(1) Overproduction of offspring. (2) Struggle for existence due to limited resources. (3) Survival of the fittest — individuals with favourable variations reproduce and pass traits on."
+                    },
+                    {
+                      "label": "(ii)",
+                      "marks": 3,
+                      "text": "Give three causes of rapid population growth (population explosion) in India.",
+                      "answer": "(1) Sharp decline in death rate due to better healthcare/vaccines. (2) High birth rate, illiteracy, and lack of family planning awareness. (3) Traditional preference for male children and early marriages."
+                    },
+                    {
+                      "label": "(iii)",
+                      "marks": 4,
+                      "text": "Explain the causes and two harmful effects of: (a) Acid rain, (b) Ozone layer depletion.",
+                      "answer": "(a) Acid rain: SO₂ and NOₓ dissolve in rainwater forming H₂SO₄/HNO₃ → corrodes marble monuments (Taj Mahal) and kills aquatic/plant life. (b) Ozone depletion: CFCs destroy stratospheric O₃ → higher UV exposure causes skin cancer and cataracts."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "chemistry": {
+      "id": "chemistry",
+      "name": "Chemistry",
+      "code": "Science Paper 2 (Code 522)",
+      "maxMarks": 80,
+      "durationMinutes": 120,
+      "examDate": "Friday, 12 March 2027 · 10:15 AM IST",
+      "hasOfficial2027Specimen": true,
+      "specimenNote": "Official CISCE 2027 Specimen Question Paper & Draft Marking Scheme released (Circular PV/N/2026-2027). Write balanced chemical equations with conditions wherever applicable.",
+      "instructions": [
+        "Answers to this Paper must be written on the paper provided separately.",
+        "You will not be allowed to write during the first 15 minutes. This time is to be spent in reading the question paper.",
+        "Section A (40 Marks) is compulsory. Attempt Question 1 (15 MCQs) and Question 2 (5 × 5 = 25 Marks).",
+        "Section B (40 Marks): Attempt any four questions out of six (Q3–Q8, 10 marks each).",
+        "The intended marks for questions or parts of questions are given in brackets [ ]."
+      ],
+      "patternSummary": [
+        {
+          "label": "Section A · Q1",
+          "value": "15 Marks",
+          "desc": "15 compulsory MCQs"
+        },
+        {
+          "label": "Section A · Q2",
+          "value": "25 Marks",
+          "desc": "5 blocks × 5m each"
+        },
+        {
+          "label": "Section B (Choice)",
+          "value": "40 Marks",
+          "desc": "Any 4 of 6 Qs (10m each)"
+        },
+        {
+          "label": "Total Attempted",
+          "value": "80 Marks",
+          "desc": "2 hrs · 100m printed"
+        }
+      ],
+      "sets": [
+        {
+          "setId": "set-1",
+          "label": "Set 1 (2027 Specimen Pattern + PYQs)",
+          "subtitle": "Complete 80-mark Science Paper 2 covering Periodic Table, Bonding, Acids/Bases, Mole Concept, Electrolysis, Metallurgy, Study of Compounds & Organic Chemistry",
+          "sections": [
+            {
+              "title": "SECTION A (40 Marks)",
+              "subtitle": "Attempt all questions from this Section.",
+              "questions": [
+                {
+                  "num": "Question 1",
+                  "stem": "Choose the correct answers to the questions from the given options. (Do not copy the question, write the correct answers only.)",
+                  "marks": 15,
+                  "source": "2027 Specimen & PYQs",
+                  "yearGroup": "2027",
+                  "competency": "Mixed",
+                  "type": "mcq-group",
+                  "items": [
+                    {
+                      "sub": "(i)",
+                      "text": "Across a period from left to right in the modern periodic table, atomic size generally:",
+                      "options": [
+                        "Increases",
+                        "Decreases",
+                        "Remains constant",
+                        "Becomes zero"
+                      ],
+                      "correct": 1,
+                      "marks": 1,
+                      "source": "2025 Board",
+                      "yearGroup": "2025",
+                      "competency": "Recall",
+                      "answer": "(b) Decreases — Increasing nuclear charge pulls the valence shell closer with the same number of shells."
+                    },
+                    {
+                      "sub": "(ii)",
+                      "text": "Which drying agent is used to dry hydrogen chloride (HCl) gas in the laboratory?",
+                      "options": [
+                        "Quicklime (CaO)",
+                        "Concentrated H₂SO₄",
+                        "Sodium hydroxide",
+                        "Anhydrous CaO"
+                      ],
+                      "correct": 1,
+                      "marks": 1,
+                      "source": "2027 Specimen",
+                      "yearGroup": "2027",
+                      "competency": "Application",
+                      "answer": "(b) Concentrated sulphuric acid — Basic drying agents like CaO react with acidic HCl."
+                    },
+                    {
+                      "sub": "(iii)",
+                      "text": "Which halogen exists as a solid (X) and which as a liquid (Y) at room temperature?",
+                      "options": [
+                        "X – fluorine, Y – chlorine",
+                        "X – bromine, Y – iodine",
+                        "X – iodine, Y – bromine",
+                        "X – chlorine, Y – bromine"
+                      ],
+                      "correct": 2,
+                      "marks": 1,
+                      "source": "2027 Specimen",
+                      "yearGroup": "2027",
+                      "competency": "Recall",
+                      "answer": "(c) X – iodine (violet-black solid), Y – bromine (reddish-brown liquid)."
+                    },
+                    {
+                      "sub": "(iv)",
+                      "text": "The bond present inside a molecule of hydrogen chloride (HCl) gas is:",
+                      "options": [
+                        "Ionic (electrovalent)",
+                        "Polar covalent",
+                        "Non-polar covalent",
+                        "Metallic"
+                      ],
+                      "correct": 1,
+                      "marks": 1,
+                      "source": "2025 Board",
+                      "yearGroup": "2025",
+                      "competency": "Understanding",
+                      "answer": "(b) Polar covalent — Due to electronegativity difference between H (2.1) and Cl (3.0)."
+                    },
+                    {
+                      "sub": "(v)",
+                      "text": "Which gas turns acidified orange potassium dichromate (K₂Cr₂O₇) paper green?",
+                      "options": [
+                        "CO₂",
+                        "SO₂",
+                        "N₂",
+                        "O₂"
+                      ],
+                      "correct": 1,
+                      "marks": 1,
+                      "source": "2027 Specimen",
+                      "yearGroup": "2027",
+                      "competency": "Analysis",
+                      "answer": "(b) SO₂ reduces orange Cr₂O₇²⁻ to green Cr³⁺; CO₂ cannot."
+                    },
+                    {
+                      "sub": "(vi)",
+                      "text": "When ethyne (HC≡CH) reacts with excess bromine water, the final addition product formed is:",
+                      "options": [
+                        "CH₃–CH₃",
+                        "CHBr₂–CHBr₂",
+                        "C₂H₅Br",
+                        "CH₂=CH₂"
+                      ],
+                      "correct": 1,
+                      "marks": 1,
+                      "source": "2027 Specimen",
+                      "yearGroup": "2027",
+                      "competency": "Application",
+                      "answer": "(b) 1,1,2,2-tetrabromoethane (CHBr₂–CHBr₂)."
+                    },
+                    {
+                      "sub": "(vii)",
+                      "text": "A hydrocarbon has C = 85.7%, H = 14.3% and vapour density = 28. Its molecular formula is:",
+                      "options": [
+                        "C₂H₄",
+                        "C₃H₆",
+                        "C₄H₈",
+                        "C₄H₁₀"
+                      ],
+                      "correct": 2,
+                      "marks": 1,
+                      "source": "2027 Specimen",
+                      "yearGroup": "2027",
+                      "competency": "Calculation",
+                      "answer": "(c) C₄H₈ — C:H = 85.7/12 : 14.3/1 = 1:2 (empirical CH₂, mass 14). Molecular mass = 2 × 28 = 56 ⇒ n = 56/14 = 4 ⇒ C₄H₈."
+                    },
+                    {
+                      "sub": "(viii)",
+                      "text": "The electrolyte used for electroplating an iron spoon with silver is:",
+                      "options": [
+                        "Dilute H₂SO₄",
+                        "Sodium argentocyanide (Na[Ag(CN)₂])",
+                        "Copper sulphate",
+                        "Molten NaCl"
+                      ],
+                      "correct": 1,
+                      "marks": 1,
+                      "source": "2024 Board",
+                      "yearGroup": "2024",
+                      "competency": "Recall",
+                      "answer": "(b) Sodium argentocyanide — Gives slow, smooth, uniform plating of silver."
+                    },
+                    {
+                      "sub": "(ix)",
+                      "text": "The main ore of aluminium used in Bayer's process is:",
+                      "options": [
+                        "Haematite",
+                        "Bauxite (Al₂O₃·2H₂O)",
+                        "Galena",
+                        "Calamine"
+                      ],
+                      "correct": 1,
+                      "marks": 1,
+                      "source": "2025 Board",
+                      "yearGroup": "2025",
+                      "competency": "Recall",
+                      "answer": "(b) Bauxite."
+                    },
+                    {
+                      "sub": "(x)",
+                      "text": "Which catalyst is used in the Contact Process for oxidising SO₂ to SO₃?",
+                      "options": [
+                        "Finely divided iron",
+                        "Vanadium pentoxide (V₂O₅)",
+                        "Platinum gauze",
+                        "Nickel"
+                      ],
+                      "correct": 1,
+                      "marks": 1,
+                      "source": "2025 Board",
+                      "yearGroup": "2025",
+                      "competency": "Recall",
+                      "answer": "(b) V₂O₅ at ~450 °C (Iron is Haber's; Pt is Ostwald's)."
+                    },
+                    {
+                      "sub": "(xi)",
+                      "text": "Assertion (A): Ammonia turns moist red litmus paper blue.\nReason (R): Ammonia dissolves in water to produce OH⁻ ions (NH₄OH).",
+                      "options": [
+                        "Both (A) and (R) are true, and (R) explains (A).",
+                        "Both (A) and (R) are true, but (R) does not explain (A).",
+                        "(A) is true, (R) is false.",
+                        "(A) is false, (R) is true."
+                      ],
+                      "correct": 0,
+                      "marks": 1,
+                      "source": "2026 Board",
+                      "yearGroup": "2026",
+                      "competency": "Assertion–Reason",
+                      "answer": "(a) Both (A) and (R) are true, and (R) explains (A)."
+                    },
+                    {
+                      "sub": "(xii)",
+                      "text": "Which metal hydroxide is soluble in EXCESS sodium hydroxide (NaOH) forming a clear solution?",
+                      "options": [
+                        "Fe(OH)₃",
+                        "Cu(OH)₂",
+                        "Zn(OH)₂",
+                        "Mg(OH)₂"
+                      ],
+                      "correct": 2,
+                      "marks": 1,
+                      "source": "2024 Board",
+                      "yearGroup": "2024",
+                      "competency": "Understanding",
+                      "answer": "(c) Zn(OH)₂ — Amphoteric hydroxide dissolves in excess NaOH to form sodium zincate (Na₂ZnO₂)."
+                    },
+                    {
+                      "sub": "(xiii)",
+                      "text": "The IUPAC name of CH₃–CH₂–CHO is:",
+                      "options": [
+                        "Propanol",
+                        "Propanal",
+                        "Propanone",
+                        "Propanoic acid"
+                      ],
+                      "correct": 1,
+                      "marks": 1,
+                      "source": "2025 Board",
+                      "yearGroup": "2025",
+                      "competency": "Recall",
+                      "answer": "(b) Propanal (3-carbon aldehyde, –CHO group)."
+                    },
+                    {
+                      "sub": "(xiv)",
+                      "text": "In the Hall–Héroult process, cryolite (Na₃AlF₆) is added to alumina mainly to:",
+                      "options": [
+                        "Increase its melting point",
+                        "Lower the melting point & raise conductivity",
+                        "Oxidise aluminium",
+                        "React with carbon anodes"
+                      ],
+                      "correct": 1,
+                      "marks": 1,
+                      "source": "2024 Board",
+                      "yearGroup": "2024",
+                      "competency": "Understanding",
+                      "answer": "(b) Lowers fusion temperature from ~2050 °C to ~950 °C and improves electrical conductivity."
+                    },
+                    {
+                      "sub": "(xv)",
+                      "text": "Which gas is evolved when dilute HCl reacts with sodium sulphite (Na₂SO₃)?",
+                      "options": [
+                        "H₂S",
+                        "CO₂",
+                        "SO₂",
+                        "NH₃"
+                      ],
+                      "correct": 2,
+                      "marks": 1,
+                      "source": "2025 Board",
+                      "yearGroup": "2025",
+                      "competency": "Analysis",
+                      "answer": "(c) SO₂ (suffocating burning-sulphur smell; turns acidified K₂Cr₂O₇ green)."
+                    }
+                  ]
+                },
+                {
+                  "num": "Question 2",
+                  "stem": "Answer all five compulsory parts (i)–(v) [5 × 5 = 25 Marks]:",
+                  "marks": 25,
+                  "source": "2027 Specimen",
+                  "yearGroup": "2027",
+                  "competency": "Application & Equations",
+                  "diagramSvg": {
+                    "caption": "Fountain Experiment setup demonstrating the extreme water solubility of dry HCl gas (or NH₃ gas).",
+                    "svg": "<svg viewBox=\"0 0 360 195\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"HCl fountain experiment setup\">\n                  <rect width=\"360\" height=\"195\" fill=\"#fdfcfa\"/>\n                  <!-- Round-bottom inverted flask -->\n                  <circle cx=\"170\" cy=\"64\" r=\"46\" fill=\"#edf2f8\" fill-opacity=\"0.6\" stroke=\"#1b365d\" stroke-width=\"2\"/>\n                  <rect x=\"157\" y=\"106\" width=\"26\" height=\"22\" fill=\"#e1dacd\" stroke=\"#59606b\" stroke-width=\"1.3\"/>\n                  <!-- Jet tube down into beaker -->\n                  <line x1=\"166\" y1=\"54\" x2=\"166\" y2=\"166\" stroke=\"#a32c2c\" stroke-width=\"2.2\"/>\n                  <!-- Fountain spray -->\n                  <path d=\"M166,54 Q146,34 140,60 M166,54 Q186,34 192,60 M166,54 Q158,28 166,24\" fill=\"none\" stroke=\"#a32c2c\" stroke-width=\"1.6\" stroke-dasharray=\"3 2\"/>\n                  <!-- Dropper -->\n                  <line x1=\"176\" y1=\"68\" x2=\"176\" y2=\"132\" stroke=\"#1e6b45\" stroke-width=\"2\"/>\n                  <circle cx=\"176\" cy=\"138\" r=\"7\" fill=\"#1e6b45\" fill-opacity=\"0.3\" stroke=\"#1e6b45\" stroke-width=\"1.4\"/>\n                  <!-- Beaker -->\n                  <rect x=\"122\" y=\"146\" width=\"96\" height=\"36\" fill=\"none\" stroke=\"#1b365d\" stroke-width=\"1.8\"/>\n                  <rect x=\"123\" y=\"158\" width=\"94\" height=\"23\" fill=\"#dce6f2\"/>\n                  <!-- Labels -->\n                  <text x=\"230\" y=\"48\" font-family=\"Inter, sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#1b365d\">Dry HCl gas</text>\n                  <text x=\"230\" y=\"64\" font-family=\"Inter, sans-serif\" font-size=\"10.5\" fill=\"#a32c2c\">Red fountain</text>\n                  <text x=\"228\" y=\"138\" font-family=\"Inter, sans-serif\" font-size=\"10\" font-weight=\"600\" fill=\"#1e6b45\">Dropper (water)</text>\n                  <text x=\"228\" y=\"172\" font-family=\"Inter, sans-serif\" font-size=\"10\" fill=\"#1b365d\">Blue litmus solution</text>\n                </svg>"
+                  },
+                  "type": "subparts",
+                  "subparts": [
+                    {
+                      "label": "(i)",
+                      "marks": 5,
+                      "text": "With reference to the Fountain Experiment above:\n(a) Name the physical property of HCl demonstrated.\n(b) State the colour of the fountain and give a reason.\n(c) Why is a little water squeezed from the dropper at the start?\n(d) Name one other gas in the syllabus suitable for this experiment.\n(e) Colour of fountain if red litmus is used with the gas named in (d).",
+                      "answer": "(a) Very high solubility of HCl in water.\n(b) Red — HCl dissolves forming hydrochloric acid (H⁺ ions), turning blue litmus red.\n(c) Dissolves some HCl to create a partial vacuum so atmospheric pressure pushes litmus up the jet tube.\n(d) Ammonia (NH₃).\n(e) Blue (NH₃ forms alkaline NH₄OH)."
+                    },
+                    {
+                      "label": "(ii)",
+                      "marks": 5,
+                      "text": "Match Column A with Column B:\n1. Duralumin · 2. Solder · 3. Brass · 4. Bronze · 5. Stainless steel\nOptions: (a) Cu + Sn  (b) Pb + Sn  (c) Al + Cu + Mg + Mn  (d) Fe + Cr + Ni + C  (e) Cu + Zn",
+                      "answer": "1 → (c) Al+Cu+Mg+Mn · 2 → (b) Pb+Sn · 3 → (e) Cu+Zn · 4 → (a) Cu+Sn · 5 → (d) Fe+Cr+Ni+C."
+                    },
+                    {
+                      "label": "(iii)",
+                      "marks": 5,
+                      "text": "Fill in the blanks from the choices in brackets:\n(a) _____ (Electronegativity / Electron affinity) increases across a period.\n(b) Dilute sulphuric acid reacts with zinc to liberate _____ (H₂ / SO₂).\n(c) The functional group of alcohols is _____ (–OH / –COOH).\n(d) Conversion of ethene to ethane is _____ (hydrogenation / dehydration).\n(e) Aqua regia is a 3:1 mixture of conc. HCl and conc. _____ (HNO₃ / H₂SO₄).",
+                      "answer": "(a) Both increase (accept either; typically Electronegativity). (b) H₂. (c) –OH. (d) Hydrogenation. (e) HNO₃."
+                    },
+                    {
+                      "label": "(iv)",
+                      "marks": 5,
+                      "text": "Identify the substance/term described:\n(a) The bond formed by sharing two pairs of electrons.\n(b) Ore of zinc concentrated by froth floatation.\n(c) Organic acid found in vinegar.\n(d) A salt formed by incomplete replacement of H⁺ ions of an acid.\n(e) Property of carbon to form long chains with itself.",
+                      "answer": "(a) Double covalent bond (e.g. O₂). (b) Zinc blende (ZnS). (c) Acetic / ethanoic acid (CH₃COOH). (d) Acid salt (e.g. NaHSO₄). (e) Catenation."
+                    },
+                    {
+                      "label": "(v)",
+                      "marks": 5,
+                      "text": "Write the IUPAC name of: (a) CH₃–CH=CH₂  (b) CH₃–COOH  (c) HCHO  (d) CH₃–CH₂–OH  (e) CH₃–C≡CH.",
+                      "answer": "(a) Propene (prop-1-ene). (b) Ethanoic acid. (c) Methanal. (d) Ethanol. (e) Propyne (prop-1-yne)."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "SECTION B (40 Marks)",
+              "subtitle": "Attempt any four questions from Questions 3 to 8 (10 Marks each).",
+              "questions": [
+                {
+                  "num": "Question 3",
+                  "stem": "Balanced Chemical Equations",
+                  "marks": 10,
+                  "source": "2027 Specimen",
+                  "yearGroup": "2027",
+                  "competency": "Application",
+                  "type": "subparts",
+                  "subparts": [
+                    {
+                      "label": "(i)",
+                      "marks": 2,
+                      "text": "Lab preparation of nitric acid from potassium nitrate and conc. H₂SO₄ (< 200 °C).",
+                      "answer": "KNO₃ + H₂SO₄ (conc.) —(<200°C)→ KHSO₄ + HNO₃↑"
+                    },
+                    {
+                      "label": "(ii)",
+                      "marks": 2,
+                      "text": "Action of concentrated nitric acid on copper.",
+                      "answer": "Cu + 4HNO₃ (conc.) → Cu(NO₃)₂ + 2H₂O + 2NO₂↑ (reddish-brown fumes)"
+                    },
+                    {
+                      "label": "(iii)",
+                      "marks": 2,
+                      "text": "Laboratory preparation of ethyne (acetylene) from calcium carbide.",
+                      "answer": "CaC₂ + 2H₂O → Ca(OH)₂ + C₂H₂↑"
+                    },
+                    {
+                      "label": "(iv)",
+                      "marks": 2,
+                      "text": "Action of excess ammonia on chlorine gas.",
+                      "answer": "8NH₃ (excess) + 3Cl₂ → N₂↑ + 6NH₄Cl (dense white fumes)"
+                    },
+                    {
+                      "label": "(v)",
+                      "marks": 2,
+                      "text": "Reaction of zinc oxide with hot concentrated sodium hydroxide.",
+                      "answer": "ZnO + 2NaOH → Na₂ZnO₂ + H₂O"
+                    }
+                  ]
+                },
+                {
+                  "num": "Question 4",
+                  "stem": "Mole Concept & Stoichiometry",
+                  "marks": 10,
+                  "source": "2025 Board",
+                  "yearGroup": "2025",
+                  "competency": "Calculation",
+                  "type": "subparts",
+                  "subparts": [
+                    {
+                      "label": "(i)",
+                      "marks": 3,
+                      "text": "Calculate the percentage of nitrogen in ammonium nitrate (NH₄NO₃). [N=14, H=1, O=16]",
+                      "answer": "Molar mass = 14 + 4 + 14 + 48 = 80 g/mol. %N = (28 / 80) × 100 = 35%."
+                    },
+                    {
+                      "label": "(ii)",
+                      "marks": 3,
+                      "text": "Find the volume occupied at STP by 6.4 g of SO₂ gas. [S=32, O=16]",
+                      "answer": "Molar mass of SO₂ = 64 g/mol. Moles = 6.4/64 = 0.1 mol. Volume at STP = 0.1 × 22.4 = 2.24 L."
+                    },
+                    {
+                      "label": "(iii)",
+                      "marks": 4,
+                      "text": "Calculate the mass of CaO obtained by heating 25 g of CaCO₃ completely. [Ca=40, C=12, O=16]",
+                      "answer": "CaCO₃ → CaO + CO₂. 100 g CaCO₃ gives 56 g CaO ⇒ 25 g gives (56/100)×25 = 14 g CaO."
+                    }
+                  ]
+                },
+                {
+                  "num": "Question 5",
+                  "stem": "Electrolysis",
+                  "marks": 10,
+                  "source": "2024 Board",
+                  "yearGroup": "2024",
+                  "competency": "Understanding & Analysis",
+                  "type": "subparts",
+                  "subparts": [
+                    {
+                      "label": "(i)",
+                      "marks": 3,
+                      "text": "State the reactions at cathode and anode during the electrolysis of acidified water using platinum electrodes.",
+                      "answer": "Cathode: 4H⁺ + 4e⁻ → 2H₂↑. Anode: 4OH⁻ − 4e⁻ → 2H₂O + O₂↑ (volume ratio H₂ : O₂ = 2 : 1)."
+                    },
+                    {
+                      "label": "(ii)",
+                      "marks": 3,
+                      "text": "Why does solid NaCl NOT conduct electricity whereas molten NaCl and aqueous NaCl do?",
+                      "answer": "In solid NaCl, Na⁺ and Cl⁻ ions are rigidly held in the ionic lattice and cannot move; melting or dissolving frees the ions to carry charge."
+                    },
+                    {
+                      "label": "(iii)",
+                      "marks": 4,
+                      "text": "During electrorefining of copper, name: (a) Anode, (b) Cathode, (c) Electrolyte, (d) One metal found in anode mud.",
+                      "answer": "(a) Impure copper block. (b) Thin strip of pure copper. (c) Acidified CuSO₄ solution. (d) Silver / Gold / Platinum."
+                    }
+                  ]
+                },
+                {
+                  "num": "Question 6",
+                  "stem": "Analytical Chemistry & Acids/Bases/Salts",
+                  "marks": 10,
+                  "source": "2025 Board",
+                  "yearGroup": "2025",
+                  "competency": "Analysis",
+                  "type": "subparts",
+                  "subparts": [
+                    {
+                      "label": "(i)",
+                      "marks": 3,
+                      "text": "Give one chemical test to distinguish between: (a) Dilute HCl and dilute HNO₃, (b) CuSO₄ and FeSO₄ using NaOH.",
+                      "answer": "(a) Add AgNO₃: HCl gives white curdy AgCl ppt (soluble in NH₄OH); HNO₃ gives no ppt. (b) Add NaOH: CuSO₄ gives pale blue Cu(OH)₂ ppt; FeSO₄ gives dirty green Fe(OH)₂ ppt."
+                    },
+                    {
+                      "label": "(ii)",
+                      "marks": 3,
+                      "text": "Define 'pH scale' and state how a strong acid differs from a weak acid (one example each).",
+                      "answer": "pH measures hydrogen ion concentration (0–14; 7 neutral). Strong acid ionises almost completely in water (HCl); weak acid ionises partially (CH₃COOH)."
+                    },
+                    {
+                      "label": "(iii)",
+                      "marks": 4,
+                      "text": "Name the salt preparation method used for: (a) CuSO₄·5H₂O, (b) NaCl, (c) PbSO₄, (d) Anhydrous FeCl₃.",
+                      "answer": "(a) Acid + insoluble base (CuO + dil. H₂SO₄). (b) Neutralisation/titration (NaOH + HCl). (c) Precipitation (double decomposition). (d) Direct synthesis (heated Fe + dry Cl₂)."
+                    }
+                  ]
+                },
+                {
+                  "num": "Question 7",
+                  "stem": "Periodic Properties & Chemical Bonding",
+                  "marks": 10,
+                  "source": "2024 Board",
+                  "yearGroup": "2024",
+                  "competency": "Understanding",
+                  "type": "subparts",
+                  "subparts": [
+                    {
+                      "label": "(i)",
+                      "marks": 3,
+                      "text": "Arrange Li, F, O, N, C in increasing order of: (a) Atomic size, (b) Ionisation potential.",
+                      "answer": "(a) F < O < N < C < Li. (b) Li < C < N < O < F."
+                    },
+                    {
+                      "label": "(ii)",
+                      "marks": 3,
+                      "text": "Draw/describe the electron-dot formation of: (a) MgCl₂ (ionic) and (b) NH₃ (covalent) + coordinate bond in NH₄⁺.",
+                      "answer": "(a) Mg loses 2 e⁻ to two Cl atoms → Mg²⁺ + 2 Cl⁻. (b) N shares 3 pairs with 3 H atoms (1 lone pair left); lone pair donated to H⁺ forms coordinate bond in NH₄⁺."
+                    },
+                    {
+                      "label": "(iii)",
+                      "marks": 4,
+                      "text": "Give two properties each distinguishing electrovalent (ionic) compounds from covalent compounds.",
+                      "answer": "Ionic: high m.p./b.p., soluble in water, conduct electricity when molten/aqueous. Covalent: generally low m.p./b.p., insoluble in water (soluble in organic solvents), non-conductors."
+                    }
+                  ]
+                },
+                {
+                  "num": "Question 8",
+                  "stem": "Organic Chemistry",
+                  "marks": 10,
+                  "source": "2025 Board",
+                  "yearGroup": "2025",
+                  "competency": "Application",
+                  "type": "subparts",
+                  "subparts": [
+                    {
+                      "label": "(i)",
+                      "marks": 3,
+                      "text": "Define 'homologous series' and state two characteristics of its members.",
+                      "answer": "A family of organic compounds with the same functional group and general formula, where consecutive members differ by a –CH₂– unit (mass 14). Similar chemical properties; graded physical properties."
+                    },
+                    {
+                      "label": "(ii)",
+                      "marks": 3,
+                      "text": "Write the balanced equation for: (a) Lab preparation of methane from sodium acetate, (b) Dehydration of ethanol with conc. H₂SO₄ at 170 °C.",
+                      "answer": "(a) CH₃COONa + NaOH —(CaO, Δ)→ CH₄↑ + Na₂CO₃. (b) C₂H₅OH —(conc. H₂SO₄, 170°C)→ C₂H₄↑ + H₂O."
+                    },
+                    {
+                      "label": "(iii)",
+                      "marks": 4,
+                      "text": "State two chemical tests to distinguish saturated hydrocarbons (alkanes) from unsaturated hydrocarbons (alkenes/alkynes).",
+                      "answer": "(1) Bromine water test: Alkenes/alkynes decolourise reddish-brown Br₂/CCl₄; alkanes do not. (2) Alkaline KMnO₄ (Baeyer's reagent): Unsaturated decolourise purple KMnO₄; alkanes do not."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
     "economics": {
       "id": "economics",
       "name": "Economics",
@@ -4682,6 +5860,661 @@
         }
       ]
     },
+    "mass-media": {
+      "id": "mass-media",
+      "name": "Mass Media & Comm.",
+      "code": "Group III Sec A (Code 901)",
+      "maxMarks": 100,
+      "durationMinutes": 120,
+      "examDate": "Wednesday, 17 March 2027 · 10:15 AM IST",
+      "hasOfficial2027Specimen": true,
+      "specimenNote": "Official CISCE Group III Section A (Code 901) pattern: 100 marks theory (+ 100 marks internal assessment), 2 hours. Section A (40m compulsory) + Section B (any 4 of 6 = 60m).",
+      "instructions": [
+        "Answers to this Paper must be written on the paper provided separately.",
+        "You will not be allowed to write during the first 15 minutes. This time is to be spent in reading the question paper.",
+        "Attempt all questions from Section A (40 Marks — Compulsory).",
+        "Attempt any four questions from Section B (60 Marks — Q4 to Q9, 15 marks each).",
+        "The intended marks for questions or parts of questions are given in brackets [ ]."
+      ],
+      "patternSummary": [
+        {
+          "label": "Section A · Q1",
+          "value": "20 Marks",
+          "desc": "20 compulsory MCQs"
+        },
+        {
+          "label": "Section A · Q2–Q3",
+          "value": "20 Marks",
+          "desc": "10 short Qs × 2m each"
+        },
+        {
+          "label": "Section B (Choice)",
+          "value": "60 Marks",
+          "desc": "Any 4 of 6 Qs (5+5+5m)"
+        },
+        {
+          "label": "Total Theory",
+          "value": "100 Marks",
+          "desc": "+ 100m Internal Practical"
+        }
+      ],
+      "sets": [
+        {
+          "setId": "set-1",
+          "label": "Set 1 (2025–2023 Pattern Compilation)",
+          "subtitle": "Complete 100-mark Mass Media & Communication paper covering Communication, Print Media, Photography/Layout, Broadcast (Radio/TV), and Advertising & PR",
+          "sections": [
+            {
+              "title": "SECTION A (40 Marks)",
+              "subtitle": "Attempt all questions from this Section.",
+              "questions": [
+                {
+                  "num": "Question 1",
+                  "stem": "Choose the correct answers to the questions from the given options. (Do not copy the question, write the correct answers only.)",
+                  "marks": 20,
+                  "source": "2025–2023 Boards",
+                  "yearGroup": "2025",
+                  "competency": "Mixed",
+                  "type": "mcq-group",
+                  "items": [
+                    {
+                      "sub": "(i)",
+                      "text": "The response sent back by the receiver to the sender confirming understanding is:",
+                      "options": [
+                        "Noise",
+                        "Channel",
+                        "Feedback",
+                        "Encoding"
+                      ],
+                      "correct": 2,
+                      "marks": 1,
+                      "source": "2025 Board",
+                      "yearGroup": "2025",
+                      "competency": "Recall",
+                      "answer": "(c) Feedback."
+                    },
+                    {
+                      "sub": "(ii)",
+                      "text": "Assertion (A): Advertising is generally a free means of publicity.\nReason (R): Paid space and time are purchased by advertisers in mass media.",
+                      "options": [
+                        "Both (A) and (R) are true, and (R) explains (A).",
+                        "Both (A) and (R) are true, but (R) does not explain (A).",
+                        "(A) is true, (R) is false.",
+                        "(A) is false, (R) is true."
+                      ],
+                      "correct": 3,
+                      "marks": 1,
+                      "source": "2024 Board",
+                      "yearGroup": "2024",
+                      "competency": "Assertion–Reason",
+                      "answer": "(d) (A) is false, (R) is true — Advertising is paid promotion, unlike unpaid publicity/PR."
+                    },
+                    {
+                      "sub": "(iii)",
+                      "text": "A _______________ provides the name of the writer of a newspaper article.",
+                      "options": [
+                        "Masthead",
+                        "Byline",
+                        "Dateline",
+                        "Caption"
+                      ],
+                      "correct": 1,
+                      "marks": 1,
+                      "source": "2024 Board",
+                      "yearGroup": "2024",
+                      "competency": "Recall",
+                      "answer": "(b) Byline."
+                    },
+                    {
+                      "sub": "(iv)",
+                      "text": "Presenting information in as few clear words as possible demonstrates:",
+                      "options": [
+                        "Conciseness",
+                        "Redundancy",
+                        "Abstraction",
+                        "Noise"
+                      ],
+                      "correct": 0,
+                      "marks": 1,
+                      "source": "2023 Board",
+                      "yearGroup": "2023",
+                      "competency": "Recall",
+                      "answer": "(a) Conciseness (one of the 7 Cs of communication)."
+                    },
+                    {
+                      "sub": "(v)",
+                      "text": "In photography, the Rule of Thirds divides the frame into:",
+                      "options": [
+                        "2 equal halves",
+                        "4 squares",
+                        "9 equal segments (2 horizontal + 2 vertical lines)",
+                        "6 triangles"
+                      ],
+                      "correct": 2,
+                      "marks": 1,
+                      "source": "2024 Board",
+                      "yearGroup": "2024",
+                      "competency": "Understanding",
+                      "answer": "(c) 9 equal segments formed by two horizontal and two vertical grid lines."
+                    },
+                    {
+                      "sub": "(vi)",
+                      "text": "The smallest tiny square of colour on a digital screen image is a:",
+                      "options": [
+                        "Frame",
+                        "Pixel",
+                        "Shutter",
+                        "Column"
+                      ],
+                      "correct": 1,
+                      "marks": 1,
+                      "source": "2024 Board",
+                      "yearGroup": "2024",
+                      "competency": "Recall",
+                      "answer": "(b) Pixel (picture element)."
+                    },
+                    {
+                      "sub": "(vii)",
+                      "text": "Barriers occurring due to unfamiliar jargon or ambiguous language are called _______________ barriers.",
+                      "options": [
+                        "Physical",
+                        "Semantic (linguistic)",
+                        "Mechanical",
+                        "Climatic"
+                      ],
+                      "correct": 1,
+                      "marks": 1,
+                      "source": "2024 Board",
+                      "yearGroup": "2024",
+                      "competency": "Recall",
+                      "answer": "(b) Semantic barriers."
+                    },
+                    {
+                      "sub": "(viii)",
+                      "text": "Who demonstrated the first mechanical television system?",
+                      "options": [
+                        "Johannes Gutenberg",
+                        "John Logie Baird",
+                        "Thomas Edison",
+                        "Guglielmo Marconi"
+                      ],
+                      "correct": 1,
+                      "marks": 1,
+                      "source": "2023 Board",
+                      "yearGroup": "2023",
+                      "competency": "Recall",
+                      "answer": "(b) John Logie Baird."
+                    },
+                    {
+                      "sub": "(ix)",
+                      "text": "Commercial television production was largely halted worldwide during:",
+                      "options": [
+                        "World War I",
+                        "World War II",
+                        "The Cold War",
+                        "The Trojan War"
+                      ],
+                      "correct": 1,
+                      "marks": 1,
+                      "source": "2023 Board",
+                      "yearGroup": "2023",
+                      "competency": "Recall",
+                      "answer": "(b) World War II."
+                    },
+                    {
+                      "sub": "(x)",
+                      "text": "4K and 8K resolution are specifications of:",
+                      "options": [
+                        "High-definition visual clarity",
+                        "AM radio bandwidth",
+                        "Newspaper margins",
+                        "Shutter speed"
+                      ],
+                      "correct": 0,
+                      "marks": 1,
+                      "source": "2023 Board",
+                      "yearGroup": "2023",
+                      "competency": "Understanding",
+                      "answer": "(a) Ultra-high-definition pixel density/clarity."
+                    },
+                    {
+                      "sub": "(xi)",
+                      "text": "Sales promotion directed towards wholesalers and retailers rather than final consumers is:",
+                      "options": [
+                        "Consumer-oriented",
+                        "Trade-oriented",
+                        "Covert advertising",
+                        "PSA"
+                      ],
+                      "correct": 1,
+                      "marks": 1,
+                      "source": "2023 Board",
+                      "yearGroup": "2023",
+                      "competency": "Recall",
+                      "answer": "(b) Trade-oriented promotion."
+                    },
+                    {
+                      "sub": "(xii)",
+                      "text": "Subtly placing a branded product inside a movie scene is known as:",
+                      "options": [
+                        "Covert advertising (product placement)",
+                        "Editorial",
+                        "Press release",
+                        "Crisis management"
+                      ],
+                      "correct": 0,
+                      "marks": 1,
+                      "source": "2023 Board",
+                      "yearGroup": "2023",
+                      "competency": "Application",
+                      "answer": "(a) Covert advertising (product placement)."
+                    },
+                    {
+                      "sub": "(xiii)",
+                      "text": "Handling sudden negative publicity to protect an organisation's reputation is:",
+                      "options": [
+                        "Layout design",
+                        "Crisis management",
+                        "Proofreading",
+                        "Syndication"
+                      ],
+                      "correct": 1,
+                      "marks": 1,
+                      "source": "2023 Board",
+                      "yearGroup": "2023",
+                      "competency": "Recall",
+                      "answer": "(b) Crisis management."
+                    },
+                    {
+                      "sub": "(xiv)",
+                      "text": "Who invented the movable-type printing press in Europe around 1440?",
+                      "options": [
+                        "Paul Nipkow",
+                        "Johannes Gutenberg",
+                        "Louis Daguerre",
+                        "Samuel Morse"
+                      ],
+                      "correct": 1,
+                      "marks": 1,
+                      "source": "2023 Board",
+                      "yearGroup": "2023",
+                      "competency": "Recall",
+                      "answer": "(b) Johannes Gutenberg."
+                    },
+                    {
+                      "sub": "(xv)",
+                      "text": "In the Inverted Pyramid news style, the most important facts appear in the:",
+                      "options": [
+                        "Final line",
+                        "Opening lead paragraph",
+                        "Footnote",
+                        "Caption only"
+                      ],
+                      "correct": 1,
+                      "marks": 1,
+                      "source": "2025 Board",
+                      "yearGroup": "2025",
+                      "competency": "Understanding",
+                      "answer": "(b) Opening lead paragraph."
+                    },
+                    {
+                      "sub": "(xvi)",
+                      "text": "The camera control determining how long light hits the image sensor is:",
+                      "options": [
+                        "ISO",
+                        "Aperture",
+                        "Shutter speed",
+                        "Aspect ratio"
+                      ],
+                      "correct": 2,
+                      "marks": 1,
+                      "source": "2025 Board",
+                      "yearGroup": "2025",
+                      "competency": "Recall",
+                      "answer": "(c) Shutter speed."
+                    },
+                    {
+                      "sub": "(xvii)",
+                      "text": "India's national public-service radio broadcaster under Prasar Bharati is:",
+                      "options": [
+                        "Doordarshan",
+                        "All India Radio (Akashvani)",
+                        "PTI",
+                        "ANI"
+                      ],
+                      "correct": 1,
+                      "marks": 1,
+                      "source": "2025 Board",
+                      "yearGroup": "2025",
+                      "competency": "Recall",
+                      "answer": "(b) All India Radio (Akashvani)."
+                    },
+                    {
+                      "sub": "(xviii)",
+                      "text": "The short explanatory text placed right below a newspaper photograph is a:",
+                      "options": [
+                        "Byline",
+                        "Caption (cutline)",
+                        "Masthead",
+                        "Banner"
+                      ],
+                      "correct": 1,
+                      "marks": 1,
+                      "source": "2024 Board",
+                      "yearGroup": "2024",
+                      "competency": "Recall",
+                      "answer": "(b) Caption."
+                    },
+                    {
+                      "sub": "(xix)",
+                      "text": "An ad promoting vaccination or road safety for the public good is called a:",
+                      "options": [
+                        "Trade ad",
+                        "Public Service Announcement (PSA)",
+                        "Classified ad",
+                        "Jingle"
+                      ],
+                      "correct": 1,
+                      "marks": 1,
+                      "source": "2025 Board",
+                      "yearGroup": "2025",
+                      "competency": "Application",
+                      "answer": "(b) Public Service Announcement (PSA)."
+                    },
+                    {
+                      "sub": "(xx)",
+                      "text": "Paul Nipkow patented the rotating scanning disc in 1884 for early:",
+                      "options": [
+                        "FM Radio",
+                        "Television",
+                        "Offset printing",
+                        "Film reels"
+                      ],
+                      "correct": 1,
+                      "marks": 1,
+                      "source": "2023 Specimen",
+                      "yearGroup": "2023",
+                      "competency": "Recall",
+                      "answer": "(b) Television."
+                    }
+                  ]
+                },
+                {
+                  "num": "Question 2",
+                  "stem": "Answer the following short questions briefly [5 × 2 = 10 Marks]:",
+                  "marks": 10,
+                  "source": "2024–2025 Boards",
+                  "yearGroup": "2025",
+                  "competency": "Understanding",
+                  "type": "subparts",
+                  "subparts": [
+                    {
+                      "label": "(i)",
+                      "marks": 2,
+                      "text": "Define 'encoding' and 'decoding' in the communication process.",
+                      "answer": "Encoding: converting thoughts/ideas into words, symbols, or visuals by the sender. Decoding: interpreting those symbols back into meaning by the receiver."
+                    },
+                    {
+                      "label": "(ii)",
+                      "marks": 2,
+                      "text": "Differentiate between a broadsheet and a tabloid newspaper.",
+                      "answer": "Broadsheet: large formal vertical format covering serious news/analysis; Tabloid: smaller compact format (~half size) with bold headlines and visual/human-interest focus."
+                    },
+                    {
+                      "label": "(iii)",
+                      "marks": 2,
+                      "text": "What is meant by 'depth of field' in photography?",
+                      "answer": "The distance between the nearest and farthest points in a photograph that appear acceptably sharp (controlled largely by aperture)."
+                    },
+                    {
+                      "label": "(iv)",
+                      "marks": 2,
+                      "text": "Give two advantages of radio as a mass medium in India.",
+                      "answer": "(1) Reaches remote/rural areas and illiterate audiences cheaply. (2) Portable, live, and usable while multitasking without electricity (battery/mobile)."
+                    },
+                    {
+                      "label": "(v)",
+                      "marks": 2,
+                      "text": "Define 'public relations' (PR) briefly.",
+                      "answer": "A planned, sustained management effort to build mutual understanding, trust, and goodwill between an organisation and its publics."
+                    }
+                  ]
+                },
+                {
+                  "num": "Question 3",
+                  "stem": "Answer the following short questions briefly [5 × 2 = 10 Marks]:",
+                  "marks": 10,
+                  "source": "2024–2025 Boards",
+                  "yearGroup": "2025",
+                  "competency": "Application",
+                  "type": "subparts",
+                  "subparts": [
+                    {
+                      "label": "(i)",
+                      "marks": 2,
+                      "text": "What is 'noise' in communication? Give one example.",
+                      "answer": "Any unwanted disturbance that distorts or interferes with a message (e.g., loud traffic noise, weak mobile signal, or confusing jargon)."
+                    },
+                    {
+                      "label": "(ii)",
+                      "marks": 2,
+                      "text": "Define 'white space' in print layout design.",
+                      "answer": "Unprinted empty space around headlines, columns, and photos that improves readability, visual hierarchy, and elegance."
+                    },
+                    {
+                      "label": "(iii)",
+                      "marks": 2,
+                      "text": "State two key elements of a good press release.",
+                      "answer": "(1) Crisp headline + Inverted Pyramid lead (5 Ws & 1 H). (2) Contact details, release date/embargo, and credible quotes."
+                    },
+                    {
+                      "label": "(iv)",
+                      "marks": 2,
+                      "text": "Name the two major wings of Prasar Bharati.",
+                      "answer": "All India Radio (Akashvani) and Doordarshan."
+                    },
+                    {
+                      "label": "(v)",
+                      "marks": 2,
+                      "text": "What is a 'jingle' in broadcast advertising?",
+                      "answer": "A short, catchy musical slogan designed to boost brand recall on radio, TV, or digital video."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "SECTION B (60 Marks)",
+              "subtitle": "Attempt any four questions from Questions 4 to 9 (5 + 5 + 5 = 15 Marks each).",
+              "questions": [
+                {
+                  "num": "Question 4",
+                  "stem": "Communication Process, 7 Cs & Barriers",
+                  "marks": 15,
+                  "source": "2025 Board",
+                  "yearGroup": "2025",
+                  "competency": "Understanding & Analysis",
+                  "diagramSvg": {
+                    "caption": "Basic two-way communication cycle showing Sender → Encoding → Message/Channel → Decoding → Receiver + Feedback (with Noise).",
+                    "svg": "<svg viewBox=\"0 0 540 120\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Communication cycle diagram\">\n                  <defs><marker id=\"arrM\" markerWidth=\"7\" markerHeight=\"7\" refX=\"5\" refY=\"3\" orient=\"auto\"><path d=\"M0,0 L0,6 L6,3 z\" fill=\"#1b365d\"/></marker></defs>\n                  <rect width=\"540\" height=\"120\" fill=\"#fdfcfa\"/>\n                  <g font-family=\"Inter, sans-serif\" font-size=\"11\" font-weight=\"600\" text-anchor=\"middle\">\n                    <rect x=\"14\" y=\"24\" width=\"82\" height=\"36\" rx=\"6\" fill=\"#edf2f8\" stroke=\"#1b365d\"/><text x=\"55\" y=\"46\" fill=\"#1b365d\">Sender</text>\n                    <line x1=\"96\" y1=\"42\" x2=\"124\" y2=\"42\" stroke=\"#1b365d\" stroke-width=\"1.6\" marker-end=\"url(#arrM)\"/>\n                    <rect x=\"128\" y=\"24\" width=\"88\" height=\"36\" rx=\"6\" fill=\"#f7efe0\" stroke=\"#8c621b\"/><text x=\"172\" y=\"46\" fill=\"#8c621b\">Encoding</text>\n                    <line x1=\"216\" y1=\"42\" x2=\"244\" y2=\"42\" stroke=\"#1b365d\" stroke-width=\"1.6\" marker-end=\"url(#arrM)\"/>\n                    <rect x=\"248\" y=\"24\" width=\"86\" height=\"36\" rx=\"6\" fill=\"#fbefef\" stroke=\"#a32c2c\"/><text x=\"291\" y=\"46\" fill=\"#a32c2c\">Channel/Noise</text>\n                    <line x1=\"334\" y1=\"42\" x2=\"362\" y2=\"42\" stroke=\"#1b365d\" stroke-width=\"1.6\" marker-end=\"url(#arrM)\"/>\n                    <rect x=\"366\" y=\"24\" width=\"82\" height=\"36\" rx=\"6\" fill=\"#f7efe0\" stroke=\"#8c621b\"/><text x=\"407\" y=\"46\" fill=\"#8c621b\">Decoding</text>\n                    <line x1=\"448\" y1=\"42\" x2=\"466\" y2=\"42\" stroke=\"#1b365d\" stroke-width=\"1.6\" marker-end=\"url(#arrM)\"/>\n                    <rect x=\"468\" y=\"24\" width=\"60\" height=\"36\" rx=\"6\" fill=\"#eaf5ef\" stroke=\"#1e6b45\"/><text x=\"498\" y=\"46\" fill=\"#1e6b45\">Receiver</text>\n                  </g>\n                  <path d=\"M498,60 L498,94 L55,94 L55,63\" fill=\"none\" stroke=\"#1e6b45\" stroke-width=\"1.8\" stroke-dasharray=\"5 3\" marker-end=\"url(#arrM)\"/>\n                  <rect x=\"228\" y=\"83\" width=\"86\" height=\"20\" rx=\"4\" fill=\"#eaf5ef\" stroke=\"#1e6b45\"/>\n                  <text x=\"271\" y=\"97\" font-family=\"Inter, sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#1e6b45\" text-anchor=\"middle\">Feedback</text>\n                </svg>"
+                  },
+                  "type": "subparts",
+                  "subparts": [
+                    {
+                      "label": "(i)",
+                      "marks": 5,
+                      "text": "Explain any five of the 7 Cs of effective communication with brief examples.",
+                      "answer": "Clarity (simple words), Conciseness (brief & direct), Completeness (all key facts), Correctness (accurate grammar/data), Courtesy (polite tone), Concreteness (specific details), Consideration (audience perspective)."
+                    },
+                    {
+                      "label": "(ii)",
+                      "marks": 5,
+                      "text": "Explain five common barriers to effective communication.",
+                      "answer": "Physical (noise/distance), Semantic/linguistic (jargon/ambiguity), Psychological (bias, stress, closed mind), Cultural (differing norms/gestures), Organisational/mechanical (faulty mic, rigid hierarchy)."
+                    },
+                    {
+                      "label": "(iii)",
+                      "marks": 5,
+                      "text": "Compare interpersonal communication and mass communication on five parameters.",
+                      "answer": "Audience (small/known vs huge/heterogeneous), Feedback (immediate vs delayed/indirect), Channel (face-to-face vs TV/radio/print/internet), Cost (low vs high), Control (personal vs gatekept editorial)."
+                    }
+                  ]
+                },
+                {
+                  "num": "Question 5",
+                  "stem": "Print Media & Newspaper Design",
+                  "marks": 15,
+                  "source": "2024 Board",
+                  "yearGroup": "2024",
+                  "competency": "Application & Analysis",
+                  "type": "subparts",
+                  "subparts": [
+                    {
+                      "label": "(i)",
+                      "marks": 5,
+                      "text": "Explain five essential elements of a newspaper front page.",
+                      "answer": "Masthead/Nameplate, Banner headline, Lead story (with Inverted Pyramid), Byline & Dateline, Photograph with caption (plus index/teasers)."
+                    },
+                    {
+                      "label": "(ii)",
+                      "marks": 5,
+                      "text": "Describe the Inverted Pyramid style of news writing and state two reasons journalists prefer it.",
+                      "answer": "Most crucial facts (5Ws+1H) in opening lead, supporting details in body, minor background at bottom. Reasons: (1) Busy readers get news instantly; (2) Editors can trim paragraphs from the bottom easily without losing core facts."
+                    },
+                    {
+                      "label": "(iii)",
+                      "marks": 5,
+                      "text": "Explain five principles of effective magazine/newspaper page layout.",
+                      "answer": "Balance (symmetrical/asymmetrical), Contrast (type size/weight), Hierarchy (guiding eye from headline → image → body), Alignment/Grid, White space (avoiding clutter)."
+                    }
+                  ]
+                },
+                {
+                  "num": "Question 6",
+                  "stem": "Photography & Visual Composition",
+                  "marks": 15,
+                  "source": "2024 Board",
+                  "yearGroup": "2024",
+                  "competency": "Application",
+                  "diagramSvg": {
+                    "caption": "Rule of Thirds 3×3 grid: place key visual subjects along grid lines or at the 4 highlighted power intersections.",
+                    "svg": "<svg viewBox=\"0 0 280 160\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Rule of thirds grid\">\n                  <rect x=\"30\" y=\"16\" width=\"220\" height=\"128\" fill=\"#edf2f8\" stroke=\"#1b365d\" stroke-width=\"2\"/>\n                  <line x1=\"103.3\" y1=\"16\" x2=\"103.3\" y2=\"144\" stroke=\"#1b365d\" stroke-width=\"1.3\" stroke-dasharray=\"4 3\"/>\n                  <line x1=\"176.6\" y1=\"16\" x2=\"176.6\" y2=\"144\" stroke=\"#1b365d\" stroke-width=\"1.3\" stroke-dasharray=\"4 3\"/>\n                  <line x1=\"30\" y1=\"58.6\" x2=\"250\" y2=\"58.6\" stroke=\"#1b365d\" stroke-width=\"1.3\" stroke-dasharray=\"4 3\"/>\n                  <line x1=\"30\" y1=\"101.3\" x2=\"250\" y2=\"101.3\" stroke=\"#1b365d\" stroke-width=\"1.3\" stroke-dasharray=\"4 3\"/>\n                  <g fill=\"#a32c2c\">\n                    <circle cx=\"103.3\" cy=\"58.6\" r=\"5\"/><circle cx=\"176.6\" cy=\"58.6\" r=\"5\"/>\n                    <circle cx=\"103.3\" cy=\"101.3\" r=\"5\"/><circle cx=\"176.6\" cy=\"101.3\" r=\"5\"/>\n                  </g>\n                  <text x=\"140\" y=\"156\" font-family=\"Inter, sans-serif\" font-size=\"10.5\" font-weight=\"600\" fill=\"#59606b\" text-anchor=\"middle\">9 segments · 4 intersection power points</text>\n                </svg>"
+                  },
+                  "type": "subparts",
+                  "subparts": [
+                    {
+                      "label": "(i)",
+                      "marks": 5,
+                      "text": "Explain the Exposure Triangle: Aperture, Shutter Speed, and ISO.",
+                      "answer": "Aperture (f-stop): lens opening controlling light & depth of field. Shutter speed: duration light hits sensor (motion freeze vs blur). ISO: sensor sensitivity to light (high ISO brightens low-light shots but adds grain/noise)."
+                    },
+                    {
+                      "label": "(ii)",
+                      "marks": 5,
+                      "text": "Explain five composition techniques used by photojournalists.",
+                      "answer": "Rule of thirds, Leading lines, Framing within a frame, Symmetry/balance, Headroom & perspective (low/high angles)."
+                    },
+                    {
+                      "label": "(iii)",
+                      "marks": 5,
+                      "text": "State five ethical rules photojournalists must follow when editing and publishing news photos.",
+                      "answer": "(1) Never alter or stage reality misleadingly. (2) Obtain informed consent where appropriate. (3) Respect privacy/dignity of victims and minors. (4) Attribute/credit photographers. (5) Write accurate, unbiased captions."
+                    }
+                  ]
+                },
+                {
+                  "num": "Question 7",
+                  "stem": "Radio & Television Broadcasting",
+                  "marks": 15,
+                  "source": "2025 Board",
+                  "yearGroup": "2025",
+                  "competency": "Understanding & Analysis",
+                  "type": "subparts",
+                  "subparts": [
+                    {
+                      "label": "(i)",
+                      "marks": 5,
+                      "text": "Trace five key milestones in the evolution of radio and television broadcasting.",
+                      "answer": "Marconi's transatlantic radio (1901) · Paul Nipkow scanning disc (1884) · John Logie Baird mechanical TV demo (1920s) · Satellite & colour TV expansion (1960s–80s) · Digital HD/4K/8K & OTT streaming (2000s–present)."
+                    },
+                    {
+                      "label": "(ii)",
+                      "marks": 5,
+                      "text": "Compare radio and television on five strengths/limitations.",
+                      "answer": "Sense organs (audio only vs audio-visual), Cost (cheap vs expensive production), Literacy (no literacy needed for both), Reach/Portability (radio works anywhere cheaply; TV offers richer demonstration), Shelf life (both transient unless recorded/streamed)."
+                    },
+                    {
+                      "label": "(iii)",
+                      "marks": 5,
+                      "text": "Explain the impact of OTT platforms and digital streaming on traditional television viewing.",
+                      "answer": "On-demand viewing replacing fixed schedules, personalised recommendations, global/regional content diversity, binge-watching habits, and shift in advertising toward targeted digital ads."
+                    }
+                  ]
+                },
+                {
+                  "num": "Question 8",
+                  "stem": "Advertising & Sales Promotion",
+                  "marks": 15,
+                  "source": "2023 Board",
+                  "yearGroup": "2023",
+                  "competency": "Evaluation & Application",
+                  "type": "subparts",
+                  "subparts": [
+                    {
+                      "label": "(i)",
+                      "marks": 5,
+                      "text": "Explain the AIDA model used in designing persuasive advertisements.",
+                      "answer": "Attention (bold visual/headline), Interest (relatable problem/hook), Desire (benefits & emotional appeal), Action (clear CTA — buy now, visit site, scan QR)."
+                    },
+                    {
+                      "label": "(ii)",
+                      "marks": 5,
+                      "text": "Differentiate between consumer-oriented sales promotion and trade-oriented sales promotion with two examples each.",
+                      "answer": "Consumer-oriented targets buyers (BOGO offers, coupons, free samples, contests). Trade-oriented targets dealers/retailers (trade discounts, shelf-display allowances, dealer bonuses)."
+                    },
+                    {
+                      "label": "(iii)",
+                      "marks": 5,
+                      "text": "Explain five ethical issues or concerns associated with modern advertising.",
+                      "answer": "Deceptive/exaggerated claims, stereotyping, targeting vulnerable children, promoting unhealthy/harmful products (junk food/tobacco surrogates), and creating artificial materialism."
+                    }
+                  ]
+                },
+                {
+                  "num": "Question 9",
+                  "stem": "Public Relations (PR) & Media Ethics",
+                  "marks": 15,
+                  "source": "2025 Board",
+                  "yearGroup": "2025",
+                  "competency": "Application & Analysis",
+                  "type": "subparts",
+                  "subparts": [
+                    {
+                      "label": "(i)",
+                      "marks": 5,
+                      "text": "Differentiate between Advertising and Public Relations on five points.",
+                      "answer": "Paid vs mostly earned/unpaid; direct sales focus vs long-term goodwill/trust; high creative control vs media gatekeeping; short-term campaign vs ongoing reputation management; audience skepticism (higher for ads vs higher credibility for earned PR)."
+                    },
+                    {
+                      "label": "(ii)",
+                      "marks": 5,
+                      "text": "Explain five tools commonly used by Public Relations professionals.",
+                      "answer": "Press releases, Press conferences, House journals/newsletters, CSR community events, Crisis-response statements & official social media."
+                    },
+                    {
+                      "label": "(iii)",
+                      "marks": 5,
+                      "text": "Outline a five-step Crisis Management plan for a school or company facing sudden viral misinformation.",
+                      "answer": "(1) Verify facts immediately. (2) Appoint a single credible spokesperson. (3) Issue a transparent, empathetic official statement quickly. (4) Communicate across official & social channels consistently. (5) Monitor feedback and conduct post-crisis review."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
     "maths": {
       "id": "maths",
       "name": "Mathematics",
@@ -6366,6 +8199,593 @@
                       "marks": 8,
                       "text": "Explain [2×4 = 8]: (a) Backhand Lift (b) Net Kill (c) Footwork (d) Double-hit rule.",
                       "answer": "(a) Backhand Lift: Defensive flick sending shuttle high from near the net back to deep court.\n(b) Net Kill: Crisp downward tap killing a loose high shuttle right at the net.\n(c) Footwork: Efficient lunge, split-step, and base recovery keeping balance on court.\n(d) Double-hit: Illegal if a player hits the shuttle twice deliberately; one continuous stroke contacting twice is allowed."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "physics": {
+      "id": "physics",
+      "name": "Physics",
+      "code": "Science Paper 1 (Code 521)",
+      "maxMarks": 80,
+      "durationMinutes": 120,
+      "examDate": "Monday, 8 March 2027 · 10:15 AM IST",
+      "hasOfficial2027Specimen": true,
+      "specimenNote": "Official CISCE 2027 Specimen Question Paper & Draft Marking Scheme released (Circular PV/N/2026-2027). 50% approximate weightage on higher-order application & analysis.",
+      "instructions": [
+        "Answers to this Paper must be written on the paper provided separately.",
+        "You will not be allowed to write during the first 15 minutes. This time is to be spent in reading the question paper.",
+        "Section A (40 Marks) is compulsory. Attempt all three questions (Q1–Q3).",
+        "Section B (40 Marks): Attempt any four questions out of six (Q4–Q9). Show clear formula, substitution, and SI units for all numericals.",
+        "The intended marks for questions or parts of questions are given in brackets [ ]."
+      ],
+      "patternSummary": [
+        {
+          "label": "Section A · Q1",
+          "value": "15 Marks",
+          "desc": "15 compulsory MCQs"
+        },
+        {
+          "label": "Section A · Q2–Q3",
+          "value": "25 Marks",
+          "desc": "Q2: 15m · Q3: 5×2m"
+        },
+        {
+          "label": "Section B (Choice)",
+          "value": "40 Marks",
+          "desc": "Any 4 of 6 Qs (3+3+4m)"
+        },
+        {
+          "label": "Total Attempted",
+          "value": "80 Marks",
+          "desc": "2 hrs · 100m printed"
+        }
+      ],
+      "sets": [
+        {
+          "setId": "set-1",
+          "label": "Set 1 (2027 Specimen Pattern + PYQs)",
+          "subtitle": "Full 80-mark Science Paper 1 covering Force, Work/Energy, Machines, Light, Sound, Electricity, Heat & Modern Physics",
+          "sections": [
+            {
+              "title": "SECTION A (40 Marks)",
+              "subtitle": "Attempt all questions from this Section.",
+              "questions": [
+                {
+                  "num": "Question 1",
+                  "stem": "Choose the correct answers to the questions from the given options. (Do not copy the question, write the correct answers only.)",
+                  "marks": 15,
+                  "source": "2027 Specimen & PYQs",
+                  "yearGroup": "2027",
+                  "competency": "Mixed",
+                  "type": "mcq-group",
+                  "items": [
+                    {
+                      "sub": "(i)",
+                      "text": "The SI unit of moment of force (torque) is:",
+                      "options": [
+                        "Joule",
+                        "Newton metre (N·m)",
+                        "Watt",
+                        "Pascal"
+                      ],
+                      "correct": 1,
+                      "marks": 1,
+                      "source": "2025 Board",
+                      "yearGroup": "2025",
+                      "competency": "Recall",
+                      "answer": "(b) Newton metre (N·m) — Moment of force = Force × perpendicular distance (always written N·m, not J)."
+                    },
+                    {
+                      "sub": "(ii)",
+                      "text": "Nodding the human head up and down is an example of which class of lever?",
+                      "options": [
+                        "Class I lever",
+                        "Class II lever",
+                        "Class III lever",
+                        "Inclined plane"
+                      ],
+                      "correct": 0,
+                      "marks": 1,
+                      "source": "2027 Specimen",
+                      "yearGroup": "2027",
+                      "competency": "Application",
+                      "answer": "(a) Class I lever — Fulcrum (neck joint) lies between effort (neck muscles) and load (weight of head)."
+                    },
+                    {
+                      "sub": "(iii)",
+                      "text": "Rising up on your toes while standing acts as a:",
+                      "options": [
+                        "Class I lever",
+                        "Class II lever",
+                        "Class III lever",
+                        "Single fixed pulley"
+                      ],
+                      "correct": 1,
+                      "marks": 1,
+                      "source": "2027 Specimen",
+                      "yearGroup": "2027",
+                      "competency": "Application",
+                      "answer": "(b) Class II lever — Load (body weight) acts between the fulcrum (toes) and effort (calf muscles)."
+                    },
+                    {
+                      "sub": "(iv)",
+                      "text": "Which lens ALWAYS forms a virtual, erect, and diminished image of an object?",
+                      "options": [
+                        "Convex lens",
+                        "Concave lens",
+                        "Plano-convex lens",
+                        "Thick glass slab"
+                      ],
+                      "correct": 1,
+                      "marks": 1,
+                      "source": "2027 Specimen",
+                      "yearGroup": "2027",
+                      "competency": "Understanding",
+                      "answer": "(b) Concave (diverging) lens."
+                    },
+                    {
+                      "sub": "(v)",
+                      "text": "For a body moving in a uniform circular path, which quantity acts towards the centre and does NO work?",
+                      "options": [
+                        "Centrifugal force",
+                        "Centripetal force",
+                        "Friction",
+                        "Upthrust"
+                      ],
+                      "correct": 1,
+                      "marks": 1,
+                      "source": "2025 Board",
+                      "yearGroup": "2025",
+                      "competency": "Understanding",
+                      "answer": "(b) Centripetal force — Acts perpendicular to instantaneous displacement, so W = Fs cos 90° = 0."
+                    },
+                    {
+                      "sub": "(vi)",
+                      "text": "Two copper wires can have different resistivities ONLY if they have different:",
+                      "options": [
+                        "Lengths",
+                        "Cross-sectional areas",
+                        "Temperatures",
+                        "Masses"
+                      ],
+                      "correct": 2,
+                      "marks": 1,
+                      "source": "2027 Specimen",
+                      "yearGroup": "2027",
+                      "competency": "Analysis",
+                      "answer": "(c) Temperatures — Resistivity is a material property independent of length or area, varying with temperature."
+                    },
+                    {
+                      "sub": "(vii)",
+                      "text": "The colour of visible light with the LONGEST wavelength (least deviation through a glass prism) is:",
+                      "options": [
+                        "Violet",
+                        "Blue",
+                        "Green",
+                        "Red"
+                      ],
+                      "correct": 3,
+                      "marks": 1,
+                      "source": "2024 Board",
+                      "yearGroup": "2024",
+                      "competency": "Recall",
+                      "answer": "(d) Red (~700 nm)."
+                    },
+                    {
+                      "sub": "(viii)",
+                      "text": "To hear a distinct echo in water (where sound travels faster than in air), the minimum distance from the reflecting surface must be:",
+                      "options": [
+                        "Smaller than in air",
+                        "Equal to in air",
+                        "Greater than in air",
+                        "Zero"
+                      ],
+                      "correct": 2,
+                      "marks": 1,
+                      "source": "2027 Specimen",
+                      "yearGroup": "2027",
+                      "competency": "Analysis",
+                      "answer": "(c) Greater than in air — Since d = v·t / 2 and t = 0.1 s is fixed, larger speed v in water requires larger minimum distance d (~75 m vs 17 m in air)."
+                    },
+                    {
+                      "sub": "(ix)",
+                      "text": "The commercial unit of electrical energy is:",
+                      "options": [
+                        "Watt",
+                        "Volt",
+                        "Kilowatt-hour (kWh)",
+                        "Ampere"
+                      ],
+                      "correct": 2,
+                      "marks": 1,
+                      "source": "2025 Board",
+                      "yearGroup": "2025",
+                      "competency": "Recall",
+                      "answer": "(c) Kilowatt-hour (1 kWh = 3.6 × 10⁶ J)."
+                    },
+                    {
+                      "sub": "(x)",
+                      "text": "Assertion (A): A fuse wire is always connected in the live wire of a household circuit.\nReason (R): If connected in the neutral wire, an appliance remains live even after the fuse melts.",
+                      "options": [
+                        "Both (A) and (R) are true, and (R) explains (A).",
+                        "Both (A) and (R) are true, but (R) does not explain (A).",
+                        "(A) is true, (R) is false.",
+                        "(A) is false, (R) is true."
+                      ],
+                      "correct": 0,
+                      "marks": 1,
+                      "source": "2026 Board",
+                      "yearGroup": "2026",
+                      "competency": "Assertion–Reason",
+                      "answer": "(a) Both (A) and (R) are true, and (R) explains (A)."
+                    },
+                    {
+                      "sub": "(xi)",
+                      "text": "Which nuclear radiation carries a negative charge and has higher penetrating power than alpha particles?",
+                      "options": [
+                        "Alpha (α)",
+                        "Beta (β)",
+                        "Gamma (γ)",
+                        "Neutron"
+                      ],
+                      "correct": 1,
+                      "marks": 1,
+                      "source": "2024 Board",
+                      "yearGroup": "2024",
+                      "competency": "Recall",
+                      "answer": "(b) Beta (β) particles (fast-moving electrons)."
+                    },
+                    {
+                      "sub": "(xii)",
+                      "text": "The specific heat capacity of water in SI units is approximately:",
+                      "options": [
+                        "420 J kg⁻¹ K⁻¹",
+                        "4200 J kg⁻¹ K⁻¹",
+                        "336000 J kg⁻¹",
+                        "2100 J kg⁻¹ K⁻¹"
+                      ],
+                      "correct": 1,
+                      "marks": 1,
+                      "source": "2025 Board",
+                      "yearGroup": "2025",
+                      "competency": "Recall",
+                      "answer": "(b) 4200 J kg⁻¹ K⁻¹ (4.2 J g⁻¹ °C⁻¹)."
+                    },
+                    {
+                      "sub": "(xiii)",
+                      "text": "Which electromagnetic wave is used for remote controls and night-vision photography?",
+                      "options": [
+                        "Ultraviolet",
+                        "Infrared",
+                        "X-rays",
+                        "Microwaves"
+                      ],
+                      "correct": 1,
+                      "marks": 1,
+                      "source": "2025 Board",
+                      "yearGroup": "2025",
+                      "competency": "Application",
+                      "answer": "(b) Infrared radiation."
+                    },
+                    {
+                      "sub": "(xiv)",
+                      "text": "A single movable pulley in ideal frictionless conditions has a Mechanical Advantage (MA) equal to:",
+                      "options": [
+                        "1",
+                        "2",
+                        "3",
+                        "4"
+                      ],
+                      "correct": 1,
+                      "marks": 1,
+                      "source": "2024 Board",
+                      "yearGroup": "2024",
+                      "competency": "Recall",
+                      "answer": "(b) 2 (VR = 2; ideal MA = VR = 2)."
+                    },
+                    {
+                      "sub": "(xv)",
+                      "text": "Two sound waves with the SAME amplitude and frequency (pitch) but DIFFERENT waveforms differ in:",
+                      "options": [
+                        "Loudness",
+                        "Pitch",
+                        "Quality (timbre)",
+                        "Speed"
+                      ],
+                      "correct": 2,
+                      "marks": 1,
+                      "source": "2027 Specimen",
+                      "yearGroup": "2027",
+                      "competency": "Analysis",
+                      "answer": "(c) Quality (timbre) — Determined by the waveform/overtones."
+                    }
+                  ]
+                },
+                {
+                  "num": "Question 2",
+                  "stem": "Answer the following compulsory questions briefly:",
+                  "marks": 15,
+                  "source": "2027 Specimen & 2025 Board",
+                  "yearGroup": "2027",
+                  "competency": "Understanding & Application",
+                  "type": "subparts",
+                  "subparts": [
+                    {
+                      "label": "(i)",
+                      "marks": 3,
+                      "text": "A uniform metre rule balances horizontally at the 60 cm mark when a 20 gf weight is suspended from the 100 cm mark. Find the weight of the metre rule.",
+                      "answer": "Let weight W act at 50 cm mark. Clockwise moment = 20 × (100 − 60) = 800 gf·cm. Anticlockwise moment = W × (60 − 50) = 10W. Equating: 10W = 800 ⇒ W = 80 gf."
+                    },
+                    {
+                      "label": "(ii)",
+                      "marks": 2,
+                      "text": "State two conditions necessary for total internal reflection (TIR) to occur.",
+                      "answer": "(1) Light must travel from an optically denser medium to a rarer medium. (2) Angle of incidence in the denser medium must be greater than the critical angle (i > i_c)."
+                    },
+                    {
+                      "label": "(iii)",
+                      "marks": 2,
+                      "text": "Differentiate between nuclear fission and nuclear fusion (give one point + which is possible at ordinary temperature/pressure).",
+                      "answer": "Fission splits a heavy nucleus (e.g. U-235) into lighter nuclei using neutrons; fusion joins light nuclei (e.g. H isotopes) at extremely high temperature/pressure (~10⁷ K). Fission is possible at ordinary temperature and pressure."
+                    },
+                    {
+                      "label": "(iv)",
+                      "marks": 2,
+                      "text": "State two factors on which lateral displacement of light passing through a rectangular glass slab depends.",
+                      "answer": "(1) Thickness of the glass slab (directly proportional). (2) Angle of incidence and refractive index of the glass (increases with both)."
+                    },
+                    {
+                      "label": "(v)",
+                      "marks": 2,
+                      "text": "State the colour code (new international convention) for Live, Neutral, and Earth wires.",
+                      "answer": "Live: Brown · Neutral: Light Blue · Earth: Green / Yellow-green."
+                    },
+                    {
+                      "label": "(vi)",
+                      "marks": 2,
+                      "text": "Give the energy transformation in: (a) Microphone  (b) Electric heater.",
+                      "answer": "(a) Sound energy → Electrical energy. (b) Electrical energy → Heat energy."
+                    },
+                    {
+                      "label": "(vii)",
+                      "marks": 2,
+                      "text": "Define 'resonance' in sound and give one everyday example.",
+                      "answer": "Resonance is a special case of forced vibration where the frequency of an external periodic force equals the natural frequency of a body, producing vibrations of very large amplitude. Example: tuning a radio / air column resonating with a tuning fork."
+                    }
+                  ]
+                },
+                {
+                  "num": "Question 3",
+                  "stem": "Answer the following short structured questions:",
+                  "marks": 10,
+                  "source": "2025 & 2024 Boards",
+                  "yearGroup": "2025",
+                  "competency": "Application",
+                  "type": "subparts",
+                  "subparts": [
+                    {
+                      "label": "(i)",
+                      "marks": 2,
+                      "text": "Calculate the work done by a force of 50 N moving a box by 4 m at an angle of 60° to the horizontal.",
+                      "answer": "W = F · s · cos θ = 50 × 4 × cos 60° = 200 × 0.5 = 100 J."
+                    },
+                    {
+                      "label": "(ii)",
+                      "marks": 2,
+                      "text": "A body weighs 400 N and climbs a staircase 5 m high in 10 s. Find the power developed.",
+                      "answer": "P = W / t = (400 × 5) / 10 = 2000 / 10 = 200 W."
+                    },
+                    {
+                      "label": "(iii)",
+                      "marks": 2,
+                      "text": "State Lenz's law of electromagnetic induction.",
+                      "answer": "The direction of induced current is always such that it opposes the change in magnetic flux (or cause) that produced it. It is a consequence of conservation of energy."
+                    },
+                    {
+                      "label": "(iv)",
+                      "marks": 2,
+                      "text": "Why is ice at 0 °C more effective for cooling a drink than an equal mass of water at 0 °C?",
+                      "answer": "Ice at 0 °C absorbs an extra 336 J/g (latent heat of fusion) to melt into water at 0 °C before warming up, removing much more heat from the drink."
+                    },
+                    {
+                      "label": "(v)",
+                      "marks": 2,
+                      "text": "An electric bulb is rated 220 V, 100 W. Calculate its resistance when glowing.",
+                      "answer": "R = V² / P = (220 × 220) / 100 = 484 Ω."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "SECTION B (40 Marks)",
+              "subtitle": "Attempt any four questions from Questions 4 to 9 (each 3 + 3 + 4 = 10 Marks).",
+              "questions": [
+                {
+                  "num": "Question 4",
+                  "stem": "Refraction, Lenses & Dispersion",
+                  "marks": 10,
+                  "source": "2025 Board",
+                  "yearGroup": "2025",
+                  "competency": "Application & Diagrams",
+                  "diagramSvg": {
+                    "caption": "Convex lens forming a real, inverted, magnified image when the object lies between F₁ and 2F₁.",
+                    "svg": "<svg viewBox=\"0 0 460 155\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Convex lens ray diagram object between F1 and 2F1\">\n                  <rect width=\"460\" height=\"155\" fill=\"#fdfcfa\"/>\n                  <!-- Principal axis -->\n                  <line x1=\"20\" y1=\"84\" x2=\"440\" y2=\"84\" stroke=\"#59606b\" stroke-width=\"1.2\"/>\n                  <!-- Convex lens at x=210 -->\n                  <path d=\"M210,18 Q226,84 210,150 Q194,84 210,18 Z\" fill=\"#edf2f8\" stroke=\"#1b365d\" stroke-width=\"2\"/>\n                  <line x1=\"210\" y1=\"18\" x2=\"210\" y2=\"150\" stroke=\"#7b828e\" stroke-width=\"0.9\" stroke-dasharray=\"3 3\"/>\n                  <!-- Focus & 2F points (f=65) -->\n                  <g fill=\"#1b365d\" font-family=\"Inter, sans-serif\" font-size=\"10\" text-anchor=\"middle\">\n                    <circle cx=\"80\" cy=\"84\" r=\"2.2\"/><text x=\"80\" y=\"99\">2F₁</text>\n                    <circle cx=\"145\" cy=\"84\" r=\"2.2\"/><text x=\"145\" y=\"99\">F₁</text>\n                    <circle cx=\"210\" cy=\"84\" r=\"2.2\"/><text x=\"200\" y=\"98\">O</text>\n                    <circle cx=\"275\" cy=\"84\" r=\"2.2\"/><text x=\"275\" y=\"99\">F₂</text>\n                    <circle cx=\"340\" cy=\"84\" r=\"2.2\"/><text x=\"340\" y=\"99\">2F₂</text>\n                  </g>\n                  <!-- Object between F1 and 2F1 at x=120, h=30 -->\n                  <line x1=\"120\" y1=\"84\" x2=\"120\" y2=\"54\" stroke=\"#1e6b45\" stroke-width=\"2.5\"/>\n                  <polygon points=\"120,50 116,58 124,58\" fill=\"#1e6b45\"/>\n                  <text x=\"120\" y=\"44\" font-family=\"Inter, sans-serif\" font-size=\"10\" font-weight=\"700\" fill=\"#1e6b45\" text-anchor=\"middle\">Object</text>\n                  <!-- Ray 1: parallel -> through F2 -->\n                  <polyline points=\"120,54 210,54 385,134\" fill=\"none\" stroke=\"#a32c2c\" stroke-width=\"1.5\"/>\n                  <!-- Ray 2: through O -->\n                  <line x1=\"120\" y1=\"54\" x2=\"385\" y2=\"142\" stroke=\"#8c621b\" stroke-width=\"1.5\"/>\n                  <!-- Real inverted image around x=362 -->\n                  <line x1=\"362\" y1=\"84\" x2=\"362\" y2=\"132\" stroke=\"#1b365d\" stroke-width=\"2.5\"/>\n                  <polygon points=\"362,136 358,128 366,128\" fill=\"#1b365d\"/>\n                  <text x=\"368\" y=\"146\" font-family=\"Inter, sans-serif\" font-size=\"10\" font-weight=\"700\" fill=\"#1b365d\">Image (beyond 2F₂)</text>\n                </svg>"
+                  },
+                  "type": "subparts",
+                  "subparts": [
+                    {
+                      "label": "(i)",
+                      "marks": 3,
+                      "text": "A convex lens of focal length 15 cm has an object placed 20 cm in front of it. Find the image distance and state the nature of the image.",
+                      "answer": "Using 1/f = 1/v − 1/u with f = +15 cm, u = −20 cm: 1/v = 1/15 + 1/(−20) = (4 − 3)/60 = 1/60 ⇒ v = +60 cm. Image is real, inverted, and magnified (m = v/u = −3)."
+                    },
+                    {
+                      "label": "(ii)",
+                      "marks": 3,
+                      "text": "State the refractive index formula in terms of speed of light and calculate the speed of light in glass (n = 1.5).",
+                      "answer": "n = c / v = (3 × 10⁸ m/s) / 1.5 = 2 × 10⁸ m/s."
+                    },
+                    {
+                      "label": "(iii)",
+                      "marks": 4,
+                      "text": "Define 'dispersion of light' and explain why a glass prism splits white light into a spectrum while a rectangular glass slab does not.",
+                      "answer": "Dispersion is the splitting of white light into its constituent colours (VIBGYOR) on passing through a prism because different wavelengths travel at different speeds (different refractive indices) in glass. A prism's non-parallel faces add deviations; a glass slab's parallel faces recombine the colours parallel to the incident ray."
+                    }
+                  ]
+                },
+                {
+                  "num": "Question 5",
+                  "stem": "Work, Energy, Power & Pulley System",
+                  "marks": 10,
+                  "source": "2024 Board",
+                  "yearGroup": "2024",
+                  "competency": "Application & Analysis",
+                  "type": "subparts",
+                  "subparts": [
+                    {
+                      "label": "(i)",
+                      "marks": 3,
+                      "text": "A block and tackle system has 4 pulleys (2 in upper block, 2 in lower). State its VR and calculate the effort needed to lift a 400 N load if efficiency is 80%.",
+                      "answer": "VR = 4. η = MA / VR ⇒ 0.8 = MA / 4 ⇒ MA = 3.2. Effort = Load / MA = 400 / 3.2 = 125 N."
+                    },
+                    {
+                      "label": "(ii)",
+                      "marks": 3,
+                      "text": "Prove that the kinetic energy of a body of mass m moving with velocity v is ½mv² (work-energy derivation).",
+                      "answer": "Starting from rest (u = 0) under uniform force F = ma over distance s: v² = u² + 2as ⇒ as = v²/2. Work done W = F·s = m·a·s = ½mv² = KE."
+                    },
+                    {
+                      "label": "(iii)",
+                      "marks": 4,
+                      "text": "A ball of mass 0.5 kg falls freely from a height of 20 m (g = 10 m/s²). Calculate its PE at top, KE at halfway (10 m), and velocity just before hitting the ground.",
+                      "answer": "At top: PE = mgh = 0.5 × 10 × 20 = 100 J. At halfway: KE = half of PE = 50 J. Before hitting ground: ½mv² = 100 ⇒ v² = 400 ⇒ v = 20 m/s."
+                    }
+                  ]
+                },
+                {
+                  "num": "Question 6",
+                  "stem": "Sound, Echoes & Vibrations",
+                  "marks": 10,
+                  "source": "2025 Board",
+                  "yearGroup": "2025",
+                  "competency": "Analysis",
+                  "type": "subparts",
+                  "subparts": [
+                    {
+                      "label": "(i)",
+                      "marks": 3,
+                      "text": "A ship sends an ultrasonic pulse to the seabed and receives the echo after 3.2 s. If speed of sound in seawater is 1500 m/s, find the depth of the sea.",
+                      "answer": "Depth d = (v × t) / 2 = (1500 × 3.2) / 2 = 2400 m (2.4 km)."
+                    },
+                    {
+                      "label": "(ii)",
+                      "marks": 3,
+                      "text": "Give three differences between free (natural) vibrations and damped vibrations.",
+                      "answer": "(1) Free: constant amplitude; Damped: amplitude decays exponentially to zero. (2) Free: occur in vacuum with zero resistive force; Damped: occur in a medium with friction/air drag. (3) Free: total mechanical energy stays constant; Damped: energy dissipates as heat."
+                    },
+                    {
+                      "label": "(iii)",
+                      "marks": 4,
+                      "text": "Define loudness, pitch, and quality (timbre) and name the physical quantity on which each depends.",
+                      "answer": "Loudness → Amplitude (intensity). Pitch → Frequency. Quality (timbre) → Waveform (presence of harmonics/overtones)."
+                    }
+                  ]
+                },
+                {
+                  "num": "Question 7",
+                  "stem": "Current Electricity & Circuits",
+                  "marks": 10,
+                  "source": "2025 Board",
+                  "yearGroup": "2025",
+                  "competency": "Calculation & Circuits",
+                  "diagramSvg": {
+                    "caption": "Series-parallel resistor network: R₁ = 2 Ω in series with parallel combination (R₂ = 6 Ω || R₃ = 3 Ω) across 12 V.",
+                    "svg": "<svg viewBox=\"0 0 420 132\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Series parallel circuit diagram\">\n                  <rect width=\"420\" height=\"132\" fill=\"#fdfcfa\"/>\n                  <!-- Outer loop -->\n                  <line x1=\"60\" y1=\"34\" x2=\"120\" y2=\"34\" stroke=\"#1b365d\" stroke-width=\"2\"/>\n                  <!-- R1 box -->\n                  <rect x=\"120\" y=\"22\" width=\"60\" height=\"24\" rx=\"3\" fill=\"#edf2f8\" stroke=\"#1b365d\" stroke-width=\"1.8\"/>\n                  <text x=\"150\" y=\"38\" font-family=\"Inter, sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#1b365d\" text-anchor=\"middle\">R₁ = 2 Ω</text>\n                  <line x1=\"180\" y1=\"34\" x2=\"230\" y2=\"34\" stroke=\"#1b365d\" stroke-width=\"2\"/>\n                  <!-- Parallel branch -->\n                  <line x1=\"230\" y1=\"18\" x2=\"230\" y2=\"54\" stroke=\"#1b365d\" stroke-width=\"2\"/>\n                  <line x1=\"230\" y1=\"18\" x2=\"255\" y2=\"18\" stroke=\"#1b365d\" stroke-width=\"2\"/>\n                  <rect x=\"255\" y=\"6\" width=\"66\" height=\"24\" rx=\"3\" fill=\"#f7efe0\" stroke=\"#8c621b\" stroke-width=\"1.8\"/>\n                  <text x=\"288\" y=\"22\" font-family=\"Inter, sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#8c621b\" text-anchor=\"middle\">R₂ = 6 Ω</text>\n                  <line x1=\"321\" y1=\"18\" x2=\"348\" y2=\"18\" stroke=\"#1b365d\" stroke-width=\"2\"/>\n                  <line x1=\"230\" y1=\"54\" x2=\"255\" y2=\"54\" stroke=\"#1b365d\" stroke-width=\"2\"/>\n                  <rect x=\"255\" y=\"42\" width=\"66\" height=\"24\" rx=\"3\" fill=\"#eaf5ef\" stroke=\"#1e6b45\" stroke-width=\"1.8\"/>\n                  <text x=\"288\" y=\"58\" font-family=\"Inter, sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#1e6b45\" text-anchor=\"middle\">R₃ = 3 Ω</text>\n                  <line x1=\"321\" y1=\"54\" x2=\"348\" y2=\"54\" stroke=\"#1b365d\" stroke-width=\"2\"/>\n                  <line x1=\"348\" y1=\"18\" x2=\"348\" y2=\"54\" stroke=\"#1b365d\" stroke-width=\"2\"/>\n                  <!-- Right & bottom return to battery -->\n                  <polyline points=\"348,34 378,34 378,104 220,104\" fill=\"none\" stroke=\"#1b365d\" stroke-width=\"2\"/>\n                  <!-- Battery -->\n                  <line x1=\"220\" y1=\"90\" x2=\"220\" y2=\"118\" stroke=\"#a32c2c\" stroke-width=\"2.6\"/>\n                  <line x1=\"208\" y1=\"97\" x2=\"208\" y2=\"111\" stroke=\"#a32c2c\" stroke-width=\"4\"/>\n                  <text x=\"214\" y=\"128\" font-family=\"Inter, sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#a32c2c\" text-anchor=\"middle\">12 V</text>\n                  <polyline points=\"208,104 60,104 60,34\" fill=\"none\" stroke=\"#1b365d\" stroke-width=\"2\"/>\n                </svg>"
+                  },
+                  "type": "subparts",
+                  "subparts": [
+                    {
+                      "label": "(i)",
+                      "marks": 3,
+                      "text": "Calculate the total equivalent resistance of the circuit shown above.",
+                      "answer": "Parallel branch: 1/R_p = 1/6 + 1/3 = 3/6 = 1/2 ⇒ R_p = 2 Ω. Total R = R₁ + R_p = 2 + 2 = 4 Ω."
+                    },
+                    {
+                      "label": "(ii)",
+                      "marks": 3,
+                      "text": "Find the total current drawn from the 12 V battery and the potential difference across R₁.",
+                      "answer": "I = V / R = 12 / 4 = 3 A. Voltage across R₁: V₁ = I · R₁ = 3 × 2 = 6 V."
+                    },
+                    {
+                      "label": "(iii)",
+                      "marks": 4,
+                      "text": "Find the current through R₂ (6 Ω) and R₃ (3 Ω), and compute the total power dissipated in the circuit.",
+                      "answer": "PD across parallel branch = 12 − 6 = 6 V. I₂ = 6/6 = 1 A, I₃ = 6/3 = 2 A. Total Power P = V · I = 12 × 3 = 36 W."
+                    }
+                  ]
+                },
+                {
+                  "num": "Question 8",
+                  "stem": "Calorimetry & Electromagnetism",
+                  "marks": 10,
+                  "source": "2024 Board",
+                  "yearGroup": "2024",
+                  "competency": "Calculation & Principles",
+                  "type": "subparts",
+                  "subparts": [
+                    {
+                      "label": "(i)",
+                      "marks": 3,
+                      "text": "Calculate the heat energy required to melt 200 g of ice at 0 °C and raise the resulting water to 30 °C. (L_ice = 336 J/g, c_water = 4.2 J/g°C)",
+                      "answer": "Q₁ (melting) = mL = 200 × 336 = 67,200 J. Q₂ (warming) = mcΔT = 200 × 4.2 × 30 = 25,200 J. Total Q = 92,400 J (92.4 kJ)."
+                    },
+                    {
+                      "label": "(ii)",
+                      "marks": 3,
+                      "text": "State Fleming's Left-Hand Rule and identify one device based on it.",
+                      "answer": "Stretch thumb, forefinger, and middle finger mutually perpendicular: Forefinger = Magnetic Field (B), Middle = Current (I), Thumb = Force/Motion (F). Device: DC electric motor."
+                    },
+                    {
+                      "label": "(iii)",
+                      "marks": 4,
+                      "text": "State two differences between an AC generator and a DC motor, and explain why step-up transformers are used in power transmission.",
+                      "answer": "AC generator converts mechanical → electrical energy (uses slip rings); DC motor converts electrical → mechanical (uses split-ring commutator). Step-up transformers raise voltage to cut current I, reducing I²R heat loss in long transmission lines."
+                    }
+                  ]
+                },
+                {
+                  "num": "Question 9",
+                  "stem": "Radioactivity & Modern Physics",
+                  "marks": 10,
+                  "source": "2025 Board",
+                  "yearGroup": "2025",
+                  "competency": "Analysis & Recall",
+                  "type": "subparts",
+                  "subparts": [
+                    {
+                      "label": "(i)",
+                      "marks": 3,
+                      "text": "A nucleus ²³⁸₉₂U emits an alpha particle followed by a beta particle. Write the mass number and atomic number of the final daughter nucleus.",
+                      "answer": "After α (⁴₂He): ²³⁴₉₀Th. After β (⁰₋₁e): ²³⁴₉₁Pa (mass number = 234, atomic number = 91)."
+                    },
+                    {
+                      "label": "(ii)",
+                      "marks": 3,
+                      "text": "State three safety precautions workers must follow when handling radioactive sources.",
+                      "answer": "(1) Store inside thick lead-lined containers. (2) Handle with long tongs (never bare hands) wearing lead aprons/badges. (3) Minimise exposure time and maximise distance from the source."
+                    },
+                    {
+                      "label": "(iii)",
+                      "marks": 4,
+                      "text": "Compare α, β, and γ radiations in terms of: (a) Nature/charge, (b) Ionising power, (c) Penetrating power, (d) Deflection in electric field.",
+                      "answer": "α: He²⁺ (+2), highest ionising, lowest penetrating, bends slightly toward −ve plate. β: e⁻ (−1), moderate ionising/penetrating, bends strongly toward +ve plate. γ: EM wave (0), lowest ionising, highest penetrating, undeflected."
                     }
                   ]
                 }

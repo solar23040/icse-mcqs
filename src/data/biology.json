@@ -1,0 +1,637 @@
+[
+  {
+    "id": "bio-001",
+    "topic": "plant-physiology",
+    "question": "The movement of solvent (water) molecules across a semi-permeable membrane from a region of lower solute concentration to a region of higher solute concentration is called:",
+    "options": ["Osmosis", "Diffusion", "Active transport", "Imbibition"],
+    "answer": 0,
+    "explanation": "Osmosis specifically describes water/solvent movement across a semi-permeable membrane down its water potential gradient.",
+    "verified": true,
+    "source": "icse-class-10-specimen-biology-2027"
+  },
+  {
+    "id": "bio-002",
+    "topic": "plant-physiology",
+    "question": "Which plant hormone promotes cell elongation and is responsible for phototropism in shoots?",
+    "options": ["Abscisic acid", "Auxin", "Ethylene", "Cytokinin"],
+    "answer": 1,
+    "explanation": "Auxin accumulates on the shaded side of a shoot tip, causing faster cell elongation there so the shoot bends toward light.",
+    "verified": true,
+    "source": "icse-class-10-biology-2025"
+  },
+  {
+    "id": "bio-003",
+    "topic": "plant-physiology",
+    "question": "Which plant hormone is known as the 'stress hormone' because it induces stomatal closure during drought?",
+    "options": ["Gibberellin", "Auxin", "Abscisic acid", "Cytokinin"],
+    "answer": 2,
+    "explanation": "Abscisic acid (ABA) causes stomata to close, reducing transpirational water loss under dry conditions.",
+    "verified": true,
+    "source": "icse-class-10-biology-2024"
+  },
+  {
+    "id": "bio-004",
+    "topic": "plant-physiology",
+    "question": "In which part of the chloroplast does the light-dependent (photochemical) phase of photosynthesis occur?",
+    "options": ["Stroma", "Thylakoid / Grana", "Outer membrane", "Matrix"],
+    "answer": 1,
+    "explanation": "Chlorophyll sits in the thylakoid membranes stacked as grana, where light energy splits water and produces ATP and NADPH.",
+    "verified": true,
+    "source": "icse-class-10-specimen-biology-2027"
+  },
+  {
+    "id": "bio-005",
+    "topic": "plant-physiology",
+    "question": "Loss of water as droplets from the margins of leaves through hydathodes in the early morning is called:",
+    "options": ["Transpiration", "Bleeding", "Guttation", "Osmosis"],
+    "answer": 2,
+    "explanation": "Guttation occurs through specialised leaf-margin pores called hydathodes due to high root pressure.",
+    "verified": true,
+    "source": "icse-class-10-biology-2025"
+  },
+  {
+    "id": "bio-006",
+    "topic": "plant-physiology",
+    "question": "A marine fish placed in fresh water is likely to suffer because water enters its cells due to:",
+    "options": ["Exosmosis", "Endosmosis", "Plasmolysis", "Transpiration"],
+    "answer": 1,
+    "explanation": "Fresh water is hypotonic compared to the fish's body fluids, causing endosmosis (inward movement of water).",
+    "verified": true,
+    "source": "icse-class-10-biology-2024"
+  },
+  {
+    "id": "bio-007",
+    "topic": "cell-genetics",
+    "question": "During which phase of mitosis do chromosomes align along the equatorial plate of the cell?",
+    "options": ["Prophase", "Metaphase", "Anaphase", "Telophase"],
+    "answer": 1,
+    "explanation": "In metaphase, spindle fibres attach to centromeres and arrange chromosomes neatly at the cell's equator.",
+    "verified": true,
+    "source": "icse-class-10-biology-2024"
+  },
+  {
+    "id": "bio-008",
+    "topic": "cell-genetics",
+    "question": "In a DNA molecule, Adenine always pairs with Thymine through:",
+    "options": ["One hydrogen bond", "Two hydrogen bonds", "Three hydrogen bonds", "Covalent bonds"],
+    "answer": 1,
+    "explanation": "Base pairing follows A = T (two hydrogen bonds) and G ≡ C (three hydrogen bonds).",
+    "verified": true,
+    "source": "icse-class-10-biology-2025"
+  },
+  {
+    "id": "bio-009",
+    "topic": "cell-genetics",
+    "question": "The phenotypic ratio obtained in the F₂ generation of a Mendelian dihybrid cross is:",
+    "options": ["3 : 1", "1 : 2 : 1", "9 : 3 : 3 : 1", "1 : 1"],
+    "answer": 2,
+    "explanation": "Two independently assorting traits produce the classic 9 : 3 : 3 : 1 phenotypic ratio in F₂.",
+    "verified": true,
+    "source": "icse-class-10-biology-2023"
+  },
+  {
+    "id": "bio-010",
+    "topic": "cell-genetics",
+    "question": "How many pairs of autosomes are present in a normal human somatic cell?",
+    "options": ["22 pairs", "23 pairs", "44 pairs", "46 pairs"],
+    "answer": 0,
+    "explanation": "Humans have 23 pairs of chromosomes total: 22 pairs of autosomes and 1 pair of sex chromosomes (XX or XY).",
+    "verified": true,
+    "source": "icse-class-10-biology-2024"
+  },
+  {
+    "id": "bio-011",
+    "topic": "cell-genetics",
+    "question": "Colour blindness and haemophilia are classic examples of:",
+    "options": ["Y-linked traits", "X-linked recessive disorders", "Bacterial infections", "Nutritional deficiencies"],
+    "answer": 1,
+    "explanation": "Both genes lie on the X chromosome and are recessive, so males (XY) express them more frequently than females (XX).",
+    "verified": true,
+    "source": "icse-class-10-specimen-biology-2027"
+  },
+  {
+    "id": "bio-012",
+    "topic": "cell-genetics",
+    "question": "The synthesis of DNA inside the nucleus occurs during which sub-phase of interphase?",
+    "options": ["G₁ phase", "S phase", "G₂ phase", "M phase"],
+    "answer": 1,
+    "explanation": "The S (Synthesis) phase replicates DNA so each chromatid receives an identical copy before division.",
+    "verified": true,
+    "source": "icse-class-10-biology-2025"
+  },
+  {
+    "id": "bio-013",
+    "topic": "human-anatomy",
+    "question": "Which valve lies between the left auricle and the left ventricle of the human heart?",
+    "options": ["Tricuspid valve", "Bicuspid (mitral) valve", "Pulmonary semilunar valve", "Aortic semilunar valve"],
+    "answer": 1,
+    "explanation": "The bicuspid/mitral valve guards the left atrioventricular opening, preventing backflow during ventricular systole.",
+    "verified": true,
+    "source": "icse-class-10-specimen-biology-2027"
+  },
+  {
+    "id": "bio-014",
+    "topic": "human-anatomy",
+    "question": "The structural and functional unit of the human kidney is the:",
+    "options": ["Neuron", "Alveolus", "Nephron", "Glomerulus"],
+    "answer": 2,
+    "explanation": "Each kidney contains about one million nephrons consisting of a Malpighian capsule and renal tubule.",
+    "verified": true,
+    "source": "icse-class-10-biology-2023"
+  },
+  {
+    "id": "bio-015",
+    "topic": "human-anatomy",
+    "question": "The mineral ion essential for the conversion of prothrombin into thrombin during blood clotting is:",
+    "options": ["Sodium (Na⁺)", "Potassium (K⁺)", "Calcium (Ca²⁺)", "Magnesium (Mg²⁺)"],
+    "answer": 2,
+    "explanation": "Calcium ions (along with thromboplastin) activate prothrombin into thrombin to convert fibrinogen into fibrin.",
+    "verified": true,
+    "source": "icse-class-10-biology-2024"
+  },
+  {
+    "id": "bio-016",
+    "topic": "human-anatomy",
+    "question": "Which blood vessel carries oxygenated blood directly from the lungs to the left auricle?",
+    "options": ["Pulmonary artery", "Pulmonary vein", "Superior vena cava", "Aorta"],
+    "answer": 1,
+    "explanation": "The pulmonary veins are the only veins in the adult body carrying oxygenated blood back to the heart.",
+    "verified": true,
+    "source": "icse-class-10-biology-2025"
+  },
+  {
+    "id": "bio-017",
+    "topic": "human-anatomy",
+    "question": "Ultrafiltration during urine formation occurs in which structure of the nephron?",
+    "options": ["Loop of Henle", "Collecting duct", "Glomerulus (Bowman's capsule)", "Ureter"],
+    "answer": 2,
+    "explanation": "High hydrostatic pressure in the glomerulus forces water and small solutes into Bowman's capsule.",
+    "verified": true,
+    "source": "icse-class-10-biology-2024"
+  },
+  {
+    "id": "bio-018",
+    "topic": "human-anatomy",
+    "question": "The double-walled protective membrane enclosing the human heart is the:",
+    "options": ["Pleura", "Pericardium", "Meninges", "Peritoneum"],
+    "answer": 1,
+    "explanation": "Pericardium encloses the heart and holds pericardial fluid that reduces friction during beating.",
+    "verified": true,
+    "source": "icse-class-10-specimen-biology-2027"
+  },
+  {
+    "id": "bio-019",
+    "topic": "nervous-endocrine",
+    "question": "Which chemical neurotransmitter is released at the axon terminal to transmit an impulse across a synapse?",
+    "options": ["Adrenaline", "Insulin", "Acetylcholine", "Thyroxine"],
+    "answer": 2,
+    "explanation": "Acetylcholine diffuses across the synaptic cleft to stimulate the dendrites of the next neuron.",
+    "verified": true,
+    "source": "icse-class-10-specimen-biology-2027"
+  },
+  {
+    "id": "bio-020",
+    "topic": "nervous-endocrine",
+    "question": "Which part of the human brain maintains posture, balance, and muscular coordination?",
+    "options": ["Cerebrum", "Cerebellum", "Medulla oblongata", "Hypothalamus"],
+    "answer": 1,
+    "explanation": "The cerebellum coordinates voluntary muscle movements and maintains body equilibrium.",
+    "verified": true,
+    "source": "icse-class-10-biology-2023"
+  },
+  {
+    "id": "bio-021",
+    "topic": "nervous-endocrine",
+    "question": "Which eye defect is corrected using a biconcave (diverging) lens?",
+    "options": ["Hypermetropia", "Myopia", "Presbyopia", "Astigmatism"],
+    "answer": 1,
+    "explanation": "In myopia (short-sightedness), images form in front of the retina; a concave lens diverges rays to focus them on the retina.",
+    "verified": true,
+    "source": "icse-class-10-biology-2024"
+  },
+  {
+    "id": "bio-022",
+    "topic": "nervous-endocrine",
+    "question": "Deficiency of insulin secretion from the pancreas causes:",
+    "options": ["Diabetes insipidus", "Diabetes mellitus", "Simple goitre", "Cretinism"],
+    "answer": 1,
+    "explanation": "Lack of insulin prevents glucose uptake/glycogen storage, leading to high blood sugar (diabetes mellitus).",
+    "verified": true,
+    "source": "icse-class-10-biology-2025"
+  },
+  {
+    "id": "bio-023",
+    "topic": "nervous-endocrine",
+    "question": "Which gland is known as the 'master gland' of the endocrine system?",
+    "options": ["Thyroid gland", "Adrenal gland", "Pituitary gland", "Pancreas"],
+    "answer": 2,
+    "explanation": "The pituitary gland secretes tropic hormones that regulate most other endocrine glands.",
+    "verified": true,
+    "source": "icse-class-10-biology-2023"
+  },
+  {
+    "id": "bio-024",
+    "topic": "nervous-endocrine",
+    "question": "The region of the retina with the highest concentration of cones and sharpest vision is the:",
+    "options": ["Blind spot", "Yellow spot (fovea centralis)", "Optic disc", "Cornea"],
+    "answer": 1,
+    "explanation": "The yellow spot (macula lutea / fovea) contains densely packed cones responsible for bright-light and colour acuity.",
+    "verified": true,
+    "source": "icse-class-10-biology-2025"
+  },
+  {
+    "id": "bio-025",
+    "topic": "reproduction",
+    "question": "The surgical method of permanent contraception in males in which the vas deferens is cut and tied is:",
+    "options": ["Tubectomy", "Vasectomy", "Copper-T", "Menopause"],
+    "answer": 1,
+    "explanation": "Vasectomy blocks the sperm duct (vas deferens), preventing sperm from entering semen.",
+    "verified": true,
+    "source": "icse-class-10-specimen-biology-2027"
+  },
+  {
+    "id": "bio-026",
+    "topic": "reproduction",
+    "question": "In which part of the female reproductive system does fertilisation normally take place?",
+    "options": ["Uterus", "Ovary", "Fallopian tube (oviduct)", "Cervix"],
+    "answer": 2,
+    "explanation": "Sperm normally fuse with the released ovum in the ampulla region of the Fallopian tube.",
+    "verified": true,
+    "source": "icse-class-10-biology-2024"
+  },
+  {
+    "id": "bio-027",
+    "topic": "reproduction",
+    "question": "Which human ancestor had the smallest cranial capacity (about 450–600 cm³)?",
+    "options": ["Homo erectus", "Australopithecus", "Neanderthal man", "Cro-Magnon man"],
+    "answer": 1,
+    "explanation": "Australopithecus was an early bipedal ancestor with a cranial capacity of roughly 450–600 cm³.",
+    "verified": true,
+    "source": "icse-class-10-specimen-biology-2027"
+  },
+  {
+    "id": "bio-028",
+    "topic": "reproduction",
+    "question": "The theory of 'Inheritance of Acquired Characters' was proposed by:",
+    "options": ["Charles Darwin", "Gregor Mendel", "Jean-Baptiste Lamarck", "Hugo de Vries"],
+    "answer": 2,
+    "explanation": "Lamarck argued that organs used heavily grow stronger and those changes pass to offspring (later disproved).",
+    "verified": true,
+    "source": "icse-class-10-biology-2025"
+  },
+  {
+    "id": "bio-029",
+    "topic": "pollution",
+    "question": "Which atmospheric gas is primarily responsible for depleting the Earth's protective ozone layer?",
+    "options": ["Carbon dioxide", "Chlorofluorocarbons (CFCs)", "Nitrogen", "Water vapour"],
+    "answer": 1,
+    "explanation": "CFCs release chlorine atoms in the stratosphere that catalytically destroy ozone (O₃) molecules.",
+    "verified": true,
+    "source": "icse-class-10-biology-2023"
+  },
+  {
+    "id": "bio-030",
+    "topic": "pollution",
+    "question": "Excessive runoff of nitrate and phosphate fertilisers into lakes causing algal blooms and oxygen depletion is called:",
+    "options": ["Biomagnification", "Eutrophication", "Nitrification", "Afforestation"],
+    "answer": 1,
+    "explanation": "Nutrient enrichment drives algal blooms; decomposing algae consume dissolved oxygen, killing aquatic life.",
+    "verified": true,
+    "source": "icse-class-10-biology-2024"
+  },
+  {
+    "id": "bio-031",
+    "topic": "pollution",
+    "question": "The statistical study of human population size, density, birth rate, and death rate is called:",
+    "options": ["Ecology", "Demography", "Cytology", "Genetics"],
+    "answer": 1,
+    "explanation": "Demography quantitatively analyses human population structure and growth trends.",
+    "verified": true,
+    "source": "icse-class-10-biology-2025"
+  },
+  {
+    "id": "bio-032",
+    "topic": "pollution",
+    "question": "Which of the following is a biodegradable pollutant?",
+    "options": ["DDT", "Plastic wrapper", "Vegetable peels", "Mercury salts"],
+    "answer": 2,
+    "explanation": "Vegetable peels are broken down naturally by decomposers, unlike synthetic plastics, DDT, or heavy metals.",
+    "verified": true,
+    "source": "icse-class-10-biology-2023"
+  },
+  {
+    "id": "bio-033",
+    "topic": "cell-genetics",
+    "question": "Crossing over between non-sister chromatids of homologous chromosomes, which produces genetic variation, takes place during:",
+    "options": ["Mitotic metaphase", "Anaphase II", "Prophase I of meiosis", "Telophase I"],
+    "answer": 2,
+    "explanation": "During prophase I (pachytene stage) of meiosis, homologous chromosomes exchange genetic segments via crossing over.",
+    "verified": true,
+    "source": "icse-class-10-biology-2024"
+  },
+  {
+    "id": "bio-034",
+    "topic": "cell-genetics",
+    "question": "During cytokinesis in a plant cell, division of the cytoplasm occurs by the formation of a:",
+    "options": ["Cell plate at the centre extending outward", "Cleavage furrow pinching inward", "Centriole pair at the equator", "Contractile protein ring"],
+    "answer": 0,
+    "explanation": "Because plant cells have a rigid cell wall, vesicles assemble a cell plate at the centre that grows outward to form two daughter cells.",
+    "verified": true,
+    "source": "icse-class-10-biology-2025"
+  },
+  {
+    "id": "bio-035",
+    "topic": "cell-genetics",
+    "question": "In a Mendelian monohybrid cross between two heterozygous tall pea plants (Tt × Tt), the genotypic ratio obtained in the F₂ generation is:",
+    "options": ["3 : 1", "1 : 1", "1 : 2 : 1", "9 : 3 : 3 : 1"],
+    "answer": 2,
+    "explanation": "Crossing Tt × Tt produces 1 TT : 2 Tt : 1 tt genotypes (a 1 : 2 : 1 genotypic ratio), though the phenotypic ratio is 3 : 1.",
+    "verified": true,
+    "source": "icse-class-10-biology-2024"
+  },
+  {
+    "id": "bio-036",
+    "topic": "cell-genetics",
+    "question": "Assertion (A): The biological sex of a human child is determined by the father's sperm.\nReason (R): All human ova carry only an X chromosome, whereas sperms carry either an X or a Y chromosome.",
+    "options": [
+      "Both (A) and (R) are true, and (R) explains (A).",
+      "Both (A) and (R) are true, but (R) does not explain (A).",
+      "(A) is true, (R) is false.",
+      "(A) is false, (R) is true."
+    ],
+    "answer": 0,
+    "explanation": "An XX zygote develops into a female and an XY zygote into a male, so the sperm's sex chromosome determines the child's sex.",
+    "verified": true,
+    "source": "icse-class-10-biology-2025"
+  },
+  {
+    "id": "bio-037",
+    "topic": "plant-physiology",
+    "question": "When a living plant cell is placed in a concentrated sugar (hypertonic) solution, its protoplasm shrinks away from the cell wall. This phenomenon is called:",
+    "options": ["Turgidity", "Deplasmolysis", "Imbibition", "Plasmolysis"],
+    "answer": 3,
+    "explanation": "Exosmosis draws water out of the vacuole into the hypertonic solution, causing the plasma membrane and cytoplasm to pull away from the cell wall.",
+    "verified": true,
+    "source": "icse-class-10-biology-2024"
+  },
+  {
+    "id": "bio-038",
+    "topic": "plant-physiology",
+    "question": "Which laboratory apparatus is used to measure the rate of water uptake by a cut leafy shoot to estimate transpiration?",
+    "options": ["Respirometer", "Ganong's potometer", "Auxanometer", "Barometer"],
+    "answer": 1,
+    "explanation": "A potometer tracks the movement of an air bubble along a graduated capillary tube as water is absorbed by the transpiring shoot.",
+    "verified": true,
+    "source": "icse-class-10-biology-2025"
+  },
+  {
+    "id": "bio-039",
+    "topic": "plant-physiology",
+    "question": "Before testing a leaf for starch to prove that sunlight is necessary for photosynthesis, a potted plant is kept in darkness for 24–48 hours in order to:",
+    "options": ["Destroy all chlorophyll", "Destarch the leaves", "Close stomata permanently", "Increase root pressure"],
+    "answer": 1,
+    "explanation": "Destarching removes pre-existing starch so that any starch detected afterward was freshly synthesised during the experiment.",
+    "verified": true,
+    "source": "icse-class-10-biology-2023"
+  },
+  {
+    "id": "bio-040",
+    "topic": "plant-physiology",
+    "question": "Assertion (A): Stomata generally remain open during the daytime.\nReason (R): Guard cells become turgid due to endosmosis when potassium ions (K⁺) accumulate during light.",
+    "options": [
+      "Both (A) and (R) are true, and (R) explains (A).",
+      "Both (A) and (R) are true, but (R) does not explain (A).",
+      "(A) is true, (R) is false.",
+      "(A) is false, (R) is true."
+    ],
+    "answer": 0,
+    "explanation": "Active uptake of K⁺ ions lowers water potential in guard cells, driving water inward so the cells swell and open the stomatal pore.",
+    "verified": true,
+    "source": "icse-class-10-biology-2025"
+  },
+  {
+    "id": "bio-041",
+    "topic": "human-anatomy",
+    "question": "The electrical impulse that initiates each rhythmic heartbeat originates in the:",
+    "options": ["AV node", "Bundle of His", "Purkinje fibres", "SA node (pacemaker)"],
+    "answer": 3,
+    "explanation": "The sinoatrial (SA) node in the upper wall of the right auricle spontaneously generates impulses that set the heart's pace.",
+    "verified": true,
+    "source": "icse-class-10-biology-2024"
+  },
+  {
+    "id": "bio-042",
+    "topic": "human-anatomy",
+    "question": "The first heart sound 'LUB' is produced by the sharp closure of the:",
+    "options": [
+      "Semilunar valves at the start of diastole",
+      "Atrioventricular (bicuspid and tricuspid) valves at the start of ventricular systole",
+      "Pulmonary veins entering the left auricle",
+      "Vena cava entering the right auricle"
+    ],
+    "answer": 1,
+    "explanation": "When the ventricles begin to contract, blood pushes the bicuspid and tricuspid valves shut, creating the low-pitched 'LUB' sound.",
+    "verified": true,
+    "source": "icse-class-10-biology-2025"
+  },
+  {
+    "id": "bio-043",
+    "topic": "human-anatomy",
+    "question": "Which blood vessel carries nutrient-rich blood directly from the stomach and intestines to the liver?",
+    "options": ["Hepatic portal vein", "Hepatic artery", "Hepatic vein", "Renal vein"],
+    "answer": 0,
+    "explanation": "The hepatic portal vein routes absorbed glucose and amino acids to the liver for regulation and detoxification before entering general circulation.",
+    "verified": true,
+    "source": "icse-class-10-biology-2024"
+  },
+  {
+    "id": "bio-044",
+    "topic": "human-anatomy",
+    "question": "Which hormone controls the reabsorption of water in the distal convoluted tubule and collecting duct of the nephron?",
+    "options": ["Insulin", "Thyroxine", "Antidiuretic hormone (ADH)", "Adrenaline"],
+    "answer": 2,
+    "explanation": "ADH (vasopressin), released from the posterior pituitary, increases water permeability in the collecting ducts to produce concentrated urine.",
+    "verified": true,
+    "source": "icse-class-10-biology-2025"
+  },
+  {
+    "id": "bio-045",
+    "topic": "nervous-endocrine",
+    "question": "Which of the following correctly represents the pathway of a simple spinal reflex arc?",
+    "options": [
+      "Receptor → Motor neuron → Spinal cord → Sensory neuron → Effector",
+      "Receptor → Sensory neuron → Spinal cord → Motor neuron → Effector",
+      "Effector → Sensory neuron → Brain → Motor neuron → Receptor",
+      "Spinal cord → Receptor → Motor neuron → Sensory neuron → Effector"
+    ],
+    "answer": 1,
+    "explanation": "A stimulus detected by a receptor travels via a sensory neuron to the spinal cord and back out via a motor neuron to an effector.",
+    "verified": true,
+    "source": "icse-class-10-biology-2024"
+  },
+  {
+    "id": "bio-046",
+    "topic": "nervous-endocrine",
+    "question": "Which part of the human internal ear maintains dynamic balance (equilibrium during rotation and movement)?",
+    "options": ["Cochlea", "Tympanum (eardrum)", "Semicircular canals", "Eustachian tube"],
+    "answer": 2,
+    "explanation": "Fluid movement inside the three semicircular canals stimulates sensory cells that signal rotational motion and balance to the brain.",
+    "verified": true,
+    "source": "icse-class-10-biology-2025"
+  },
+  {
+    "id": "bio-047",
+    "topic": "nervous-endocrine",
+    "question": "Dietary deficiency of iodine reduces thyroxine secretion and causes enlargement of the thyroid gland, known as:",
+    "options": ["Simple goitre", "Acromegaly", "Diabetes insipidus", "Addison's disease"],
+    "answer": 0,
+    "explanation": "Without adequate iodine, the thyroid cannot produce enough thyroxine and swells as it is over-stimulated by TSH.",
+    "verified": true,
+    "source": "icse-class-10-biology-2023"
+  },
+  {
+    "id": "bio-048",
+    "topic": "nervous-endocrine",
+    "question": "Assertion (A): Adrenaline is known as the 'fight-or-flight' (emergency) hormone.\nReason (R): Adrenaline slows down the heartbeat and lowers blood glucose to conserve energy during stress.",
+    "options": [
+      "Both (A) and (R) are true, and (R) explains (A).",
+      "Both (A) and (R) are true, but (R) does not explain (A).",
+      "(A) is true, (R) is false.",
+      "(A) is false, (R) is true."
+    ],
+    "answer": 2,
+    "explanation": "Adrenaline increases heart rate, breathing rate, and blood glucose to prepare the body for rapid action, so (R) is false.",
+    "verified": true,
+    "source": "icse-class-10-biology-2025"
+  },
+  {
+    "id": "bio-049",
+    "topic": "reproduction",
+    "question": "Which temporary organ connects the developing foetus to the uterine wall and enables exchange of oxygen, nutrients, and wastes?",
+    "options": ["Amnion", "Cervix", "Epididymis", "Placenta"],
+    "answer": 3,
+    "explanation": "The placenta acts as a physiological link between maternal and foetal blood supplies without mixing them directly.",
+    "verified": true,
+    "source": "icse-class-10-biology-2024"
+  },
+  {
+    "id": "bio-050",
+    "topic": "reproduction",
+    "question": "After ovulation, the ruptured Graafian follicle transforms into the corpus luteum, which primarily secretes:",
+    "options": ["Testosterone", "Progesterone", "Oxytocin", "Adrenaline"],
+    "answer": 1,
+    "explanation": "Progesterone maintains the thickened uterine lining (endometrium) to support possible implantation of an embryo.",
+    "verified": true,
+    "source": "icse-class-10-biology-2025"
+  },
+  {
+    "id": "bio-051",
+    "topic": "reproduction",
+    "question": "The interstitial cells (Leydig cells) located between the seminiferous tubules of the human testes secrete:",
+    "options": ["Oestrogen", "Progesterone", "Testosterone", "Prolactin"],
+    "answer": 2,
+    "explanation": "Testosterone is the male sex hormone responsible for sperm production and secondary sexual characteristics at puberty.",
+    "verified": true,
+    "source": "icse-class-10-biology-2024"
+  },
+  {
+    "id": "bio-052",
+    "topic": "reproduction",
+    "question": "Charles Darwin explained the mechanism of evolution primarily through:",
+    "options": ["Natural selection", "Use and disuse of organs", "Inheritance of acquired characters", "Spontaneous generation"],
+    "answer": 0,
+    "explanation": "Darwin proposed that individuals with favourable heritable variations are more likely to survive, reproduce, and pass on those traits.",
+    "verified": true,
+    "source": "icse-class-10-biology-2023"
+  },
+  {
+    "id": "bio-053",
+    "topic": "reproduction",
+    "question": "The rise of dark-coloured peppered moths (Biston betularia) on soot-darkened trees during England's Industrial Revolution illustrates:",
+    "options": ["Lamarckism", "Industrial melanism (natural selection)", "Polyploidy", "Artificial pollination"],
+    "answer": 1,
+    "explanation": "Darker moths were better camouflaged against polluted bark, escaping bird predation and reproducing more successfully.",
+    "verified": true,
+    "source": "icse-class-10-biology-2025"
+  },
+  {
+    "id": "bio-054",
+    "topic": "reproduction",
+    "question": "Assertion (A): Identical (monozygotic) twins are always of the same sex.\nReason (R): They develop from a single fertilised ovum that splits into two embryos during early cleavage.",
+    "options": [
+      "Both (A) and (R) are true, and (R) explains (A).",
+      "Both (A) and (R) are true, but (R) does not explain (A).",
+      "(A) is true, (R) is false.",
+      "(A) is false, (R) is true."
+    ],
+    "answer": 0,
+    "explanation": "Because both embryos originate from one zygote, they carry identical genetic material, including the same sex chromosomes.",
+    "verified": true,
+    "source": "icse-class-10-biology-2024"
+  },
+  {
+    "id": "bio-055",
+    "topic": "pollution",
+    "question": "Which greenhouse gas released extensively by burning fossil fuels is the largest contributor to enhanced global warming?",
+    "options": ["Oxygen", "Argon", "Carbon dioxide (CO₂)", "Helium"],
+    "answer": 2,
+    "explanation": "Carbon dioxide traps outgoing infrared radiation in the atmosphere, intensifying the greenhouse effect.",
+    "verified": true,
+    "source": "icse-class-10-biology-2024"
+  },
+  {
+    "id": "bio-056",
+    "topic": "pollution",
+    "question": "Acid rain is primarily formed when rainwater dissolves atmospheric oxides of:",
+    "options": ["Sulphur (SO₂) and nitrogen (NOₓ)", "Carbon and hydrogen", "Sodium and calcium", "Helium and neon"],
+    "answer": 0,
+    "explanation": "Sulphur dioxide and nitrogen oxides react with water vapour to form dilute sulphuric and nitric acids.",
+    "verified": true,
+    "source": "icse-class-10-biology-2025"
+  },
+  {
+    "id": "bio-057",
+    "topic": "pollution",
+    "question": "The progressive increase in the concentration of non-biodegradable toxins such as DDT at each higher trophic level of a food chain is called:",
+    "options": ["Eutrophication", "Biodegradation", "Nitrification", "Biomagnification"],
+    "answer": 3,
+    "explanation": "Persistent pollutants accumulate in body fat and become increasingly concentrated in top predators.",
+    "verified": true,
+    "source": "icse-class-10-biology-2024"
+  },
+  {
+    "id": "bio-058",
+    "topic": "pollution",
+    "question": "The number of live births per 1,000 individuals of a population per year is known as:",
+    "options": ["Mortality rate", "Natality (birth rate)", "Population density", "Carrying capacity"],
+    "answer": 1,
+    "explanation": "Natality measures the rate of new births in a population, while mortality measures deaths per 1,000 per year.",
+    "verified": true,
+    "source": "icse-class-10-biology-2023"
+  },
+  {
+    "id": "bio-059",
+    "topic": "pollution",
+    "question": "Long-term exposure to noise levels above approximately which decibel (dB) threshold is considered hazardous to human hearing?",
+    "options": ["10 dB", "30 dB", "45 dB", "85–90 dB"],
+    "answer": 3,
+    "explanation": "Sustained noise above about 85–90 dB can cause stress and permanent damage to the hair cells of the inner ear.",
+    "verified": true,
+    "source": "icse-class-10-biology-2025"
+  },
+  {
+    "id": "bio-060",
+    "topic": "pollution",
+    "question": "Assertion (A): A sharp decline in death rate alongside a high birth rate causes population explosion.\nReason (R): Improved medical care, vaccination, and sanitation have significantly lowered mortality rates.",
+    "options": [
+      "Both (A) and (R) are true, and (R) explains (A).",
+      "Both (A) and (R) are true, but (R) does not explain (A).",
+      "(A) is true, (R) is false.",
+      "(A) is false, (R) is true."
+    ],
+    "answer": 0,
+    "explanation": "When fewer people die due to better healthcare while birth rates remain high, the population grows rapidly.",
+    "verified": true,
+    "source": "icse-class-10-biology-2025"
+  }
+]
