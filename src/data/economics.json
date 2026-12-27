@@ -898,5 +898,230 @@
     "explanation": "Composite demand refers to demand for a good that has many uses.",
     "verified": false,
     "source": "icse-class-10-economics-t25-641i-2025.pdf"
+  },
+  {
+    "id": "econ-061",
+    "topic": "production",
+    "question": "Which factor of production earns 'Interest' as its reward?",
+    "options": [
+      "Land",
+      "Labour",
+      "Entrepreneur",
+      "Capital"
+    ],
+    "answer": 3,
+    "explanation": "Factor incomes are: Land → Rent, Labour → Wages, Capital → Interest, Entrepreneur → Profit.",
+    "verified": true,
+    "source": "icse-class-10-economics-2025-board"
+  },
+  {
+    "id": "econ-062",
+    "topic": "demand-supply",
+    "question": "Which of the following is the BEST example of substitute goods?",
+    "options": [
+      "Car and petrol",
+      "Pen and ink",
+      "Bread and butter",
+      "Apple iPhones and Samsung Smart Phones"
+    ],
+    "answer": 3,
+    "explanation": "They satisfy the same want and compete with each other; the other pairs are complementary goods.",
+    "verified": true,
+    "source": "icse-class-10-economics-2025-board"
+  },
+  {
+    "id": "econ-063",
+    "topic": "money-banking",
+    "question": "Assertion (A): Mr. Gupta, a salaried employee on a fixed income, is adversely affected during inflation.\nReason (R): During inflation, the prices of goods and services rise disproportionately compared to fixed incomes.",
+    "options": [
+      "Both (A) and (R) are true, and (R) is the correct explanation of (A).",
+      "Both (A) and (R) are true, but (R) is NOT the correct explanation of (A).",
+      "(A) is true, but (R) is false.",
+      "(A) is false, but (R) is true."
+    ],
+    "answer": 0,
+    "explanation": "Fixed-income earners lose real purchasing power when prices jump.",
+    "verified": true,
+    "source": "icse-class-10-economics-2025-board"
+  },
+  {
+    "id": "econ-064",
+    "topic": "demand-supply",
+    "question": "When the price of mangoes falls from ₹120/kg to ₹90/kg, Riya increases her purchase from 1 kg to 2 kg. This is called:",
+    "options": [
+      "Increase in demand",
+      "Decrease in demand",
+      "Contraction of demand",
+      "Expansion of demand"
+    ],
+    "answer": 3,
+    "explanation": "Movement downward along the same demand curve caused strictly by a fall in the commodity's own price.",
+    "verified": true,
+    "source": "icse-class-10-economics-2025-board"
+  },
+  {
+    "id": "econ-065",
+    "topic": "public-finance",
+    "question": "A tax system in which the rate of tax remains uniform across all income levels is known as a _______________ tax.",
+    "options": [
+      "Progressive",
+      "Proportional",
+      "Regressive",
+      "Degressive"
+    ],
+    "answer": 1,
+    "explanation": "Same flat percentage rate regardless of whether income is low or high.",
+    "verified": true,
+    "source": "icse-class-10-economics-2025-board"
+  },
+  {
+    "id": "econ-066",
+    "topic": "demand-supply",
+    "question": "Who takes the initiative to introduce new products, diversify production, and bear uncertainty in a business?",
+    "options": [
+      "Landlord",
+      "Entrepreneur",
+      "Wage earner",
+      "Commercial bank"
+    ],
+    "answer": 1,
+    "explanation": "Innovation and risk-bearing are the defining functions of the entrepreneur.",
+    "verified": true,
+    "source": "icse-class-10-economics-2025-board"
+  },
+  {
+    "id": "econ-067",
+    "topic": "money-banking",
+    "question": "Statement 1: 'Store of value' is a primary function of money.\nStatement 2: 'Measure of value' is a primary function of money.",
+    "options": [
+      "Statement 1 is true, Statement 2 is false.",
+      "Both statements are true.",
+      "Both statements are false.",
+      "Statement 1 is false, Statement 2 is true."
+    ],
+    "answer": 3,
+    "explanation": "Primary functions are Medium of Exchange and Measure of Value; Store of Value is a SECONDARY function.",
+    "verified": true,
+    "source": "icse-class-10-economics-2025-board"
+  },
+  {
+    "id": "econ-068",
+    "topic": "consumer",
+    "question": "What is the full form of BIS?",
+    "options": [
+      "Bank of Indian Standards",
+      "Bureau of Indian Standards",
+      "Board of Industrial Safety",
+      "Bureau of Internal Services"
+    ],
+    "answer": 1,
+    "explanation": "India's national standards body issuing the ISI quality certification mark.",
+    "verified": true,
+    "source": "icse-class-10-economics-2025-board"
+  },
+  {
+    "id": "econ-069",
+    "topic": "demand-supply",
+    "question": "Observe the schedule — Price (₹): 10, 12, 14 · Quantity Supplied (units): 5, 7, 9. The relationship shown between price and supply is:",
+    "options": [
+      "Positive (direct)",
+      "Negative (inverse)",
+      "Zero",
+      "Constant"
+    ],
+    "answer": 0,
+    "explanation": "As price rises from ₹10 to ₹14, quantity supplied rises from 5 to 9 units (Law of Supply).",
+    "verified": true,
+    "source": "icse-class-10-economics-2025-board"
+  },
+  {
+    "id": "econ-070",
+    "topic": "market",
+    "question": "Which market structure has the FEWEST number of sellers among the following options?",
+    "options": [
+      "Oligopoly",
+      "Monopolistic competition",
+      "Monopsony",
+      "Perfect competition"
+    ],
+    "answer": 0,
+    "explanation": "Dominated by a few large firms (note: Monopsony describes a market with a single BUYER, not few sellers).",
+    "verified": true,
+    "source": "icse-class-10-economics-2025-board"
+  },
+  {
+    "id": "econ-071",
+    "topic": "public-finance",
+    "question": "Statement: 'Direct taxes are regressive in nature.' Choose the correct evaluation:",
+    "options": [
+      "True",
+      "False",
+      "True only for wealth tax",
+      "Always true for income tax"
+    ],
+    "answer": 1,
+    "explanation": "Direct taxes (like income tax) are generally progressive (higher earners pay a higher % rate); indirect taxes are typically regressive.",
+    "verified": true,
+    "source": "icse-class-10-economics-2025-board"
+  },
+  {
+    "id": "econ-072",
+    "topic": "demand-supply",
+    "question": "During severe winter in Shimla, the demand for woollen clothes is MOST LIKELY:",
+    "options": [
+      "Perfectly elastic",
+      "Inelastic",
+      "Relatively elastic",
+      "Zero elastic only for luxuries"
+    ],
+    "answer": 1,
+    "explanation": "Woollen clothes become a basic necessity in cold climates, so demand barely falls even if prices rise.",
+    "verified": true,
+    "source": "icse-class-10-economics-2025-board"
+  },
+  {
+    "id": "econ-073",
+    "topic": "public-finance",
+    "question": "Railway fares : Commercial revenue :: Special Assessment : _______________",
+    "options": [
+      "Tax revenue",
+      "Direct revenue",
+      "Administrative revenue",
+      "Capital receipt"
+    ],
+    "answer": 2,
+    "explanation": "Along with fees, fines, and escheat, special assessment is non-tax administrative revenue levied on property owners benefiting from public improvements.",
+    "verified": true,
+    "source": "icse-class-10-economics-2025-board"
+  },
+  {
+    "id": "econ-074",
+    "topic": "demand-supply",
+    "question": "A shirt factory splitting cutting, stitching, ironing, and packing among separate workers demonstrates:",
+    "options": [
+      "Specialisation (Division of Labour)",
+      "Price discrimination",
+      "Capital flight",
+      "Consumer sovereignty"
+    ],
+    "answer": 0,
+    "explanation": "Each worker repeatedly performs one task, raising speed and output.",
+    "verified": true,
+    "source": "icse-class-10-economics-2025-board"
+  },
+  {
+    "id": "econ-075",
+    "topic": "public-finance",
+    "question": "A loan raised by the government strictly to finance cyclone relief work is classified as _______________ debt.",
+    "options": [
+      "Productive",
+      "Unproductive",
+      "Redeemable only",
+      "Floating tax"
+    ],
+    "answer": 1,
+    "explanation": "It does not create any income-generating asset to pay for its own interest or repayment.",
+    "verified": true,
+    "source": "icse-class-10-economics-2025-board"
   }
 ]
