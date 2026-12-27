@@ -478,5 +478,575 @@
     "explanation": "The poem uses absurd and exaggerated imagery typical of nonsense verse.",
     "verified": false,
     "source": "The Power of Music"
+  },
+  {
+    "id": "lit-033",
+    "topic": "julius-caesar",
+    "question": "Brutus scolds Cassius for taking bribes and soon complains that Cassius has not given him money. This shows that Brutus is _______________.",
+    "options": [
+      "hypocritical",
+      "jealous",
+      "miserly",
+      "vengeful"
+    ],
+    "answer": 0,
+    "explanation": "hypocritical.",
+    "verified": true,
+    "source": "icse-class-10-english-lit-2027-specimen"
+  },
+  {
+    "id": "lit-034",
+    "topic": "julius-caesar",
+    "question": "Which words best describe the death of Cinna the poet?",
+    "options": [
+      "tragic and unnecessary",
+      "jealous and selfish",
+      "accidental and unintentional",
+      "justified and essential"
+    ],
+    "answer": 0,
+    "explanation": "The mob kills him purely for sharing a name with Cinna the conspirator.",
+    "verified": true,
+    "source": "icse-class-10-english-lit-2027-specimen"
+  },
+  {
+    "id": "lit-035",
+    "topic": "poetry",
+    "question": "In 'The Glove and the Lions', which words best describe the lady's action?\n1. scornful  2. provocative  3. challenging",
+    "options": [
+      "1 and 2",
+      "2 and 3",
+      "1 and 3",
+      "1, 2 and 3"
+    ],
+    "answer": 1,
+    "explanation": "Provocative and challenging.",
+    "verified": true,
+    "source": "icse-class-10-english-lit-2027-specimen"
+  },
+  {
+    "id": "lit-036",
+    "topic": "poetry",
+    "question": "From Maya Angelou's 'When Great Trees Fall':\nStatement I: When great trees fall, the world is left permanently unstable.\nStatement II: The natural world reacts with fear and uncertainty when great trees fall.",
+    "options": [
+      "Both statements are true.",
+      "Both statements are false.",
+      "Statement I is true, Statement II is false.",
+      "Statement I is false, Statement II is true."
+    ],
+    "answer": 3,
+    "explanation": "Statement I is false (peace eventually blooms again), Statement II is true.",
+    "verified": true,
+    "source": "icse-class-10-english-lit-2027-specimen"
+  },
+  {
+    "id": "lit-037",
+    "topic": "poetry",
+    "question": "Robert Frost's poem 'A Considerable Speck' expresses his _______________.",
+    "options": [
+      "love for the little organism",
+      "respect for intelligent life",
+      "indifference to the tiny creature",
+      "anger at the mite's escape"
+    ],
+    "answer": 1,
+    "explanation": "respect for intelligent life.",
+    "verified": true,
+    "source": "icse-class-10-english-lit-2027-specimen"
+  },
+  {
+    "id": "lit-038",
+    "topic": "poetry",
+    "question": "Which option shares the same figure of speech as 'And in the sky the feathered fly turn turtle while / They're winging,' from 'The Power of Music'?",
+    "options": [
+      "'You're one month on in the middle of May'",
+      "'Rainbow-tinted circles of light'",
+      "'I wander'd lonely as a cloud'",
+      "'I babble on the pebbles.'"
+    ],
+    "answer": 0,
+    "explanation": "the 2027 Specimen key accepts alliteration here!",
+    "verified": true,
+    "source": "icse-class-10-english-lit-2027-specimen"
+  },
+  {
+    "id": "lit-039",
+    "topic": "prose",
+    "question": "In 'With the Photographer', the narrator asks 'Is it me?' because he _______________.",
+    "options": [
+      "is delighted with the photographer's skill",
+      "looks very handsome",
+      "is unable to recognise his own face",
+      "is ashamed of his appearance"
+    ],
+    "answer": 2,
+    "explanation": "is unable to recognise his own face due to excessive retouching.",
+    "verified": true,
+    "source": "icse-class-10-english-lit-2027-specimen"
+  },
+  {
+    "id": "lit-040",
+    "topic": "prose",
+    "question": "Arrange events from 'The Last Lesson' in correct order:\n1. Embarrassed and frightened, he entered class expecting to be scolded.\n2. On reaching school, he found it unexpectedly quiet.\n3. M. Hamel smiled and told him to go to his place.\n4. Franz ran past the town hall bulletin board.",
+    "options": [
+      "2, 1, 3, 4",
+      "1, 3, 4, 2",
+      "3, 1, 4, 2",
+      "4, 2, 1, 3"
+    ],
+    "answer": 3,
+    "explanation": "4, 2, 1, 3.",
+    "verified": true,
+    "source": "icse-class-10-english-lit-2027-specimen"
+  },
+  {
+    "id": "lit-041",
+    "topic": "prose",
+    "question": "Which aspect of today's world makes it most similar to Leonard Mead's world in 'The Pedestrian'?",
+    "options": [
+      "Isolation and alienation",
+      "Low crime rate",
+      "No night traffic",
+      "Utopian society"
+    ],
+    "answer": 0,
+    "explanation": "Isolation and alienation caused by excessive screen immersion.",
+    "verified": true,
+    "source": "icse-class-10-english-lit-2027-specimen"
+  },
+  {
+    "id": "lit-042",
+    "topic": "prose",
+    "question": "At the end of 'The Girl Who Can', Adjoa thinks, 'But that's how I was feeling and thinking all along'. This suggests she had known that _______________.",
+    "options": [
+      "she would win the best athlete cup",
+      "Nana was right about her legs",
+      "her legs were useful for more than child-bearing",
+      "Maami was right about education"
+    ],
+    "answer": 2,
+    "explanation": "her legs were useful for more than child-bearing.",
+    "verified": true,
+    "source": "icse-class-10-english-lit-2027-specimen"
+  },
+  {
+    "id": "lit-043",
+    "topic": "prose",
+    "question": "In 'The Elevator', which does Martin's father NOT do when Martin expresses his fear?",
+    "options": [
+      "Dismisses Martin's concerns",
+      "Encourages Martin to use the stairs",
+      "Tells Martin to grow up and be brave",
+      "Watches TV and ignores his fear"
+    ],
+    "answer": 1,
+    "explanation": "He encourages Martin to use the stairs (he actually calls him a coward for taking the stairs).",
+    "verified": true,
+    "source": "icse-class-10-english-lit-2027-specimen"
+  },
+  {
+    "id": "lit-044",
+    "topic": "julius-caesar",
+    "question": "In Act III, Scene 1 of 'Julius Caesar', to whom does Caesar say, 'I am constant as the northern star,' and why?",
+    "options": [
+      "To Cassius, refusing to share power in the Senate",
+      "To Metellus Cimber, refusing to repeal the banishment of Publius Cimber",
+      "To Brutus, assuring him of his unwavering friendship",
+      "To Artemidorus, refusing to read his warning letter"
+    ],
+    "answer": 1,
+    "explanation": "Caesar compares himself to the constant northern star while firmly rejecting Metellus Cimber's plea to lift his brother Publius Cimber's exile.",
+    "verified": true,
+    "source": "icse-class-10-english-lit-2025"
+  },
+  {
+    "id": "lit-045",
+    "topic": "julius-caesar",
+    "question": "During his funeral speech (Act III, Scene 2), which conspirator's stab does Antony describe as 'the most unkindest cut of all'?",
+    "options": [
+      "Casca's",
+      "Cassius's",
+      "Brutus's",
+      "Trebonius's"
+    ],
+    "answer": 2,
+    "explanation": "Antony calls Brutus's stab 'the most unkindest cut of all' because Brutus was Caesar's beloved friend, and his ingratitude broke Caesar's heart.",
+    "verified": true,
+    "source": "icse-class-10-english-lit-2025"
+  },
+  {
+    "id": "lit-046",
+    "topic": "julius-caesar",
+    "question": "In Caesar's will read aloud by Antony in Act III, Scene 2, apart from seventy-five drachmas to every Roman citizen, what else did Caesar leave to the people of Rome?",
+    "options": [
+      "His private walks, arbours, and newly planted orchards on this side Tiber",
+      "Half of his personal gold stored in the Capitol treasury",
+      "His fleet of warships anchored at the port of Ostia",
+      "His country estates and villas across northern Italy"
+    ],
+    "answer": 0,
+    "explanation": "Caesar bequeathed all his walks, private arbours, and newly planted orchards on this side of the Tiber to the citizens and their heirs for public recreation.",
+    "verified": true,
+    "source": "icse-class-10-english-lit-specimen-2027"
+  },
+  {
+    "id": "lit-047",
+    "topic": "julius-caesar",
+    "question": "In Act III, Scene 3, when Cinna the poet pleads that he is not Cinna the conspirator, what does the Fourth Citizen shout?",
+    "options": [
+      "'Hang him for his treason against Caesar!'",
+      "'Tear him for his bad verses!'",
+      "'Drag him before Mark Antony for trial!'",
+      "'Spare him, for he is an innocent man!'"
+    ],
+    "answer": 1,
+    "explanation": "The Fourth Citizen shouts 'Tear him for his bad verses!', highlighting the senseless, bloodthirsty frenzy of the mob stirred up by Antony.",
+    "verified": true,
+    "source": "icse-class-10-english-lit-2025"
+  },
+  {
+    "id": "lit-048",
+    "topic": "julius-caesar",
+    "question": "In Act IV, Scene 1, why does Antony send Lepidus to Caesar's house to fetch Caesar's will?",
+    "options": [
+      "To read it again before the Roman Senate",
+      "To determine how to reduce some of the payments promised in the legacies",
+      "To destroy it so Octavius cannot claim Caesar's inheritance",
+      "To prove that Brutus was named as Caesar's chief heir"
+    ],
+    "answer": 1,
+    "explanation": "Antony sends Lepidus for the will saying they will 'determine how to cut off some charge in legacies', exposing his cynical exploitation of the citizens.",
+    "verified": true,
+    "source": "icse-class-10-english-lit-specimen-2027"
+  },
+  {
+    "id": "lit-049",
+    "topic": "julius-caesar",
+    "question": "In Act IV, Scene 3, after reconciling with Cassius, what tragic news does Brutus reveal about Portia?",
+    "options": [
+      "She was arrested by Octavius's soldiers in Rome",
+      "She died of a sudden fever while travelling to Sardis",
+      "She took her own life by swallowing burning coals",
+      "She fled to Athens and refused to return to him"
+    ],
+    "answer": 2,
+    "explanation": "Brutus tells Cassius that Portia, distressed by his absence and the growing power of Antony and Octavius, fell distracted and 'swallow'd fire'.",
+    "verified": true,
+    "source": "icse-class-10-english-lit-2025"
+  },
+  {
+    "id": "lit-050",
+    "topic": "julius-caesar",
+    "question": "Which figure of speech is prominent in Brutus's famous remark in Act IV, Scene 3: 'There is a tide in the affairs of men, / Which, taken at the flood, leads on to fortune'?",
+    "options": [
+      "Simile",
+      "Metaphor",
+      "Oxymoron",
+      "Onomatopoeia"
+    ],
+    "answer": 1,
+    "explanation": "Brutus uses an extended metaphor comparing a fleeting opportunity in human life to a rising tide that must be seized at its peak.",
+    "verified": true,
+    "source": "icse-class-10-english-lit-specimen-2027"
+  },
+  {
+    "id": "lit-051",
+    "topic": "julius-caesar",
+    "question": "When the Ghost of Caesar appears to Brutus in his tent at Sardis (Act IV, Scene 3), how does it identify itself and what does it promise?",
+    "options": [
+      "As the spirit of Rome; that Brutus will triumph in battle",
+      "As 'thy evil spirit, Brutus'; that Brutus will see it again at Philippi",
+      "As Portia's messenger; that Cassius will betray Brutus",
+      "As the god of war; that Brutus must surrender to Octavius"
+    ],
+    "answer": 1,
+    "explanation": "The Ghost calls itself 'Thy evil spirit, Brutus' and foretells, 'Thou shalt see me at Philippi', foreshadowing Brutus's impending doom.",
+    "verified": true,
+    "source": "icse-class-10-english-lit-2025"
+  },
+  {
+    "id": "lit-052",
+    "topic": "julius-caesar",
+    "question": "In Act V, Scene 1, what ill omen makes Cassius partially believe in Epicurean-defying signs on the morning of the Battle of Philippi?",
+    "options": [
+      "A violent thunderstorm struck his tent and destroyed his banner",
+      "Two mighty eagles that had accompanied his army vanished and were replaced by ravens, crows, and kites",
+      "His sword snapped in two while he was inspecting his troops",
+      "A soothsayer rode past the camp warning him to flee"
+    ],
+    "answer": 1,
+    "explanation": "The departure of the two eagles and the arrival of carrion birds (ravens, crows, and kites) hovering overhead fill Cassius with a sense of foreboding.",
+    "verified": true,
+    "source": "icse-class-10-english-lit-specimen-2027"
+  },
+  {
+    "id": "lit-053",
+    "topic": "julius-caesar",
+    "question": "Why does Antony call Brutus 'the noblest Roman of them all' at the end of Act V, Scene 5?",
+    "options": [
+      "Because Brutus was the wealthiest patrician in the Senate",
+      "Because Brutus fought more bravely than Cassius at Philippi",
+      "Because all the other conspirators acted out of envy of Caesar, while Brutus acted honestly for the common good",
+      "Because Brutus begged Octavius for mercy before dying"
+    ],
+    "answer": 2,
+    "explanation": "Antony honours Brutus because he alone joined the conspiracy 'in a general honest thought / And common good to all', unlike the others who acted out of envy.",
+    "verified": true,
+    "source": "icse-class-10-english-lit-2025"
+  },
+  {
+    "id": "lit-054",
+    "topic": "prose",
+    "question": "In 'With the Photographer', what chemical process does the photographer claim he used to completely remove the narrator's ears from the photograph?",
+    "options": [
+      "Delphide",
+      "Sulphide",
+      "Bromide",
+      "Chloride"
+    ],
+    "answer": 1,
+    "explanation": "The photographer says he used 'Delphide' to put in new eyebrows and 'Sulphide' to remove the narrator's ears completely.",
+    "verified": true,
+    "source": "icse-class-10-english-lit-2025"
+  },
+  {
+    "id": "lit-055",
+    "topic": "prose",
+    "question": "What central theme is conveyed through the narrator's angry rejection of the retouched proof at the end of 'With the Photographer'?",
+    "options": [
+      "Photography is an outdated form of art",
+      "Self-acceptance and pride in one's natural appearance over artificial perfection",
+      "Customers should always pay more for professional editing",
+      "Silence is the best response to harsh criticism"
+    ],
+    "answer": 1,
+    "explanation": "Although the narrator admits his face is imperfect, he values it as his own ('a worthless bauble') and rejects the photographer's artificial alteration.",
+    "verified": true,
+    "source": "icse-class-10-english-lit-specimen-2027"
+  },
+  {
+    "id": "lit-056",
+    "topic": "prose",
+    "question": "In 'The Elevator', what happens to Martin immediately after he runs away from the fat lady on the third floor?",
+    "options": [
+      "He runs out into the street and hides in a nearby shop",
+      "He slips on the unlit stairs, falls, and breaks his leg",
+      "He reaches the seventeenth floor safely and locks his door",
+      "He meets his father, who scolds him for panting"
+    ],
+    "answer": 1,
+    "explanation": "Panicking in the dimly lit stairwell, Martin trips, falls down the stairs, and fractures his leg, which makes him even more dependent on the elevator.",
+    "verified": true,
+    "source": "icse-class-10-english-lit-2025"
+  },
+  {
+    "id": "lit-057",
+    "topic": "prose",
+    "question": "What happens right at the climax of 'The Elevator' when the elevator stops on the tenth floor after Martin's father leaves?",
+    "options": [
+      "The power goes out and Martin is trapped alone in the dark",
+      "A neighbour gets on and offers to help Martin with his crutches",
+      "The fat lady steps in, presses the Stop button, and says, 'Hello, Martin.'",
+      "Martin's father returns and discovers the fat lady waiting outside"
+    ],
+    "answer": 2,
+    "explanation": "The story ends on a suspenseful cliffhanger when the fat lady enters on the tenth floor, presses the Stop button, and calmly greets Martin by name.",
+    "verified": true,
+    "source": "icse-class-10-english-lit-specimen-2027"
+  },
+  {
+    "id": "lit-058",
+    "topic": "prose",
+    "question": "In 'The Girl Who Can', why does Nana constantly disapprove of Adjoa's thin legs?",
+    "options": [
+      "She believes thin legs cannot walk the long distance to school",
+      "She thinks thin legs lack the meat and calves needed to support hips for bearing children",
+      "She fears the other children in Hasodzi will mock Adjoa's height",
+      "She worries Adjoa will be too weak to help on the farm"
+    ],
+    "answer": 1,
+    "explanation": "Nana holds the traditional belief that a woman's legs must have sturdy calves to support wide hips for child-bearing, so she considers Adjoa's thin legs useless.",
+    "verified": true,
+    "source": "icse-class-10-english-lit-2025"
+  },
+  {
+    "id": "lit-059",
+    "topic": "prose",
+    "question": "How does Nana react in 'The Girl Who Can' after Adjoa wins the cup for the best all-round junior athlete at the district games?",
+    "options": [
+      "She refuses to look at the cup and scolds Adjoa for neglecting her studies",
+      "She proudly carries the gleaming cup on her back as she shows it to the village",
+      "She hides the cup away because she thinks sports are unsuitable for girls",
+      "She immediately insists that Adjoa stop attending school"
+    ],
+    "answer": 1,
+    "explanation": "Nana's pride transforms her outlook: she carries the gleaming cup on her back like a baby and marches through Hasodzi showing it off to everyone.",
+    "verified": true,
+    "source": "icse-class-10-english-lit-specimen-2027"
+  },
+  {
+    "id": "lit-060",
+    "topic": "prose",
+    "question": "In 'The Pedestrian', where does the automated police car take Leonard Mead after arresting him?",
+    "options": [
+      "To the City Hall for questioning by the mayor",
+      "To the central prison for breaking the midnight curfew",
+      "To the Psychiatric Center for Research on Regressive Tendencies",
+      "To the Television Broadcast Station to work as a scriptwriter"
+    ],
+    "answer": 2,
+    "explanation": "Because Mead prefers walking outdoors, reading, and writing instead of watching television, the car takes him to the Psychiatric Center for Research on Regressive Tendencies.",
+    "verified": true,
+    "source": "icse-class-10-english-lit-2025"
+  },
+  {
+    "id": "lit-061",
+    "topic": "prose",
+    "question": "Select the correct relationship between Statement 1 and Statement 2 based on 'The Pedestrian'.\nStatement 1: Every window in Leonard Mead's house was brightly lit when the police car drove past it.\nStatement 2: Leonard Mead was considered abnormal because he walked at night and did not own a television.",
+    "options": [
+      "Statement 1 is true, Statement 2 is false.",
+      "Statement 1 is false, Statement 2 is true.",
+      "Both statements are true.",
+      "Both statements are false."
+    ],
+    "answer": 2,
+    "explanation": "Mead's house stands out with every window brightly illuminated against the dark tomb-like houses, and his non-conformity (walking, no TV) leads to his arrest.",
+    "verified": true,
+    "source": "icse-class-10-english-lit-specimen-2027"
+  },
+  {
+    "id": "lit-062",
+    "topic": "prose",
+    "question": "In 'The Last Lesson', why were village elders such as old Hauser, the former mayor, and the former postmaster sitting on the back benches of the classroom?",
+    "options": [
+      "To inspect whether M. Hamel was following the new order from Berlin",
+      "To help the younger students prepare for the examination on participles",
+      "To thank M. Hamel for his forty years of faithful service and express regret for neglecting their language",
+      "To protest loudly outside the school against the Prussian soldiers"
+    ],
+    "answer": 2,
+    "explanation": "The villagers gathered on the back benches out of respect for M. Hamel's forty years of dedicated service and sorrow that they had not attended school more often.",
+    "verified": true,
+    "source": "icse-class-10-english-lit-2025"
+  },
+  {
+    "id": "lit-063",
+    "topic": "poetry",
+    "question": "In Longfellow's 'Haunted Houses', what keeps our lives in 'equipoise' (balance)?",
+    "options": [
+      "The wealth and property inherited from our ancestors",
+      "Opposite attractions and desires—the instinct that enjoys and the instinct that aspires",
+      "The fear of death and the desire to forget the past",
+      "The constant noise and bustle of the living world"
+    ],
+    "answer": 1,
+    "explanation": "Longfellow states that our lives are held in balance by opposite attractions and desires: the earthly instinct that enjoys and the spiritual instinct that aspires.",
+    "verified": true,
+    "source": "icse-class-10-english-lit-2025"
+  },
+  {
+    "id": "lit-064",
+    "topic": "poetry",
+    "question": "In 'Haunted Houses', what does the 'bridge of light' formed by the moon over the dark ocean symbolically represent?",
+    "options": [
+      "The path sailors follow to reach a safe harbour",
+      "The link between the visible material world and the unseen world of spirits and memories",
+      "The physical boundary separating different countries",
+      "The end of life and total disappearance of human memory"
+    ],
+    "answer": 1,
+    "explanation": "The 'bridge of light' symbolizes a mysterious spiritual connection between our physical world and the realm of departed spirits and memories.",
+    "verified": true,
+    "source": "icse-class-10-english-lit-specimen-2027"
+  },
+  {
+    "id": "lit-065",
+    "topic": "poetry",
+    "question": "Identify the figure of speech used in the line from 'The Glove and the Lions': 'they bit, they glared, gave blows like beams'.",
+    "options": [
+      "Personification",
+      "Simile",
+      "Hyperbole",
+      "Transferred epithet"
+    ],
+    "answer": 1,
+    "explanation": "The line uses a simile because it explicitly compares the heavy blows of the fighting lions to beams using the word 'like'.",
+    "verified": true,
+    "source": "icse-class-10-english-lit-2025"
+  },
+  {
+    "id": "lit-066",
+    "topic": "poetry",
+    "question": "In 'The Glove and the Lions', what motivated the lady to drop her glove into the lions' pit?",
+    "options": [
+      "She accidentally let it slip while leaning over the railing",
+      "She wanted to win great glory for herself through vanity and test Count de Lorge's bravery",
+      "She wished to distract the lions so they would stop fighting",
+      "She had been dared to do so by King Francis"
+    ],
+    "answer": 1,
+    "explanation": "The poet makes clear that she dropped her glove out of sheer vanity to prove her lover's devotion and earn 'great glory' before the king and court.",
+    "verified": true,
+    "source": "icse-class-10-english-lit-specimen-2027"
+  },
+  {
+    "id": "lit-067",
+    "topic": "poetry",
+    "question": "In Maya Angelou's poem 'When Great Trees Fall', what do the 'great trees' metaphorically represent?",
+    "options": [
+      "Ancient forests threatened by human deforestation",
+      "Powerful empires that collapse during wartime",
+      "Great, influential, and beloved souls whose passing deeply affects humanity",
+      "Old traditions that must be abandoned for progress"
+    ],
+    "answer": 2,
+    "explanation": "The falling of great trees is an extended metaphor for the death of great souls whose absence leaves a profound void in the lives of those left behind.",
+    "verified": true,
+    "source": "icse-class-10-english-lit-2025"
+  },
+  {
+    "id": "lit-068",
+    "topic": "poetry",
+    "question": "In 'A Considerable Speck', why does Robert Frost ultimately allow the tiny mite to lie still on his paper instead of killing it?",
+    "options": [
+      "He is afraid of getting wet ink on his fingers",
+      "He admires its bright colours and graceful movements",
+      "He recognises that it possesses unmistakable intelligence ('mind') and a will to survive",
+      "He wants to keep it as a pet inside his inkwell"
+    ],
+    "answer": 2,
+    "explanation": "Frost spares the mite because he has 'a mind myself and recognise / Mind when I meet with it in any guise', showing respect for even the tiniest intelligent life.",
+    "verified": true,
+    "source": "icse-class-10-english-lit-specimen-2027"
+  },
+  {
+    "id": "lit-069",
+    "topic": "poetry",
+    "question": "In Sukumar Ray's 'The Power of Music', who finally brings an end to Bhisma Lochan Sharma's unbearable singing?",
+    "options": [
+      "The frightened villagers who beg him to stop",
+      "A wise old judge who bans music in the town",
+      "A 'most sagacious' billy goat that charges straight at him with its horns",
+      "The horses lined along the roadside"
+    ],
+    "answer": 2,
+    "explanation": "A 'most sagacious' billy goat downs its horns and charges straight at Bhisma, tossing his strains into the air and granting the world the golden gift of silence.",
+    "verified": true,
+    "source": "icse-class-10-english-lit-2025"
+  },
+  {
+    "id": "lit-070",
+    "topic": "poetry",
+    "question": "According to 'The Power of Music', how do the fishes in the lake react to Bhisma Lochan Sharma's loud singing?",
+    "options": [
+      "They leap joyfully out of the water to listen more closely",
+      "They dive deep below the lake in frantic search for silence",
+      "They swim to the shore and gather around Bhisma",
+      "They remain completely unaffected beneath the surface"
+    ],
+    "answer": 1,
+    "explanation": "The poem humorously exaggerates that the fishes 'dive below the lake in frantic search for silence' to escape Bhisma's piercing song.",
+    "verified": true,
+    "source": "icse-class-10-english-lit-specimen-2027"
   }
 ]

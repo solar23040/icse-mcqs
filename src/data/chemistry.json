@@ -1423,5 +1423,230 @@
     "explanation": "Alkynes contain a carbon-carbon triple bond and have the general formula CnH2n-2.",
     "verified": false,
     "source": "icse-class-10-specimen-chemistry-300925-2025.pdf"
+  },
+  {
+    "id": "chem-097",
+    "topic": "periodic",
+    "question": "Across a period from left to right in the modern periodic table, atomic size generally:",
+    "options": [
+      "Increases",
+      "Decreases",
+      "Remains constant",
+      "Becomes zero"
+    ],
+    "answer": 1,
+    "explanation": "Increasing nuclear charge pulls the valence shell closer with the same number of shells.",
+    "verified": true,
+    "source": "icse-class-10-chemistry-2025-board"
+  },
+  {
+    "id": "chem-098",
+    "topic": "acids-bases",
+    "question": "Which drying agent is used to dry hydrogen chloride (HCl) gas in the laboratory?",
+    "options": [
+      "Quicklime (CaO)",
+      "Concentrated H₂SO₄",
+      "Sodium hydroxide",
+      "Anhydrous CaO"
+    ],
+    "answer": 1,
+    "explanation": "Basic drying agents like CaO react with acidic HCl.",
+    "verified": true,
+    "source": "icse-class-10-chemistry-2027-specimen"
+  },
+  {
+    "id": "chem-099",
+    "topic": "periodic",
+    "question": "Which halogen exists as a solid (X) and which as a liquid (Y) at room temperature?",
+    "options": [
+      "X – fluorine, Y – chlorine",
+      "X – bromine, Y – iodine",
+      "X – iodine, Y – bromine",
+      "X – chlorine, Y – bromine"
+    ],
+    "answer": 2,
+    "explanation": "X – iodine (violet-black solid), Y – bromine (reddish-brown liquid).",
+    "verified": true,
+    "source": "icse-class-10-chemistry-2027-specimen"
+  },
+  {
+    "id": "chem-100",
+    "topic": "bonding",
+    "question": "The bond present inside a molecule of hydrogen chloride (HCl) gas is:",
+    "options": [
+      "Ionic (electrovalent)",
+      "Polar covalent",
+      "Non-polar covalent",
+      "Metallic"
+    ],
+    "answer": 1,
+    "explanation": "Due to electronegativity difference between H (2.1) and Cl (3.0).",
+    "verified": true,
+    "source": "icse-class-10-chemistry-2025-board"
+  },
+  {
+    "id": "chem-101",
+    "topic": "acids-bases",
+    "question": "Which gas turns acidified orange potassium dichromate (K₂Cr₂O₇) paper green?",
+    "options": [
+      "CO₂",
+      "SO₂",
+      "N₂",
+      "O₂"
+    ],
+    "answer": 1,
+    "explanation": "SO₂ reduces orange Cr₂O₇²⁻ to green Cr³⁺; CO₂ cannot.",
+    "verified": true,
+    "source": "icse-class-10-chemistry-2027-specimen"
+  },
+  {
+    "id": "chem-102",
+    "topic": "electrochemistry",
+    "question": "When ethyne (HC≡CH) reacts with excess bromine water, the final addition product formed is:",
+    "options": [
+      "CH₃–CH₃",
+      "CHBr₂–CHBr₂",
+      "C₂H₅Br",
+      "CH₂=CH₂"
+    ],
+    "answer": 1,
+    "explanation": "1,1,2,2-tetrabromoethane (CHBr₂–CHBr₂).",
+    "verified": true,
+    "source": "icse-class-10-chemistry-2027-specimen"
+  },
+  {
+    "id": "chem-103",
+    "topic": "organic",
+    "question": "A hydrocarbon has C = 85.7%, H = 14.3% and vapour density = 28. Its molecular formula is:",
+    "options": [
+      "C₂H₄",
+      "C₃H₆",
+      "C₄H₈",
+      "C₄H₁₀"
+    ],
+    "answer": 2,
+    "explanation": "C:H = 85.7/12 : 14.3/1 = 1:2 (empirical CH₂, mass 14). Molecular mass = 2 × 28 = 56 ⇒ n = 56/14 = 4 ⇒ C₄H₈.",
+    "verified": true,
+    "source": "icse-class-10-chemistry-2027-specimen"
+  },
+  {
+    "id": "chem-104",
+    "topic": "electrochemistry",
+    "question": "The electrolyte used for electroplating an iron spoon with silver is:",
+    "options": [
+      "Dilute H₂SO₄",
+      "Sodium argentocyanide (Na[Ag(CN)₂])",
+      "Copper sulphate",
+      "Molten NaCl"
+    ],
+    "answer": 1,
+    "explanation": "Gives slow, smooth, uniform plating of silver.",
+    "verified": true,
+    "source": "icse-class-10-chemistry-2024-board"
+  },
+  {
+    "id": "chem-105",
+    "topic": "metals",
+    "question": "The main ore of aluminium used in Bayer's process is:",
+    "options": [
+      "Haematite",
+      "Bauxite (Al₂O₃·2H₂O)",
+      "Galena",
+      "Calamine"
+    ],
+    "answer": 1,
+    "explanation": "Bauxite.",
+    "verified": true,
+    "source": "icse-class-10-chemistry-2025-board"
+  },
+  {
+    "id": "chem-106",
+    "topic": "periodic",
+    "question": "Which catalyst is used in the Contact Process for oxidising SO₂ to SO₃?",
+    "options": [
+      "Finely divided iron",
+      "Vanadium pentoxide (V₂O₅)",
+      "Platinum gauze",
+      "Nickel"
+    ],
+    "answer": 1,
+    "explanation": "V₂O₅ at ~450 °C (Iron is Haber's; Pt is Ostwald's).",
+    "verified": true,
+    "source": "icse-class-10-chemistry-2025-board"
+  },
+  {
+    "id": "chem-107",
+    "topic": "acids-bases",
+    "question": "Assertion (A): Ammonia turns moist red litmus paper blue.\nReason (R): Ammonia dissolves in water to produce OH⁻ ions (NH₄OH).",
+    "options": [
+      "Both (A) and (R) are true, and (R) explains (A).",
+      "Both (A) and (R) are true, but (R) does not explain (A).",
+      "(A) is true, (R) is false.",
+      "(A) is false, (R) is true."
+    ],
+    "answer": 0,
+    "explanation": "Both (A) and (R) are true, and (R) explains (A).",
+    "verified": true,
+    "source": "icse-class-10-chemistry-2026-board"
+  },
+  {
+    "id": "chem-108",
+    "topic": "acids-bases",
+    "question": "Which metal hydroxide is soluble in EXCESS sodium hydroxide (NaOH) forming a clear solution?",
+    "options": [
+      "Fe(OH)₃",
+      "Cu(OH)₂",
+      "Zn(OH)₂",
+      "Mg(OH)₂"
+    ],
+    "answer": 2,
+    "explanation": "Amphoteric hydroxide dissolves in excess NaOH to form sodium zincate (Na₂ZnO₂).",
+    "verified": true,
+    "source": "icse-class-10-chemistry-2024-board"
+  },
+  {
+    "id": "chem-109",
+    "topic": "organic",
+    "question": "The IUPAC name of CH₃–CH₂–CHO is:",
+    "options": [
+      "Propanol",
+      "Propanal",
+      "Propanone",
+      "Propanoic acid"
+    ],
+    "answer": 1,
+    "explanation": "Propanal (3-carbon aldehyde, –CHO group).",
+    "verified": true,
+    "source": "icse-class-10-chemistry-2025-board"
+  },
+  {
+    "id": "chem-110",
+    "topic": "metals",
+    "question": "In the Hall–Héroult process, cryolite (Na₃AlF₆) is added to alumina mainly to:",
+    "options": [
+      "Increase its melting point",
+      "Lower the melting point & raise conductivity",
+      "Oxidise aluminium",
+      "React with carbon anodes"
+    ],
+    "answer": 1,
+    "explanation": "Lowers fusion temperature from ~2050 °C to ~950 °C and improves electrical conductivity.",
+    "verified": true,
+    "source": "icse-class-10-chemistry-2024-board"
+  },
+  {
+    "id": "chem-111",
+    "topic": "acids-bases",
+    "question": "Which gas is evolved when dilute HCl reacts with sodium sulphite (Na₂SO₃)?",
+    "options": [
+      "H₂S",
+      "CO₂",
+      "SO₂",
+      "NH₃"
+    ],
+    "answer": 2,
+    "explanation": "SO₂ (suffocating burning-sulphur smell; turns acidified K₂Cr₂O₇ green).",
+    "verified": true,
+    "source": "icse-class-10-chemistry-2025-board"
   }
 ]

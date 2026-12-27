@@ -3,7 +3,12 @@
     "id": "hist-001",
     "topic": "civics",
     "question": "A Supreme Court judge can continue in office till the age of:",
-    "options": ["60 years", "62 years", "65 years", "67 years"],
+    "options": [
+      "60 years",
+      "62 years",
+      "65 years",
+      "67 years"
+    ],
     "answer": 2,
     "explanation": "The Constitution fixes the retirement age of a Supreme Court judge at 65 years.",
     "verified": false,
@@ -13,7 +18,12 @@
     "id": "hist-002",
     "topic": "civics",
     "question": "Given details of a few Indian citizens: W is 20 and a famous actor; X is 48 and has been convicted for corruption; Y is 35 and has accepted foreign citizenship; Z is 50 and a scientist. Who is eligible to be appointed as the Prime Minister of India?",
-    "options": ["X", "W", "Y", "Z"],
+    "options": [
+      "X",
+      "W",
+      "Y",
+      "Z"
+    ],
     "answer": 3,
     "explanation": "A person must be a citizen of India and at least 25 years old; Z meets the basic eligibility, while the others are disqualified by age, conviction, or foreign citizenship.",
     "verified": false,
@@ -38,7 +48,12 @@
     "id": "hist-004",
     "topic": "civics",
     "question": "How many elected members are there in the Rajya Sabha?",
-    "options": ["235", "232", "238", "245"],
+    "options": [
+      "235",
+      "232",
+      "238",
+      "245"
+    ],
     "answer": 2,
     "explanation": "The Rajya Sabha has 250 members, of whom 12 are nominated and 238 are elected.",
     "verified": false,
@@ -78,7 +93,12 @@
     "id": "hist-007",
     "topic": "british-rule",
     "question": "Anita wants to do a project on the Governor General who introduced the Subsidiary Alliance. Who among the following will she choose?",
-    "options": ["Lord Wellesley", "Lord Cornwallis", "Lord Canning", "Lord Dalhousie"],
+    "options": [
+      "Lord Wellesley",
+      "Lord Cornwallis",
+      "Lord Canning",
+      "Lord Dalhousie"
+    ],
     "answer": 0,
     "explanation": "The Subsidiary Alliance system was introduced by Lord Wellesley.",
     "verified": false,
@@ -103,7 +123,12 @@
     "id": "hist-009",
     "topic": "world",
     "question": "Which of the following countries suffered due to the atom bomb during World War II?",
-    "options": ["France", "Japan", "Germany", "Britain"],
+    "options": [
+      "France",
+      "Japan",
+      "Germany",
+      "Britain"
+    ],
     "answer": 1,
     "explanation": "Japan suffered atomic bombings at Hiroshima and Nagasaki during the Second World War.",
     "verified": false,
@@ -128,7 +153,12 @@
     "id": "hist-011",
     "topic": "nationalism",
     "question": "Identify the Early Nationalist leaders: P: Dadabhai Naoroji; Q: Bipin Chandra Pal; R: Surendranath Banerjee; S: Aurobindo Ghosh.",
-    "options": ["P & Q", "R & S", "P & R", "Q & S"],
+    "options": [
+      "P & Q",
+      "R & S",
+      "P & R",
+      "Q & S"
+    ],
     "answer": 2,
     "explanation": "Dadabhai Naoroji and Surendranath Banerjee were Early Nationalists, while Bipin Chandra Pal and Aurobindo Ghosh were Assertive Nationalists.",
     "verified": false,
@@ -138,7 +168,12 @@
     "id": "hist-012",
     "topic": "post-independence",
     "question": "Which of the following has influenced the objectives of the Non-Aligned Movement?",
-    "options": ["NATO", "The Panchsheel", "SEATO", "The Warsaw Pact"],
+    "options": [
+      "NATO",
+      "The Panchsheel",
+      "SEATO",
+      "The Warsaw Pact"
+    ],
     "answer": 1,
     "explanation": "The Panchsheel principles of peaceful coexistence influenced the objectives of the Non-Aligned Movement.",
     "verified": false,
@@ -148,7 +183,12 @@
     "id": "hist-013",
     "topic": "civics",
     "question": "The Council of Ministers is collectively responsible to the:",
-    "options": ["Lok Sabha", "President", "Rajya Sabha", "Prime Minister"],
+    "options": [
+      "Lok Sabha",
+      "President",
+      "Rajya Sabha",
+      "Prime Minister"
+    ],
     "answer": 0,
     "explanation": "The Council of Ministers is collectively responsible to the Lok Sabha.",
     "verified": false,
@@ -158,7 +198,12 @@
     "id": "hist-014",
     "topic": "civics",
     "question": "Given details of a few Indian citizens: W is 25 and a famous journalist; X is 45 and an industrialist; Y is 35 and has declared insolvency; Z is 50 and has taken citizenship of another country. Who is eligible to be a member of the Rajya Sabha?",
-    "options": ["X", "W", "Y", "Z"],
+    "options": [
+      "X",
+      "W",
+      "Y",
+      "Z"
+    ],
     "answer": 0,
     "explanation": "A Rajya Sabha member must be at least 30, a citizen, and not insolvent; X is the only eligible person.",
     "verified": false,
@@ -198,7 +243,12 @@
     "id": "hist-017",
     "topic": "civics",
     "question": "Which emergency will be declared by the President if the security of the Nation is under threat?",
-    "options": ["General Emergency", "Financial Emergency", "Constitutional Emergency", "President's Rule"],
+    "options": [
+      "General Emergency",
+      "Financial Emergency",
+      "Constitutional Emergency",
+      "President's Rule"
+    ],
     "answer": 0,
     "explanation": "A national emergency, or general emergency, may be declared when the security of India is threatened.",
     "verified": false,
@@ -223,7 +273,12 @@
     "id": "hist-019",
     "topic": "nationalism",
     "question": "Identify the odd one out of the following Assertive Nationalist leaders.",
-    "options": ["Bipin Chandra Pal", "Lala Lajpat Rai", "Dadabhai Naoroji", "Bal Gangadhar Tilak"],
+    "options": [
+      "Bipin Chandra Pal",
+      "Lala Lajpat Rai",
+      "Dadabhai Naoroji",
+      "Bal Gangadhar Tilak"
+    ],
     "answer": 2,
     "explanation": "Dadabhai Naoroji was an Early Nationalist, while the others were Assertive Nationalists.",
     "verified": false,
@@ -233,7 +288,12 @@
     "id": "hist-020",
     "topic": "freedom",
     "question": "Identify the contributions of Subhash Chandra Bose: P: Was the Supreme Commander of INA; Q: Signed the Lucknow Pact; R: Led the Quit India Movement; S: Founded the Forward Bloc.",
-    "options": ["P and Q", "Q and R", "P and S", "R and S"],
+    "options": [
+      "P and Q",
+      "Q and R",
+      "P and S",
+      "R and S"
+    ],
     "answer": 2,
     "explanation": "Subhash Chandra Bose was Supreme Commander of the INA and founded the Forward Bloc.",
     "verified": false,
@@ -243,7 +303,12 @@
     "id": "hist-021",
     "topic": "nationalism",
     "question": "The market of a small industrial town is dominated by products of foreign companies. The local residents decide to save Indian industries by helping them increase sales. Which method of the Assertive Nationalists must they follow to become self-reliant?",
-    "options": ["Passive Resistance", "National Education", "Swadeshi", "Revivalism"],
+    "options": [
+      "Passive Resistance",
+      "National Education",
+      "Swadeshi",
+      "Revivalism"
+    ],
     "answer": 2,
     "explanation": "Swadeshi means promoting Indian goods and boycotting foreign goods to build self-reliance.",
     "verified": false,
@@ -253,7 +318,12 @@
     "id": "hist-022",
     "topic": "world",
     "question": "Which of the following is NOT an objective of the United Nations Organisation?",
-    "options": ["Disarm", "Disengage", "Decolonise", "Develop"],
+    "options": [
+      "Disarm",
+      "Disengage",
+      "Decolonise",
+      "Develop"
+    ],
     "answer": 1,
     "explanation": "The UN's objectives include disarmament, decolonisation, and development, not 'disengage'.",
     "verified": false,
@@ -263,7 +333,12 @@
     "id": "hist-023",
     "topic": "world",
     "question": "Which of the following is a common cause for the rise of dictatorship?",
-    "options": ["Faith in Democracy", "Economic Crisis", "Freedom of Press", "Political Stability"],
+    "options": [
+      "Faith in Democracy",
+      "Economic Crisis",
+      "Freedom of Press",
+      "Political Stability"
+    ],
     "answer": 1,
     "explanation": "Economic crisis created instability and disillusionment, helping dictators rise to power.",
     "verified": false,
@@ -273,7 +348,12 @@
     "id": "hist-025",
     "topic": "civics",
     "question": "Given details of a few Indian citizens: W is 30 and an army officer; X is 25 and a Union Leader; Y is 34 and a school Principal; Z is 69 and a retired Professor. Select the one who is eligible to be a Vice President.",
-    "options": ["X", "W", "Y", "Z"],
+    "options": [
+      "X",
+      "W",
+      "Y",
+      "Z"
+    ],
     "answer": 3,
     "explanation": "A Vice President must be at least 35 years old and qualified for Rajya Sabha membership; Z meets the age requirement.",
     "verified": false,
@@ -283,7 +363,12 @@
     "id": "hist-027",
     "topic": "civics",
     "question": "Mr. Anand has been illegally detained by the police, and his family has not been able to meet him. The family members approach the High Court for help. Which writ will the court issue in this case?",
-    "options": ["Habeas Corpus", "Quo Warranto", "Mandamus", "Certiorari"],
+    "options": [
+      "Habeas Corpus",
+      "Quo Warranto",
+      "Mandamus",
+      "Certiorari"
+    ],
     "answer": 0,
     "explanation": "Habeas Corpus is issued to produce a person unlawfully detained before the court.",
     "verified": false,
@@ -308,7 +393,12 @@
     "id": "hist-030",
     "topic": "freedom",
     "question": "Arrange the following events in chronological order: 1. The Lucknow Pact 2. The Surat Split 3. The establishment of the Muslim League.",
-    "options": ["1-2-3", "1-3-2", "3-2-1", "2-1-3"],
+    "options": [
+      "1-2-3",
+      "1-3-2",
+      "3-2-1",
+      "2-1-3"
+    ],
     "answer": 2,
     "explanation": "The Muslim League was established first, then the Surat Split occurred, and the Lucknow Pact came later.",
     "verified": false,
@@ -318,7 +408,12 @@
     "id": "hist-031",
     "topic": "world",
     "question": "Identify the odd one out of the following signatories of the Triple Entente.",
-    "options": ["France", "Russia", "Japan", "England"],
+    "options": [
+      "France",
+      "Russia",
+      "Japan",
+      "England"
+    ],
     "answer": 2,
     "explanation": "The Triple Entente consisted of France, Russia, and England; Japan was not a member.",
     "verified": false,
@@ -373,7 +468,12 @@
     "id": "hist-036",
     "topic": "nationalism",
     "question": "Read the description and choose the correct option: He was an Early Nationalist leader who presided over the second session of the Indian National Congress.",
-    "options": ["Dadabhai Naoroji", "Gopal Krishna Gokhale", "Bipin Chandra Pal", "Lokmanya Tilak"],
+    "options": [
+      "Dadabhai Naoroji",
+      "Gopal Krishna Gokhale",
+      "Bipin Chandra Pal",
+      "Lokmanya Tilak"
+    ],
     "answer": 0,
     "explanation": "Dadabhai Naoroji presided over the second session of the Indian National Congress.",
     "verified": false,
@@ -383,7 +483,12 @@
     "id": "hist-037",
     "topic": "world",
     "question": "Which organ of the United Nations Organisation gives special power to its permanent members?",
-    "options": ["The General Assembly", "The International Court of Justice", "The Security Council", "The Trusteeship Council"],
+    "options": [
+      "The General Assembly",
+      "The International Court of Justice",
+      "The Security Council",
+      "The Trusteeship Council"
+    ],
     "answer": 2,
     "explanation": "Permanent members with veto power sit on the Security Council.",
     "verified": false,
@@ -393,7 +498,12 @@
     "id": "hist-038",
     "topic": "civics",
     "question": "The International Court of Justice has how many judges?",
-    "options": ["15", "10", "9", "5"],
+    "options": [
+      "15",
+      "10",
+      "9",
+      "5"
+    ],
     "answer": 0,
     "explanation": "The International Court of Justice consists of 15 judges.",
     "verified": false,
@@ -403,7 +513,12 @@
     "id": "hist-039",
     "topic": "civics",
     "question": "In a system of government all administrative powers are divided between the Central and the State governments.",
-    "options": ["Democracy", "Communist", "Parliamentary", "Federal"],
+    "options": [
+      "Democracy",
+      "Communist",
+      "Parliamentary",
+      "Federal"
+    ],
     "answer": 3,
     "explanation": "A federal system divides powers between the central and state governments.",
     "verified": false,
@@ -413,7 +528,12 @@
     "id": "hist-040",
     "topic": "civics",
     "question": "Motion which lays aside all other business to take up a definite matter of urgent importance:",
-    "options": ["Cut", "Adjournment", "Prorogation", "No-confidence"],
+    "options": [
+      "Cut",
+      "Adjournment",
+      "Prorogation",
+      "No-confidence"
+    ],
     "answer": 1,
     "explanation": "An adjournment motion is used to discuss an urgent matter by setting aside normal business.",
     "verified": false,
@@ -423,7 +543,12 @@
     "id": "hist-041",
     "topic": "civics",
     "question": "The Union territory which participates in the procedure of President's election is:",
-    "options": ["Puducherry", "Andaman Islands", "Daman and Diu", "Lakshadweep"],
+    "options": [
+      "Puducherry",
+      "Andaman Islands",
+      "Daman and Diu",
+      "Lakshadweep"
+    ],
     "answer": 0,
     "explanation": "Elected members from Puducherry participate in the President's election.",
     "verified": false,
@@ -433,7 +558,12 @@
     "id": "hist-042",
     "topic": "civics",
     "question": "The maximum duration a non-parliament member can remain in office as a minister is:",
-    "options": ["1 year", "3 months", "5 months", "6 months"],
+    "options": [
+      "1 year",
+      "3 months",
+      "5 months",
+      "6 months"
+    ],
     "answer": 3,
     "explanation": "A non-member minister must become a member of either House within six months.",
     "verified": false,
@@ -443,7 +573,12 @@
     "id": "hist-043",
     "topic": "civics",
     "question": "The District Judge acts as a ___ and maintains law and order in a district.",
-    "options": ["Deputy Commissioner", "District Collector", "Sessions judge", "Municipal Commissioner"],
+    "options": [
+      "Deputy Commissioner",
+      "District Collector",
+      "Sessions judge",
+      "Municipal Commissioner"
+    ],
     "answer": 2,
     "explanation": "The District Judge also acts as the Sessions Judge for criminal cases in the district.",
     "verified": false,
@@ -453,7 +588,12 @@
     "id": "hist-044",
     "topic": "world",
     "question": "The UN agency which published the monthly magazine 'Courier' is:",
-    "options": ["UNICEF", "UNESCO", "WHO", "FAO"],
+    "options": [
+      "UNICEF",
+      "UNESCO",
+      "WHO",
+      "FAO"
+    ],
     "answer": 1,
     "explanation": "UNESCO publishes the monthly magazine 'Courier'.",
     "verified": false,
@@ -463,7 +603,12 @@
     "id": "hist-045",
     "topic": "civics",
     "question": "The present strength of the Lok Sabha is:",
-    "options": ["550", "545", "543", "552"],
+    "options": [
+      "550",
+      "545",
+      "543",
+      "552"
+    ],
     "answer": 0,
     "explanation": "The Lok Sabha has a maximum strength of 550 members — 530 from the states and 20 from the Union Territories.",
     "verified": false,
@@ -473,7 +618,12 @@
     "id": "hist-046",
     "topic": "civics",
     "question": "Name the presiding officer of the Lok Sabha.",
-    "options": ["President", "Vice President", "Speaker", "Prime Minister"],
+    "options": [
+      "President",
+      "Vice President",
+      "Speaker",
+      "Prime Minister"
+    ],
     "answer": 2,
     "explanation": "The Speaker presides over the Lok Sabha.",
     "verified": false,
@@ -483,7 +633,12 @@
     "id": "hist-047",
     "topic": "civics",
     "question": "The power to legislate on the Residuary List lies with the:",
-    "options": ["Legislative Assemblies", "Lok Sabha", "Rajya Sabha", "Parliament"],
+    "options": [
+      "Legislative Assemblies",
+      "Lok Sabha",
+      "Rajya Sabha",
+      "Parliament"
+    ],
     "answer": 3,
     "explanation": "Residuary powers are vested in Parliament.",
     "verified": false,
@@ -493,7 +648,12 @@
     "id": "hist-048",
     "topic": "civics",
     "question": "The annual Budget is laid before the Parliament on which date every year?",
-    "options": ["28 February", "29 February", "1 February", "30 March"],
+    "options": [
+      "28 February",
+      "29 February",
+      "1 February",
+      "30 March"
+    ],
     "answer": 2,
     "explanation": "The Union Budget is presented before Parliament on 1 February.",
     "verified": false,
@@ -518,7 +678,12 @@
     "id": "hist-050",
     "topic": "civics",
     "question": "The Prime Minister is:",
-    "options": ["head of the state", "head of the government", "head of the state as well as government", "none of these"],
+    "options": [
+      "head of the state",
+      "head of the government",
+      "head of the state as well as government",
+      "none of these"
+    ],
     "answer": 1,
     "explanation": "The Prime Minister is the head of the government, while the President is the nominal head of state.",
     "verified": false,
@@ -528,7 +693,12 @@
     "id": "hist-051",
     "topic": "british-rule",
     "question": "Annexation of which kingdom infuriated the Bengal sepoys and sparked off the Rebellion?",
-    "options": ["Satara", "Jhansi", "Awadh", "Punjab"],
+    "options": [
+      "Satara",
+      "Jhansi",
+      "Awadh",
+      "Punjab"
+    ],
     "answer": 2,
     "explanation": "The annexation of Awadh angered Bengal sepoys, many of whom came from that region.",
     "verified": false,
@@ -538,7 +708,12 @@
     "id": "hist-052",
     "topic": "nationalism",
     "question": "Reactionary policies of which of the following Viceroys gave a great impetus to the arousing of nationalism?",
-    "options": ["Lord Lytton", "Lord Curzon", "Lord Ripon", "Both (a) and (b)"],
+    "options": [
+      "Lord Lytton",
+      "Lord Curzon",
+      "Lord Ripon",
+      "Both (a) and (b)"
+    ],
     "answer": 3,
     "explanation": "The repressive policies of both Lord Lytton and Lord Curzon stimulated nationalist feeling.",
     "verified": false,
@@ -548,7 +723,12 @@
     "id": "hist-053",
     "topic": "freedom",
     "question": "Choose the wrong pair regarding Congress session and its President.",
-    "options": ["1886: W.C. Bonnerjee", "1947: J.B. Kripalani", "1924: Mahatma Gandhi", "1918: Pt. M.M. Malaviya"],
+    "options": [
+      "1886: W.C. Bonnerjee",
+      "1947: J.B. Kripalani",
+      "1924: Mahatma Gandhi",
+      "1918: Pt. M.M. Malaviya"
+    ],
     "answer": 0,
     "explanation": "W.C. Bonnerjee presided over the first session, not the 1886 session.",
     "verified": false,
@@ -558,7 +738,12 @@
     "id": "hist-054",
     "topic": "nationalism",
     "question": "Who founded the Kesari & Mahratta journals?",
-    "options": ["Lala Lajpat Rai", "Lokmanya Tilak", "Annie Besant", "G.K. Gokhale"],
+    "options": [
+      "Lala Lajpat Rai",
+      "Lokmanya Tilak",
+      "Annie Besant",
+      "G.K. Gokhale"
+    ],
     "answer": 1,
     "explanation": "Lokmanya Tilak founded Kesari and Mahratta.",
     "verified": false,
@@ -568,7 +753,12 @@
     "id": "hist-055",
     "topic": "nationalism",
     "question": "When did the Congress split between Moderates & Radicals?",
-    "options": ["1907", "1885", "1924", "1916"],
+    "options": [
+      "1907",
+      "1885",
+      "1924",
+      "1916"
+    ],
     "answer": 0,
     "explanation": "The Congress split into Moderates and Radicals at the Surat session in 1907.",
     "verified": false,
@@ -578,7 +768,12 @@
     "id": "hist-056",
     "topic": "british-rule",
     "question": "The Morley-Minto Reforms introduced communal electorate in:",
-    "options": ["1809", "1909", "1919", "1935"],
+    "options": [
+      "1809",
+      "1909",
+      "1919",
+      "1935"
+    ],
     "answer": 1,
     "explanation": "The Morley-Minto Reforms of 1909 introduced separate electorates.",
     "verified": false,
@@ -588,7 +783,12 @@
     "id": "hist-057",
     "topic": "nationalism",
     "question": "The newspapers New India and The Common Weal were associated with:",
-    "options": ["Annie Bajaj", "B.G. Tilak", "Lajpat Rai", "Annie Besant"],
+    "options": [
+      "Annie Bajaj",
+      "B.G. Tilak",
+      "Lajpat Rai",
+      "Annie Besant"
+    ],
     "answer": 3,
     "explanation": "Annie Besant was associated with New India and The Common Weal.",
     "verified": false,
@@ -598,7 +798,12 @@
     "id": "hist-058",
     "topic": "freedom",
     "question": "Arrest of which of the following leaders sparked off an agitation in Amritsar culminating in the massacre of Jallianwala Bagh?",
-    "options": ["Mahatma Gandhi", "Lajpat Rai", "Dr Satyapal and Saifuddin Kitchlew", "Ali Brothers"],
+    "options": [
+      "Mahatma Gandhi",
+      "Lajpat Rai",
+      "Dr Satyapal and Saifuddin Kitchlew",
+      "Ali Brothers"
+    ],
     "answer": 2,
     "explanation": "The arrest of Dr Satyapal and Saifuddin Kitchlew sparked the Amritsar agitation.",
     "verified": false,
@@ -608,7 +813,12 @@
     "id": "hist-059",
     "topic": "freedom",
     "question": "The Gandhi-Irwin Pact led to the suspension of which national movement?",
-    "options": ["Non-Cooperation Movement", "Bardoli Satyagraha", "Champaran Satyagraha", "Civil Disobedience Movement"],
+    "options": [
+      "Non-Cooperation Movement",
+      "Bardoli Satyagraha",
+      "Champaran Satyagraha",
+      "Civil Disobedience Movement"
+    ],
     "answer": 3,
     "explanation": "The Gandhi-Irwin Pact led to the suspension of the Civil Disobedience Movement.",
     "verified": false,
@@ -618,7 +828,12 @@
     "id": "hist-060",
     "topic": "world",
     "question": "The March on Rome is related to which dictator?",
-    "options": ["Adolf Hitler", "Mussolini", "Napoleon", "Winston Churchill"],
+    "options": [
+      "Adolf Hitler",
+      "Mussolini",
+      "Napoleon",
+      "Winston Churchill"
+    ],
     "answer": 1,
     "explanation": "The March on Rome was led by Mussolini and helped him come to power in Italy.",
     "verified": false,
@@ -628,7 +843,12 @@
     "id": "hist-061",
     "topic": "civics",
     "question": "Identify the exclusive powers of the Rajya Sabha: P: Can introduce a new All India Service; Q: Can impeach the President; R: Can never be dissolved as a whole; S: Can introduce a Money Bill.",
-    "options": ["P and Q", "R and S", "P and R", "Q and S"],
+    "options": [
+      "P and Q",
+      "R and S",
+      "P and R",
+      "Q and S"
+    ],
     "answer": 2,
     "explanation": "The Rajya Sabha can create new All India Services and is a permanent body, but money bills originate only in the Lok Sabha.",
     "verified": true,
@@ -638,7 +858,12 @@
     "id": "hist-063",
     "topic": "civics",
     "question": "Given details of a few Indian citizens: W is 34 and a Professor in a Government College; X is 35 and has taken up citizenship of the United States of America; Y is 27 and a reputed sportsperson; Z is 36 and a scientist. Select the person who fulfils the eligibility criteria to become the President of India.",
-    "options": ["W", "X", "Y", "Z"],
+    "options": [
+      "W",
+      "X",
+      "Y",
+      "Z"
+    ],
     "answer": 3,
     "explanation": "The President must be a citizen and at least 35 years old; Z meets the criteria, while W and Y are too young and X is not an Indian citizen.",
     "verified": true,
@@ -648,7 +873,12 @@
     "id": "hist-065",
     "topic": "civics",
     "question": "Choose the correct option to replace the underlined word: The Union ministers are collectively responsible to the Prime Minister.",
-    "options": ["Lok Sabha", "Rajya Sabha", "President", "Speaker"],
+    "options": [
+      "Lok Sabha",
+      "Rajya Sabha",
+      "President",
+      "Speaker"
+    ],
     "answer": 0,
     "explanation": "The Council of Ministers is collectively responsible to the Lok Sabha.",
     "verified": true,
@@ -658,7 +888,12 @@
     "id": "hist-066",
     "topic": "civics",
     "question": "Residents of Jodhpur got married and later separated. The matter was placed before the Lok Adalat Family Court, where counselling helped the parties agree to live together and withdraw their divorce petition. Which advantage of the Lok Adalat is highlighted?",
-    "options": ["Saves money", "Speedy justice", "Works on the spirit of compromise", "Reduces the burden on High Courts"],
+    "options": [
+      "Saves money",
+      "Speedy justice",
+      "Works on the spirit of compromise",
+      "Reduces the burden on High Courts"
+    ],
     "answer": 2,
     "explanation": "Lok Adalats encourage settlement through compromise and counselling.",
     "verified": true,
@@ -683,7 +918,12 @@
     "id": "hist-068",
     "topic": "nationalism",
     "question": "Arrange the following events in chronological order: 1. The Dandi March 2. The Second Round Table Conference 3. The Simon Commission.",
-    "options": ["3-1-2", "1-3-2", "3-2-1", "2-1-3"],
+    "options": [
+      "3-1-2",
+      "1-3-2",
+      "3-2-1",
+      "2-1-3"
+    ],
     "answer": 0,
     "explanation": "The Simon Commission came first, then the Dandi March, and then the Second Round Table Conference.",
     "verified": true,
@@ -708,7 +948,12 @@
     "id": "hist-070",
     "topic": "world",
     "question": "Identify the cities most affected by American action in World War II.",
-    "options": ["Rome, Berlin", "Tokyo, Berlin", "Hiroshima, Nagasaki", "Tokyo, Rome"],
+    "options": [
+      "Rome, Berlin",
+      "Tokyo, Berlin",
+      "Hiroshima, Nagasaki",
+      "Tokyo, Rome"
+    ],
     "answer": 2,
     "explanation": "The United States dropped atomic bombs on Hiroshima and Nagasaki.",
     "verified": true,
@@ -763,7 +1008,12 @@
     "id": "hist-077",
     "topic": "civics",
     "question": "District Judge : ___ cases :: Sessions Judge : Criminal Cases",
-    "options": ["Advisory", "Civil", "Constitutional", "Appellate"],
+    "options": [
+      "Advisory",
+      "Civil",
+      "Constitutional",
+      "Appellate"
+    ],
     "answer": 1,
     "explanation": "The District Judge hears civil cases, while the Sessions Judge hears criminal cases.",
     "verified": true,
@@ -788,7 +1038,12 @@
     "id": "hist-079",
     "topic": "civics",
     "question": "The government of Country X has introduced a law similar to the Ilbert Bill introduced in 1883. Who will be impacted by this Bill?",
-    "options": ["The Farmers", "The Artisans", "The Soldiers", "The Judges"],
+    "options": [
+      "The Farmers",
+      "The Artisans",
+      "The Soldiers",
+      "The Judges"
+    ],
     "answer": 3,
     "explanation": "The Ilbert Bill concerned the jurisdiction and powers of Indian judges.",
     "verified": true,
@@ -813,7 +1068,12 @@
     "id": "hist-082",
     "topic": "nationalism",
     "question": "Your school has organized a poster-making competition on the topic 'Education empowerment for Girls in India'. Which leader would MOST LIKELY be part of the poster?",
-    "options": ["Surendranath Banerjee", "Pherozeshah Mehta", "Dadabhai Naoroji", "Jyotiba Phule"],
+    "options": [
+      "Surendranath Banerjee",
+      "Pherozeshah Mehta",
+      "Dadabhai Naoroji",
+      "Jyotiba Phule"
+    ],
     "answer": 3,
     "explanation": "Jyotiba Phule worked for women's education and social reform.",
     "verified": true,
@@ -823,10 +1083,465 @@
     "id": "hist-083",
     "topic": "freedom",
     "question": "Read the description and identify the person: He established the Forward Bloc and coined the slogan 'Delhi Chalo'.",
-    "options": ["Mahatma Gandhi", "Subash Chandra Bose", "Bal Gangadhar Tilak", "Dadabhai Naoroji"],
+    "options": [
+      "Mahatma Gandhi",
+      "Subash Chandra Bose",
+      "Bal Gangadhar Tilak",
+      "Dadabhai Naoroji"
+    ],
     "answer": 1,
     "explanation": "Subhash Chandra Bose founded the Forward Bloc and gave the slogan 'Delhi Chalo'.",
     "verified": true,
     "source": "icse-class-10-specimen-history-and-civics-hcg-p1-t25-501-2025.pdf"
+  },
+  {
+    "id": "hist-084",
+    "topic": "civics",
+    "question": "The salaries and allowances of the Union Ministers are decided by the:",
+    "options": [
+      "Parliament",
+      "Finance Minister",
+      "President",
+      "Prime Minister"
+    ],
+    "answer": 0,
+    "explanation": "The Union Parliament determines salaries and allowances of ministers and MPs under the Constitution.",
+    "verified": true,
+    "source": "icse-class-10-history-2024-board"
+  },
+  {
+    "id": "hist-085",
+    "topic": "civics",
+    "question": "Cabinet : inner core :: _______________ : junior-most ministers",
+    "options": [
+      "Ministers of State",
+      "Deputy Ministers",
+      "Council of Ministers",
+      "State Ministers"
+    ],
+    "answer": 1,
+    "explanation": "They form the third and lowest tier of ministers, assisting senior ministers and not attending Cabinet meetings.",
+    "verified": true,
+    "source": "icse-class-10-history-2027-specimen"
+  },
+  {
+    "id": "hist-086",
+    "topic": "civics",
+    "question": "The strength of the Lok Sabha is 550. On a particular day, 50 members are present and the Speaker adjourns the House. Identify the MOST LIKELY reason:",
+    "options": [
+      "Disorder in the House",
+      "Lack of quorum",
+      "Breach of privilege",
+      "Contempt of the House"
+    ],
+    "answer": 1,
+    "explanation": "Quorum is 1/10th of total strength (1/10 of 550 = 55). With only 50 present, the House cannot transact business.",
+    "verified": true,
+    "source": "icse-class-10-history-2024-board"
+  },
+  {
+    "id": "hist-087",
+    "topic": "civics",
+    "question": "Choose the correct option to replace the underlined word: The Council of Ministers is individually responsible to the Lok Sabha.",
+    "options": [
+      "Prime Minister",
+      "Rajya Sabha",
+      "President",
+      "Speaker"
+    ],
+    "answer": 2,
+    "explanation": "Individual responsibility is to the President (ministers hold office during the pleasure of the President); collective responsibility is to the Lok Sabha.",
+    "verified": true,
+    "source": "icse-class-10-history-2027-specimen"
+  },
+  {
+    "id": "hist-088",
+    "topic": "civics",
+    "question": "Ravi, a college student, was taken into police custody without being told the reasons and was not produced before a magistrate within 24 hours. His parents moved the Supreme Court requesting the police produce him. Which writ will be issued?",
+    "options": [
+      "Habeas Corpus",
+      "Certiorari",
+      "Prohibition",
+      "Mandamus"
+    ],
+    "answer": 0,
+    "explanation": "Literally 'to have the body'; it protects personal liberty by ordering unlawful detainees to be produced before the court.",
+    "verified": true,
+    "source": "icse-class-10-history-2027-specimen"
+  },
+  {
+    "id": "hist-089",
+    "topic": "nationalism",
+    "question": "Assertion (A): The Muslim League was formed in 1906.\nReason (R): The Congress split into two factions in 1907.",
+    "options": [
+      "(A) is true and (R) is false.",
+      "(A) is false and (R) is true.",
+      "Both (A) and (R) are true, and (R) is the correct explanation of (A).",
+      "Both (A) and (R) are true, but (R) is not the correct explanation of (A)."
+    ],
+    "answer": 3,
+    "explanation": "The Surat Split happened in 1907, a year after the League's formation in December 1906.",
+    "verified": true,
+    "source": "icse-class-10-history-2027-specimen"
+  },
+  {
+    "id": "hist-090",
+    "topic": "freedom",
+    "question": "Identify the correct chronological order of the following events:\n1. The Dandi March\n2. The Second Round Table Conference\n3. The Simon Commission",
+    "options": [
+      "3–1–2",
+      "1–3–2",
+      "3–2–1",
+      "2–1–3"
+    ],
+    "answer": 0,
+    "explanation": "Simon Commission (appointed 1927, arrived 1928) → Dandi March (1930) → Second Round Table Conference (1931).",
+    "verified": true,
+    "source": "icse-class-10-history-2027-specimen"
+  },
+  {
+    "id": "hist-091",
+    "topic": "civics",
+    "question": "Mira notices children writing on the newly painted apartment walls. Inspired by the Early Nationalists, which approach is she MOST LIKELY to follow?",
+    "options": [
+      "Fight with the children",
+      "Write a letter to the welfare association highlighting the problem",
+      "Paint all the dirty walls herself",
+      "Boycott the families of the children"
+    ],
+    "answer": 1,
+    "explanation": "Early Nationalists used Constitutional Agitation (3 Ps: Petitions, Prayers, Protests).",
+    "verified": true,
+    "source": "icse-class-10-history-2027-specimen"
+  },
+  {
+    "id": "hist-092",
+    "topic": "civics",
+    "question": "Choose the correct match:\n1. Militarism — A. Intense pride in one's nation\n2. Alliance System — B. Glorification of military power\n3. Nationalism — C. Division of nations into rival groups",
+    "options": [
+      "1–B, 2–C, 3–A",
+      "1–A, 2–B, 3–C",
+      "1–C, 2–B, 3–A",
+      "1–B, 2–A, 3–C"
+    ],
+    "answer": 0,
+    "explanation": "1–B, 2–C, 3–A.",
+    "verified": true,
+    "source": "icse-class-10-history-2027-specimen"
+  },
+  {
+    "id": "hist-093",
+    "topic": "world",
+    "question": "Which UN agency provides technical advice, equipment, and funds to preserve historical monuments and prepares the World Heritage List?",
+    "options": [
+      "UNESCO",
+      "UNICEF",
+      "WHO",
+      "UNDP"
+    ],
+    "answer": 0,
+    "explanation": "United Nations Educational, Scientific and Cultural Organization.",
+    "verified": true,
+    "source": "icse-class-10-history-2027-specimen"
+  },
+  {
+    "id": "hist-094",
+    "topic": "nationalism",
+    "question": "Who among the following is NOT an Assertive Nationalist leader?",
+    "options": [
+      "Bipin Chandra Pal",
+      "Dadabhai Naoroji",
+      "Lala Lajpat Rai",
+      "Bal Gangadhar Tilak"
+    ],
+    "answer": 1,
+    "explanation": "He was an Early Nationalist ('Grand Old Man of India'). Lal-Bal-Pal were the Assertive Nationalists.",
+    "verified": true,
+    "source": "icse-class-10-history-2027-specimen"
+  },
+  {
+    "id": "hist-095",
+    "topic": "civics",
+    "question": "Read the description: A global conflict broke out in Europe in the early 20th century, driven by rival alliances and imperialism, and reshaped old empires. Its immediate cause was _______________.",
+    "options": [
+      "Formation of alliances",
+      "Annexation of Austria",
+      "Imperialism",
+      "Sarajevo Crisis"
+    ],
+    "answer": 3,
+    "explanation": "Assassination of Archduke Francis Ferdinand on 28 June 1914 triggered World War I.",
+    "verified": true,
+    "source": "icse-class-10-history-2027-specimen"
+  },
+  {
+    "id": "hist-096",
+    "topic": "world",
+    "question": "Which of the following countries does NOT hold veto power as a permanent member of the UN Security Council?",
+    "options": [
+      "China",
+      "Japan",
+      "Russia",
+      "Britain"
+    ],
+    "answer": 1,
+    "explanation": "The five permanent members (P5) with veto power are USA, UK, France, Russia, and China.",
+    "verified": true,
+    "source": "icse-class-10-history-2027-specimen"
+  },
+  {
+    "id": "hist-097",
+    "topic": "civics",
+    "question": "Identify the correct pair:",
+    "options": [
+      "Surendranath Banerjee – Assertive Nationalist",
+      "Raja Ram Mohan Roy – Delhi Durbar",
+      "Dadabhai Naoroji – First President of Congress",
+      "Jyotiba Phule – Women's Education"
+    ],
+    "answer": 3,
+    "explanation": "Jyotiba Phule – Women's Education (W.C. Bonnerjee was the first President of the INC; Lord Lytton held the 1877 Delhi Durbar).",
+    "verified": true,
+    "source": "icse-class-10-history-2027-specimen"
+  },
+  {
+    "id": "hist-098",
+    "topic": "freedom",
+    "question": "Which leader founded the Forward Bloc in May 1939 and gave the call 'Delhi Chalo' to the Indian National Army?",
+    "options": [
+      "Mahatma Gandhi",
+      "Subhash Chandra Bose",
+      "Bipin Chandra Pal",
+      "Jawaharlal Nehru"
+    ],
+    "answer": 1,
+    "explanation": "Founded Forward Bloc on 3 May 1939 and led the INA.",
+    "verified": true,
+    "source": "icse-class-10-history-2027-specimen"
+  },
+  {
+    "id": "hist-099",
+    "topic": "civics",
+    "question": "An ordinance has to be approved by Parliament within _______________ weeks of reassembly.",
+    "options": [
+      "Two",
+      "Three",
+      "Six",
+      "Eight"
+    ],
+    "answer": 2,
+    "explanation": "Six weeks.",
+    "verified": true,
+    "source": "icse-class-10-history-2023-board"
+  },
+  {
+    "id": "hist-100",
+    "topic": "freedom",
+    "question": "Civil Cases : Court of District Judge :: Criminal Cases : _______________",
+    "options": [
+      "Revenue Court",
+      "Family Court",
+      "Sessions Court",
+      "Commissioner's Court"
+    ],
+    "answer": 2,
+    "explanation": "Sessions Court.",
+    "verified": true,
+    "source": "icse-class-10-history-2024-board"
+  },
+  {
+    "id": "hist-101",
+    "topic": "civics",
+    "question": "A major natural calamity occurred and the opposition wants the House to set aside all other business to discuss it. Which motion should be moved?",
+    "options": [
+      "Adjournment Motion",
+      "No-confidence Motion",
+      "Confidence Motion",
+      "Censure Motion"
+    ],
+    "answer": 0,
+    "explanation": "Adjournment Motion.",
+    "verified": true,
+    "source": "icse-class-10-history-2023-board"
+  },
+  {
+    "id": "hist-102",
+    "topic": "civics",
+    "question": "Who is eligible for appointment as a High Court Judge?\nP (65): Distinguished jurist · Q (61): HC Advocate for 10 yrs · R (67): HC Advocate for 5 yrs · S (56): Judicial office for 10 yrs",
+    "options": [
+      "P and R",
+      "Q and S",
+      "R and P",
+      "Q and R"
+    ],
+    "answer": 1,
+    "explanation": "Q and S (under 62, 10 years judicial office or HC advocate).",
+    "verified": true,
+    "source": "icse-class-10-history-2024-board"
+  },
+  {
+    "id": "hist-103",
+    "topic": "civics",
+    "question": "When the Supreme Court reviews its own judgement to remove an error, it exercises _______________ jurisdiction.",
+    "options": [
+      "Advisory",
+      "Revisory",
+      "Original",
+      "Appellate"
+    ],
+    "answer": 1,
+    "explanation": "Revisory jurisdiction.",
+    "verified": true,
+    "source": "icse-class-10-history-2023-board"
+  },
+  {
+    "id": "hist-104",
+    "topic": "civics",
+    "question": "During a hung Parliament with no clear majority, the President appoints the Prime Minister using _______________ power.",
+    "options": [
+      "Legislative",
+      "Executive",
+      "Discretionary",
+      "Judicial"
+    ],
+    "answer": 2,
+    "explanation": "Discretionary power.",
+    "verified": true,
+    "source": "icse-class-10-history-2024-board"
+  },
+  {
+    "id": "hist-105",
+    "topic": "freedom",
+    "question": "Assertion (A): Forward Bloc aimed to abolish the Zamindari System.\nReason (R): Subhash Chandra Bose wanted to establish a socialist state.",
+    "options": [
+      "(A) is true but (R) is false",
+      "(R) is the reason for (A)",
+      "Both (A) and (R) are false",
+      "Only (R) is true, (A) is false"
+    ],
+    "answer": 1,
+    "explanation": "R is the reason for A.",
+    "verified": true,
+    "source": "icse-class-10-history-2024-board"
+  },
+  {
+    "id": "hist-106",
+    "topic": "civics",
+    "question": "The _______________ aimed to introduce equality between British and Indian judges.",
+    "options": [
+      "Vernacular Press Act",
+      "Gagging Act",
+      "Indian Universities Act",
+      "Ilbert Bill"
+    ],
+    "answer": 3,
+    "explanation": "Ilbert Bill (1883).",
+    "verified": true,
+    "source": "icse-class-10-history-2024-board"
+  },
+  {
+    "id": "hist-107",
+    "topic": "freedom",
+    "question": "The Rowlatt Act (1919) was called the 'Black Act' because Indians:",
+    "options": [
+      "could not possess arms",
+      "could not export goods",
+      "could be arrested without a warrant",
+      "could be sent overseas"
+    ],
+    "answer": 2,
+    "explanation": "could be arrested without a warrant.",
+    "verified": true,
+    "source": "icse-class-10-history-2024-board"
+  },
+  {
+    "id": "hist-108",
+    "topic": "civics",
+    "question": "People protested against the _______________ because it had seven British members and no Indian representation.",
+    "options": [
+      "Simon Commission",
+      "Lucknow Pact",
+      "Ilbert Bill",
+      "Cabinet Mission"
+    ],
+    "answer": 0,
+    "explanation": "Simon Commission (1927–28).",
+    "verified": true,
+    "source": "icse-class-10-history-2023-board"
+  },
+  {
+    "id": "hist-109",
+    "topic": "world",
+    "question": "Who organised the Grand Delhi Durbar of 1877?",
+    "options": [
+      "Lord Curzon",
+      "Lord Canning",
+      "Lord Lytton",
+      "Lord Dalhousie"
+    ],
+    "answer": 2,
+    "explanation": "Lord Lytton.",
+    "verified": true,
+    "source": "icse-class-10-history-2024-board"
+  },
+  {
+    "id": "hist-110",
+    "topic": "civics",
+    "question": "Identify the odd one out among the objectives of the Indian National Army:",
+    "options": [
+      "Organise provisional government of Free India",
+      "Total mobilisation of Indian manpower & money",
+      "Unity, faith and sacrifice",
+      "Train and organise public opinion in the country"
+    ],
+    "answer": 3,
+    "explanation": "Train and organise public opinion in the country (this was an Early Nationalist/INC aim).",
+    "verified": true,
+    "source": "icse-class-10-history-2024-board"
+  },
+  {
+    "id": "hist-111",
+    "topic": "civics",
+    "question": "Which leader's contribution MUST be mentioned in a speech on the abolition of Sati (1829)?",
+    "options": [
+      "Raja Rammohan Roy",
+      "W.C. Bonnerjee",
+      "Bipin Chandra Pal",
+      "Jyotiba Phule"
+    ],
+    "answer": 0,
+    "explanation": "Raja Rammohan Roy.",
+    "verified": true,
+    "source": "icse-class-10-history-2024-board"
+  },
+  {
+    "id": "hist-112",
+    "topic": "civics",
+    "question": "Identify the principle of Panchsheel:",
+    "options": [
+      "Mutual non-aggression",
+      "Regulate armaments",
+      "Take action against aggressor",
+      "Recommend admission of members"
+    ],
+    "answer": 0,
+    "explanation": "Mutual non-aggression.",
+    "verified": true,
+    "source": "icse-class-10-history-2024-board"
+  },
+  {
+    "id": "hist-113",
+    "topic": "world",
+    "question": "Which immediate event sparked the beginning of the Second World War in September 1939?",
+    "options": [
+      "Hitler's policy of Imperialism",
+      "Hitler's attack on Poland",
+      "Hitler's annexation of Austria",
+      "Hitler's attack on Czechoslovakia"
+    ],
+    "answer": 1,
+    "explanation": "Hitler's attack on Poland (1 September 1939).",
+    "verified": true,
+    "source": "icse-class-10-history-2024-board"
   }
 ]

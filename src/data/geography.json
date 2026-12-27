@@ -553,5 +553,500 @@
     "explanation": "Neem soap is not suitable for composting.",
     "verified": false,
     "source": "502 HCG2 - QP.pdf"
+  },
+  {
+    "id": "geo-038",
+    "topic": "climate",
+    "question": "Which of the following cities receives LESS rainfall between June and September?",
+    "options": [
+      "Kochi",
+      "Goa",
+      "Mumbai",
+      "Chennai"
+    ],
+    "answer": 3,
+    "explanation": "It lies on the Coromandel Coast in the rain-shadow region of the Western Ghats during the South-West Monsoon and receives most of its rain in Oct–Dec from the North-East Monsoon.",
+    "verified": true,
+    "source": "icse-class-10-geography-2027-specimen"
+  },
+  {
+    "id": "geo-039",
+    "topic": "soil",
+    "question": "Black soil : Maharashtra :: Red soil : _______________",
+    "options": [
+      "Uttar Pradesh",
+      "Bihar",
+      "Odisha",
+      "Punjab"
+    ],
+    "answer": 2,
+    "explanation": "Red soil is widely found across the crystalline rock regions of Odisha, Tamil Nadu, Karnataka, and Chhattisgarh; UP, Bihar, and Punjab are predominantly alluvial.",
+    "verified": true,
+    "source": "icse-class-10-geography-2027-specimen"
+  },
+  {
+    "id": "geo-040",
+    "topic": "forests",
+    "question": "Which of the following is NOT a characteristic feature of Tropical Evergreen Forests?",
+    "options": [
+      "Dense undergrowth",
+      "Pure stands of trees",
+      "Layered structure",
+      "Hardwood timber"
+    ],
+    "answer": 1,
+    "explanation": "Tropical Evergreen forests have mixed species in the same area (making commercial lumbering difficult); pure stands are typical of coniferous/mountain forests or plantations.",
+    "verified": true,
+    "source": "icse-class-10-geography-2027-specimen"
+  },
+  {
+    "id": "geo-041",
+    "topic": "agriculture",
+    "question": "Assertion (A): Intensive farming is mostly carried out with manual labour.\nReason (R): The landholdings in intensive farming are very small.",
+    "options": [
+      "Both (A) and (R) are true, and (R) is the correct explanation of (A).",
+      "Both (A) and (R) are true, but (R) is NOT the correct explanation of (A).",
+      "(A) is true, but (R) is false.",
+      "(A) is false, but (R) is true."
+    ],
+    "answer": 0,
+    "explanation": "Small, fragmented plots make heavy machinery uneconomical, so farmers rely mainly on family/manual labour.",
+    "verified": true,
+    "source": "icse-class-10-geography-2027-specimen"
+  },
+  {
+    "id": "geo-042",
+    "topic": "water",
+    "question": "Which of the following methods is directly used for recharging underground water?",
+    "options": [
+      "Shelter belt",
+      "Plugging gullies",
+      "Percolation pit",
+      "Tube-well"
+    ],
+    "answer": 2,
+    "explanation": "A rainwater harvesting pit filled with gravel/sand lets surface runoff seep down to recharge aquifers; shelter belts and gully plugging prevent soil erosion, and tube-wells extract water.",
+    "verified": true,
+    "source": "icse-class-10-geography-2027-specimen"
+  },
+  {
+    "id": "geo-043",
+    "topic": "agriculture",
+    "question": "Which state is the leading producer of jute in India?",
+    "options": [
+      "Karnataka",
+      "West Bengal",
+      "Andhra Pradesh",
+      "Gujarat"
+    ],
+    "answer": 1,
+    "explanation": "The Ganga–Brahmaputra delta provides fertile alluvial soil, hot humid climate, and abundant soft water for retting.",
+    "verified": true,
+    "source": "icse-class-10-geography-2027-specimen"
+  },
+  {
+    "id": "geo-044",
+    "topic": "industry",
+    "question": "Which of the following is NOT a public sector iron and steel plant?",
+    "options": [
+      "Tata Steel",
+      "Bhilai Steel Plant",
+      "Visakhapatnam Steel Plant",
+      "Rourkela Steel Plant"
+    ],
+    "answer": 0,
+    "explanation": "It is a private sector plant; Bhilai, Rourkela, and Visakhapatnam are government-owned.",
+    "verified": true,
+    "source": "icse-class-10-geography-2027-specimen"
+  },
+  {
+    "id": "geo-045",
+    "topic": "transport",
+    "question": "Which mode of transport is BEST suited to send fresh flowers quickly from Bengaluru to New Delhi?",
+    "options": [
+      "Roadways",
+      "Airways",
+      "Railways",
+      "Waterways"
+    ],
+    "answer": 1,
+    "explanation": "Fast and ideal for highly perishable, light, high-value cargo over long distances.",
+    "verified": true,
+    "source": "icse-class-10-geography-2027-specimen"
+  },
+  {
+    "id": "geo-046",
+    "topic": "waste",
+    "question": "Which of the following wastes takes the LONGEST time to degrade naturally?",
+    "options": [
+      "Cotton cloth",
+      "Jute bag",
+      "Paper sheet",
+      "Plastic bag"
+    ],
+    "answer": 3,
+    "explanation": "Non-biodegradable synthetic polymer that persists in the environment for hundreds of years.",
+    "verified": true,
+    "source": "icse-class-10-geography-2027-specimen"
+  },
+  {
+    "id": "geo-047",
+    "topic": "climate",
+    "question": "Assertion (A): Kochi experiences a smaller annual range of temperature than Delhi.\nReason (R): Kochi lies near the sea and experiences a maritime climate, whereas Delhi has a continental climate.",
+    "options": [
+      "Both (A) and (R) are true, and (R) is the correct explanation of (A).",
+      "Both (A) and (R) are true, but (R) is NOT the correct explanation of (A).",
+      "(A) is true, but (R) is false.",
+      "(A) is false, but (R) is true."
+    ],
+    "answer": 0,
+    "explanation": "Proximity to the sea moderates Kochi's temperature throughout the year, keeping its annual range small compared to inland Delhi.",
+    "verified": true,
+    "source": "icse-class-10-geography-2024"
+  },
+  {
+    "id": "geo-048",
+    "topic": "climate",
+    "question": "The pre-monsoon thunderstorms known as 'Kal Baisakhi' (Nor'westers) occur mainly in:",
+    "options": [
+      "Kerala and Karnataka",
+      "West Bengal and Assam",
+      "Rajasthan and Gujarat",
+      "Punjab and Haryana"
+    ],
+    "answer": 1,
+    "explanation": "Kal Baisakhi (Nor'westers) are hot-season local winds bringing sudden rain and thunderstorms to West Bengal and Assam, beneficial for jute and tea.",
+    "verified": true,
+    "source": "icse-class-10-geography-2025"
+  },
+  {
+    "id": "geo-049",
+    "topic": "climate",
+    "question": "Which local wind blows across the Northern Plains of India during the hot dry summer months of May and June?",
+    "options": [
+      "Mango showers",
+      "Cherry blossoms",
+      "Western disturbances",
+      "Loo"
+    ],
+    "answer": 3,
+    "explanation": "The Loo is a strong, hot, dry westerly wind blowing over the Northern Plains in May and June, often causing heatstroke.",
+    "verified": true,
+    "source": "icse-class-10-geography-2023"
+  },
+  {
+    "id": "geo-050",
+    "topic": "soil",
+    "question": "Black soil (Regur soil) is considered 'self-ploughing' primarily because:",
+    "options": [
+      "It is carried down from mountains by rivers.",
+      "It develops deep cracks when dry, aiding aeration.",
+      "It is formed by intense leaching in heavy rainfall.",
+      "It contains high amounts of gravel and pebbles."
+    ],
+    "answer": 1,
+    "explanation": "Clayey black soil swells when wet and shrinks to form deep cracks when dry, naturally aerating the soil (self-ploughing).",
+    "verified": true,
+    "source": "icse-class-10-geography-2024"
+  },
+  {
+    "id": "geo-051",
+    "topic": "soil",
+    "question": "Which of the following correctly distinguishes Khadar from Bhangar alluvial soil?",
+    "options": [
+      "Khadar is older and contains kankar nodules; Bhangar is newer.",
+      "Khadar is newer, fine-grained, and more fertile; Bhangar is older and coarser.",
+      "Khadar is formed in situ from basalt; Bhangar is wind-deposited.",
+      "Khadar is reddish due to iron oxide; Bhangar is black."
+    ],
+    "answer": 1,
+    "explanation": "Khadar is newer alluvial soil replenished every year by floods and is more fertile; Bhangar is older alluvium found on higher terraces with kankar nodules.",
+    "verified": true,
+    "source": "icse-class-10-geography-2025"
+  },
+  {
+    "id": "geo-052",
+    "topic": "soil",
+    "question": "Which soil conservation method is BEST suited for preventing erosion on steep hill slopes?",
+    "options": [
+      "Overgrazing",
+      "Shifting cultivation",
+      "Terrace farming",
+      "Open dumping"
+    ],
+    "answer": 2,
+    "explanation": "Terrace farming cuts broad flat steps across hill slopes, slowing down surface runoff and preventing soil erosion.",
+    "verified": true,
+    "source": "icse-class-10-geography-2024"
+  },
+  {
+    "id": "geo-053",
+    "topic": "forests",
+    "question": "Pneumatophores (breathing roots) that rise above the waterlogged mud are a characteristic feature of:",
+    "options": [
+      "Tropical Desert forests",
+      "Tropical Deciduous forests",
+      "Mountain (Montane) forests",
+      "Littoral (Mangrove) forests"
+    ],
+    "answer": 3,
+    "explanation": "Mangrove/Littoral trees such as Sundari grow in saline, marshy tidal flats and develop pneumatophores to absorb oxygen from the air.",
+    "verified": true,
+    "source": "icse-class-10-geography-2024"
+  },
+  {
+    "id": "geo-054",
+    "topic": "forests",
+    "question": "Assertion (A): Trees in Tropical Deciduous forests shed their leaves for about 6–8 weeks in the dry summer.\nReason (R): Shedding leaves helps the trees conserve moisture during the dry season.",
+    "options": [
+      "Both (A) and (R) are true, and (R) is the correct explanation of (A).",
+      "Both (A) and (R) are true, but (R) is NOT the correct explanation of (A).",
+      "(A) is true, but (R) is false.",
+      "(A) is false, but (R) is true."
+    ],
+    "answer": 0,
+    "explanation": "Deciduous (monsoon) trees drop their leaves in the dry hot season to reduce transpiration and conserve water.",
+    "verified": true,
+    "source": "icse-class-10-geography-2025"
+  },
+  {
+    "id": "geo-055",
+    "topic": "forests",
+    "question": "Read the pairs and identify the one that is correctly matched:\nP — Tropical Desert — Babool;\nQ — Littoral — Teak;\nR — Tropical Evergreen — Cactus;\nS — Tropical Deciduous — Sundari.",
+    "options": [
+      "P",
+      "Q",
+      "R",
+      "S"
+    ],
+    "answer": 0,
+    "explanation": "Babool (acacia) is a xerophytic tree of Tropical Desert forests; Teak is deciduous, Cactus is desert, and Sundari is littoral/mangrove.",
+    "verified": true,
+    "source": "icse-class-10-geography-2025"
+  },
+  {
+    "id": "geo-056",
+    "topic": "forests",
+    "question": "What is the main objective of 'Social Forestry'?",
+    "options": [
+      "Clearing forest land for urban housing",
+      "Growing trees on public and community lands to meet local needs for fuelwood and fodder",
+      "Converting natural forests into monoculture mines",
+      "Banning all agricultural activities in river plains"
+    ],
+    "answer": 1,
+    "explanation": "Social forestry involves local communities planting trees on barren, fallow, and common lands to supply fuel, fodder, and timber while conserving the environment.",
+    "verified": true,
+    "source": "icse-class-10-geography-2023"
+  },
+  {
+    "id": "geo-057",
+    "topic": "water",
+    "question": "Which traditional rainwater harvesting system is practised in Ladakh?",
+    "options": [
+      "Johad",
+      "Kere",
+      "Surangam",
+      "Zing"
+    ],
+    "answer": 3,
+    "explanation": "Zings are small tanks in Ladakh that collect melted glacier water. Johads are in Rajasthan, Surangam in Kerala, and Kere in Karnataka.",
+    "verified": true,
+    "source": "icse-class-10-geography-2025"
+  },
+  {
+    "id": "geo-058",
+    "topic": "water",
+    "question": "Why is drip irrigation considered the most efficient modern method of irrigation in arid regions?",
+    "options": [
+      "It floods the entire field quickly using open channels.",
+      "It delivers water slowly directly to the plant roots, minimizing evaporation and runoff.",
+      "It requires no pipes or maintenance at all.",
+      "It can only be used for paddy cultivation."
+    ],
+    "answer": 1,
+    "explanation": "Drip irrigation supplies water drop by drop right at the root zone through perforated pipes, drastically reducing evaporation and water loss.",
+    "verified": true,
+    "source": "icse-class-10-geography-2024"
+  },
+  {
+    "id": "geo-059",
+    "topic": "water",
+    "question": "Assertion (A): Tank irrigation is widely practised in Peninsular India (Deccan Plateau).\nReason (R): The underlying hard, impervious rock prevents easy percolation of rainwater and natural depressions allow storage.",
+    "options": [
+      "(A) is true, but (R) is false.",
+      "(A) is false, but (R) is true.",
+      "Both (A) and (R) are true, and (R) is the correct explanation of (A).",
+      "Both (A) and (R) are true, but (R) is NOT the correct explanation of (A)."
+    ],
+    "answer": 2,
+    "explanation": "Hard crystalline rocks in Peninsular India make digging wells and canals difficult while preventing seepage, making tanks ideal in natural depressions.",
+    "verified": true,
+    "source": "icse-class-10-geography-2025"
+  },
+  {
+    "id": "geo-060",
+    "topic": "agriculture",
+    "question": "The process of separating cotton fibres from their seeds is known as:",
+    "options": [
+      "Retting",
+      "Ratooning",
+      "Withering",
+      "Ginning"
+    ],
+    "answer": 3,
+    "explanation": "Ginning removes seeds from raw cotton lint. Retting is for jute, ratooning for sugarcane, and withering for tea.",
+    "verified": true,
+    "source": "icse-class-10-geography-2024"
+  },
+  {
+    "id": "geo-061",
+    "topic": "industry",
+    "question": "Which variety of iron ore is known as 'black ore' and contains the highest percentage of metallic iron (about 70%)?",
+    "options": [
+      "Haematite",
+      "Limonite",
+      "Magnetite",
+      "Siderite"
+    ],
+    "answer": 2,
+    "explanation": "Magnetite is the best quality iron ore with ~70–72% iron content and strong magnetic properties.",
+    "verified": true,
+    "source": "icse-class-10-geography-2024"
+  },
+  {
+    "id": "geo-062",
+    "topic": "transport",
+    "question": "The Golden Quadrilateral Super Highway project connects which four metropolitan cities of India?",
+    "options": [
+      "Delhi, Mumbai, Chennai, and Kolkata",
+      "Delhi, Bengaluru, Hyderabad, and Pune",
+      "Srinagar, Kanyakumari, Silchar, and Porbandar",
+      "Mumbai, Kochi, Chennai, and Visakhapatnam"
+    ],
+    "answer": 0,
+    "explanation": "The Golden Quadrilateral links Delhi, Mumbai, Chennai, and Kolkata, reducing travel time and boosting trade between the four major metros.",
+    "verified": true,
+    "source": "icse-class-10-geography-2024"
+  },
+  {
+    "id": "geo-063",
+    "topic": "transport",
+    "question": "National Waterway 1 (NW-1) runs between Prayagraj (Allahabad) and Haldia along which river system?",
+    "options": [
+      "Brahmaputra",
+      "Ganga–Bhagirathi–Hooghly",
+      "Godavari–Krishna",
+      "Narmada–Tapi"
+    ],
+    "answer": 1,
+    "explanation": "NW-1 is India's longest inland waterway, stretching 1,620 km along the Ganga–Bhagirathi–Hooghly river system.",
+    "verified": true,
+    "source": "icse-class-10-geography-2025"
+  },
+  {
+    "id": "geo-064",
+    "topic": "transport",
+    "question": "Which mode of transport is the cheapest for carrying heavy and bulky goods over long distances?",
+    "options": [
+      "Airways",
+      "Roadways",
+      "Pipelines",
+      "Waterways"
+    ],
+    "answer": 3,
+    "explanation": "Waterways require no track maintenance and have the lowest fuel cost per tonne-kilometre, making them cheapest for heavy, bulky cargo.",
+    "verified": true,
+    "source": "icse-class-10-geography-2023"
+  },
+  {
+    "id": "geo-065",
+    "topic": "transport",
+    "question": "The East–West Corridor of the National Highways Development Project connects:",
+    "options": [
+      "Srinagar to Kanyakumari",
+      "Silchar to Porbandar",
+      "Kolkata to Amritsar",
+      "Mumbai to Guwahati"
+    ],
+    "answer": 1,
+    "explanation": "The East–West Corridor connects Silchar (Assam) to Porbandar (Gujarat); the North–South Corridor connects Srinagar to Kanyakumari.",
+    "verified": true,
+    "source": "icse-class-10-geography-2025"
+  },
+  {
+    "id": "geo-066",
+    "topic": "waste",
+    "question": "Carrying a reusable cloth bag while shopping to avoid taking single-use plastic bags is the best example of which 'R' of waste management?",
+    "options": [
+      "Recycle",
+      "Reduce",
+      "Reprocess",
+      "Recover"
+    ],
+    "answer": 1,
+    "explanation": "Avoiding unnecessary single-use items reduces the total volume of waste generated at source.",
+    "verified": true,
+    "source": "icse-class-10-geography-2024"
+  },
+  {
+    "id": "geo-067",
+    "topic": "waste",
+    "question": "Assertion (A): Waste segregation at source into biodegradable and non-biodegradable bins is essential.\nReason (R): It makes composting organic waste and recycling dry materials safer and more efficient.",
+    "options": [
+      "Both (A) and (R) are true, and (R) is the correct explanation of (A).",
+      "Both (A) and (R) are true, but (R) is NOT the correct explanation of (A).",
+      "(A) is true, but (R) is false.",
+      "(A) is false, but (R) is true."
+    ],
+    "answer": 0,
+    "explanation": "Separating wet and dry waste at source prevents contamination, allowing wet waste to be composted and dry waste to be recycled effectively.",
+    "verified": true,
+    "source": "icse-class-10-geography-2025"
+  },
+  {
+    "id": "geo-068",
+    "topic": "general",
+    "question": "On a Survey of India topographic map (G43S10 series) with Representative Fraction (RF) 1 : 50,000, a distance of 6 cm on the map represents what actual distance on the ground?",
+    "options": [
+      "1.5 km",
+      "3 km",
+      "6 km",
+      "30 km"
+    ],
+    "answer": 1,
+    "explanation": "RF 1 : 50,000 means 1 cm = 50,000 cm = 500 m = 0.5 km (or 2 cm = 1 km). Therefore, 6 cm = 6 × 0.5 km = 3 km.",
+    "verified": true,
+    "source": "icse-class-10-geography-2024"
+  },
+  {
+    "id": "geo-069",
+    "topic": "general",
+    "question": "What is the standard contour interval on a 1 : 50,000 Survey of India topographic sheet?",
+    "options": [
+      "10 metres",
+      "20 metres",
+      "50 metres",
+      "100 metres"
+    ],
+    "answer": 1,
+    "explanation": "Standard 1 : 50,000 Survey of India toposheets use a contour interval of 20 metres (with thicker index contours every 100 metres).",
+    "verified": true,
+    "source": "icse-class-10-geography-2025"
+  },
+  {
+    "id": "geo-070",
+    "topic": "general",
+    "question": "On a topographic map, a 'fire line' is best described as:",
+    "options": [
+      "A raised metalled road built across a seasonal stream",
+      "A narrow rocky channel found in arid regions",
+      "An international boundary demarcated by pillars",
+      "A cleared strip of land in a forest made to prevent the spread of forest fires"
+    ],
+    "answer": 3,
+    "explanation": "A fire line is a cleared path cut through forested areas to act as a barrier that stops forest fires from spreading. A raised road across a stream is a causeway.",
+    "verified": true,
+    "source": "icse-class-10-geography-2024"
   }
 ]
