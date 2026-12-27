@@ -91,6 +91,8 @@ Only answered questions are written to stats, mastery, mistakes, and the leaderb
 - **Physical Education** (Code 721 — 100m theory, 2 hrs; all 6 games & SVG courts; notes no new 2027 specimen)
 - **Mathematics** (Code 511 / T27 511 — 80m, 3 hrs; compiled 2017–2027 syllabus-matched paper with formatted fractions/matrices, 9 SVG diagrams, full step-by-step solutions & Syllabus Audit appendix)
 
+Clicking **Refresh Paper** inside `/papers/` runs a deterministic seeded reshuffler (`public/papers/generator.js`) backed by `public/papers/data/syllabus-rules.js` and `public/papers/data/reshuffle-pool.js` (314 real 2023–2026 ICSE MCQs exported from `src/data/*.json`). It enforces each subject's 2027-compatible year window, cuts any discontinued/out-of-syllabus items, swaps in equal-mark replacements to preserve exact `80/80` (`100/100` for PE) marks, shows the generation seed & blended years, and lets you restore the original compiled set in one click. Re-run `node scripts/build-papers-pool.mjs` after adding new MCQs to `src/data/`.
+
 ## Weekly summary
 
 The home page's **This week** card shows the last seven local days: questions answered, accuracy, active days, a small day-by-day bar chart, and the subjects practised. It also counts mistake and retry practice, so it reflects everything you did rather than only scored sessions.
