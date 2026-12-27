@@ -97,6 +97,15 @@
             <button id="timer-reading" class="tool-btn ghost" type="button" title="Set 15-minute reading timer">15m Read</button>
             <button id="timer-reset" class="tool-btn ghost" type="button" title="Reset timer">Reset</button>
           </div>
+          <button id="refresh-paper" class="tool-btn refresh" type="button" title="Reshuffle a fresh 2027-syllabus-matched paper keeping exact 80/100 marks">
+            <svg class="refresh-icon" viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M21 12a9 9 0 0 0-9-9 9.75 9.75 0 0 0-6.74 2.74L3 8" />
+              <path d="M3 3v5h5" />
+              <path d="M3 12a9 9 0 0 0 9 9 9.75 9.75 0 0 0 6.74-2.74L21 16" />
+              <path d="M16 16h5v5" />
+            </svg>
+            <span>Refresh Paper</span>
+          </button>
           <button id="toggle-all-answers" class="tool-btn secondary" type="button">Show All Answers</button>
           <a id="json-paper-link" class="tool-btn ghost" href="json/history.json" target="_blank" rel="noopener noreferrer" title="Open raw JSON for this subject paper">JSON ↗</a>
           <button id="print-paper" class="tool-btn primary" type="button">Print Paper</button>
@@ -143,6 +152,9 @@
   <script src="data/hindi.js"></script>
   <script src="data/pe.js"></script>
   <script src="data/maths.js"></script>
+  <script src="data/syllabus-rules.js"></script>
+  <script src="data/reshuffle-pool.js"></script>
+  <script src="generator.js"></script>
   <script src="app.js"></script>
 </body>
 </html>

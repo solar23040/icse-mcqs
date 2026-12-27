@@ -13,6 +13,8 @@
     allAnswersOpen: false,
     mcqChoices: {}, // key -> chosen option index
     openAnswers: {}, // key -> boolean
+    generatedPapers: {}, // subjectId -> { paperSet, report }
+    generationCounts: {}, // subjectId -> number
     timer: {
       secondsLeft: 120 * 60,
       running: false,
@@ -38,6 +40,7 @@
     timerToggle: document.getElementById("timer-toggle"),
     timerReading: document.getElementById("timer-reading"),
     timerReset: document.getElementById("timer-reset"),
+    refreshBtn: document.getElementById("refresh-paper"),
     toggleAllBtn: document.getElementById("toggle-all-answers"),
     jsonPaperLink: document.getElementById("json-paper-link"),
     printBtn: document.getElementById("print-paper"),
@@ -94,6 +97,8 @@
   }
 
   function getCurrentSet() {
+    const gen = state.generatedPapers[state.subject];
+    if (gen && gen.paperSet) return gen.paperSet;
     const paper = getCurrentPaper();
     if (!paper || !paper.sets || !paper.sets.length) return null;
     if (state.setIndex >= paper.sets.length) state.setIndex = 0;
@@ -510,6 +515,41 @@
         `
         : "";
 
+    const activeGen = state.generatedPapers[state.subject];
+    const genBannerHtml =
+      activeGen && activeGen.report
+        ? (() => {
+            const r = activeGen.report;
+            const yearsTxt = r.yearsUsed && r.yearsUsed.length ? r.yearsUsed.join(", ") : "2023–2027";
+            const trimTxt =
+              r.trimmedItems.length > 0
+                ? `Cut ${r.trimmedItems.length} out-of-syllabus item${r.trimmedItems.length === 1 ? "" : "s"} & replaced ${r.replacedCount} to keep exactly ${r.targetMarks} marks`
+                : `0 out-of-syllabus items found in pool · Exact ${r.targetMarks} / ${r.targetMarks} marks preserved`;
+            const poolNote = r.totalMcqPool > 0 ? ` · ${r.totalMcqPool}-MCQ pool` : "";
+            return `
+              <div class="gen-banner" role="status">
+                <div class="gen-banner-info">
+                  <div class="gen-banner-title">
+                    Refreshed Paper #${r.generationNumber}
+                    <span class="gen-badge">Seed ${escapeHtml(r.seedHex)}</span>
+                    <span class="gen-badge">${r.attemptedMarks} / ${r.targetMarks} Marks</span>
+                    <span class="gen-badge">${escapeHtml(r.windowLabel)}</span>
+                  </div>
+                  <div class="gen-banner-meta">
+                    Blended from years: <strong>${escapeHtml(yearsTxt)}</strong>${escapeHtml(poolNote)} · ${escapeHtml(trimTxt)}
+                  </div>
+                  ${
+                    r.minorChangesCut && r.minorChangesCut.length
+                      ? `<div class="gen-banner-cuts"><strong>2027 Guardrails:</strong> ${escapeHtml(r.minorChangesCut.slice(0, 3).join(" · "))}</div>`
+                      : ""
+                  }
+                </div>
+                <button type="button" class="tool-btn secondary" id="restore-original-btn">Restore Original</button>
+              </div>
+            `;
+          })()
+        : "";
+
     el.paperContainer.innerHTML = `
       <header class="paper-masthead">
         <p class="masthead-kicker">ICSE Class 10 · 2027 Board Examination Practice · ${escapeHtml(set.label)}</p>
@@ -521,6 +561,8 @@
         </div>
         <div class="${specClass}">${escapeHtml(paper.specimenNote)}</div>
       </header>
+
+      ${genBannerHtml}
 
       <div class="instructions-box">
         <h3>General Instructions</h3>
@@ -535,6 +577,15 @@
       ${emptyNotice}
       ${auditHtml}
     `;
+
+    const restoreBtn = document.getElementById("restore-original-btn");
+    if (restoreBtn) {
+      restoreBtn.addEventListener("click", () => {
+        delete state.generatedPapers[state.subject];
+        state.allAnswersOpen = false;
+        renderPaper();
+      });
+    }
 
     const clearBtn = document.getElementById("clear-filter-btn");
     if (clearBtn) {
@@ -709,10 +760,36 @@
       const btn = e.target.closest(".set-btn");
       if (!btn) return;
       const idx = parseInt(btn.dataset.setIdx, 10);
-      if (isNaN(idx) || idx === state.setIndex) return;
+      if (isNaN(idx)) return;
+      delete state.generatedPapers[state.subject];
       state.setIndex = idx;
       renderPaper();
     });
+
+    if (el.refreshBtn) {
+      el.refreshBtn.addEventListener("click", () => {
+        const paper = getCurrentPaper();
+        if (!paper || !window.ICSEPaperGenerator) return;
+
+        const nextCount = (state.generationCounts[state.subject] || 0) + 1;
+        state.generationCounts[state.subject] = nextCount;
+        state.sourceFilter = "all";
+        el.sourceFilter.value = "all";
+        state.allAnswersOpen = false;
+
+        const result = window.ICSEPaperGenerator.generatePaper(paper, state.subject, nextCount);
+        state.generatedPapers[state.subject] = result;
+
+        // Spin icon briefly for crisp tactile feedback
+        el.refreshBtn.classList.remove("spinning");
+        void el.refreshBtn.offsetWidth;
+        el.refreshBtn.classList.add("spinning");
+        setTimeout(() => el.refreshBtn && el.refreshBtn.classList.remove("spinning"), 420);
+
+        renderPaper();
+        window.scrollTo({ top: 0, behavior: "smooth" });
+      });
+    }
 
     el.sourceFilter.addEventListener("change", () => {
       state.sourceFilter = el.sourceFilter.value;
