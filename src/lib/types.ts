@@ -3,11 +3,14 @@ export type Subject =
   | 'economics'
   | 'geography'
   | 'maths'
+  | 'english-lang'
   | 'english-lit'
   | 'physics'
   | 'chemistry'
+  | 'biology'
   | 'computer-applications'
-  | 'physical-education';
+  | 'physical-education'
+  | 'mass-media';
 
 export interface Question {
   id: string;

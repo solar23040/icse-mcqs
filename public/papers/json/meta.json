@@ -247,6 +247,106 @@
           "url": "https://collegedunia.com/articles/e-898-icse-board-class-10-2026-physical-education-group-iii-section-a-question-paper-with-solutions"
         }
       ]
+    },
+    {
+      "id": "physics",
+      "name": "Physics",
+      "code": "Science Paper 1 · Code 521",
+      "group": "Group II (Science)",
+      "examDate": "Mon, 8 Mar 2027 · 10:15 AM",
+      "marks": "80 Theory + 20 Internal",
+      "duration": "2 hrs (+15m read)",
+      "has2027Specimen": true,
+      "specimenStatus": "Official 2027 Specimen + Draft Marking Scheme",
+      "pattern": "Sec A (40m compulsory: Q1 15 MCQs + Q2 15m + Q3 5×2m) · Sec B (40m: any 4 of 6 Qs, 3+3+4m)",
+      "officialLinks": [
+        {
+          "label": "CISCE 2027 Specimen Portal",
+          "url": "https://cisce.org/specimen-question-papers-icse-class-x-2027/"
+        },
+        {
+          "label": "Solved 2027 Specimen (KnowledgeBoat)",
+          "url": "https://www.knowledgeboat.com/learn/icse-class-10-physics-previous-year-question-papers/solutions/m0Mxw/specimen-2027"
+        },
+        {
+          "label": "2027 Specimen Guide (AglaSem)",
+          "url": "https://schools.aglasem.com/icse-class-10-model-paper-physics/"
+        }
+      ]
+    },
+    {
+      "id": "chemistry",
+      "name": "Chemistry",
+      "code": "Science Paper 2 · Code 522",
+      "group": "Group II (Science)",
+      "examDate": "Fri, 12 Mar 2027 · 10:15 AM",
+      "marks": "80 Theory + 20 Internal",
+      "duration": "2 hrs (+15m read)",
+      "has2027Specimen": true,
+      "specimenStatus": "Official 2027 Specimen + Draft Marking Scheme",
+      "pattern": "Sec A (40m compulsory: Q1 15 MCQs + Q2 5×5m) · Sec B (40m: any 4 of 6 Qs, 10m each)",
+      "officialLinks": [
+        {
+          "label": "CISCE 2027 Specimen Portal",
+          "url": "https://cisce.org/specimen-question-papers-icse-class-x-2027/"
+        },
+        {
+          "label": "Solved 2027 Specimen (KnowledgeBoat)",
+          "url": "https://www.knowledgeboat.com/learn/icse-class-10-chemistry-previous-year-question-papers/solutions/kJQ9Z/specimen-2027"
+        },
+        {
+          "label": "2027 Specimen Overview (Future Topper)",
+          "url": "https://www.futuretopper.in/icse-and-isc/class-10-chemistry-specimen-paper"
+        }
+      ]
+    },
+    {
+      "id": "biology",
+      "name": "Biology",
+      "code": "Science Paper 3 · Code 523",
+      "group": "Group II (Science)",
+      "examDate": "Mon, 15 Mar 2027 · 10:15 AM",
+      "marks": "80 Theory + 20 Internal",
+      "duration": "2 hrs (+15m read)",
+      "has2027Specimen": true,
+      "specimenStatus": "Official 2027 Specimen + Draft Marking Scheme",
+      "pattern": "Sec A (40m compulsory: Q1 15 MCQs + Q2 5×5m) · Sec B (40m: any 4 of 6 Qs, 10m each)",
+      "officialLinks": [
+        {
+          "label": "CISCE 2027 Specimen Portal",
+          "url": "https://cisce.org/specimen-question-papers-icse-class-x-2027/"
+        },
+        {
+          "label": "Solved 2027 Specimen (KnowledgeBoat)",
+          "url": "https://www.knowledgeboat.com/learn/icse-class-10-biology-previous-year-question-papers/solutions/JMvpy/specimen-2027"
+        },
+        {
+          "label": "2027 Specimen Overview (Future Topper)",
+          "url": "https://www.futuretopper.in/icse-and-isc/class-10-biology-specimen-paper"
+        }
+      ]
+    },
+    {
+      "id": "mass-media",
+      "name": "Mass Media & Communication",
+      "code": "Group III Sec A · Code 901",
+      "group": "Group III (Elective)",
+      "examDate": "Wed, 17 Mar 2027 · 10:15 AM",
+      "marks": "100 Theory + 100 Internal",
+      "duration": "2 hrs (+15m read)",
+      "has2027Specimen": true,
+      "specimenStatus": "Official CISCE Group III (Code 901) Pattern",
+      "pattern": "Sec A (40m compulsory: Q1 20 MCQs + Q2–Q3 ten 2m Qs) · Sec B (60m: any 4 of 6 Qs, 5+5+5m)",
+      "officialLinks": [
+        {
+          "label": "2027 Specimen (AglaSem)",
+          "url": "https://schools.aglasem.com/icse-class-10-model-paper-mass-media-communication/"
+        },
+        {
+          "label": "2026 Paper Summary (CollegeDunia)",
+          "url": "https://collegedunia.com/articles/e-898-icse-board-class-10-2026-mass-media-and-communication-group-iii-section-a-question-paper-with-solutions"
+        }
+      ]
     }
   ],
   "past10YearsNote": "Past 10 years span 2016–2026 (note: 2021 board exams were cancelled during COVID-19; 2022 was conducted in two semesters — Semester 1 MCQ and Semester 2 descriptive; full annual board papers resumed from 2023 onward).",

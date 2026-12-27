@@ -1,0 +1,722 @@
+[
+  {
+    "id": "lang-001",
+    "topic": "comprehension",
+    "question": "Choose the correct meaning of 'avoided' as used in: 'There was no danger if you avoided pneumonia.'",
+    "options": ["steering clear away", "a huge hole or gap", "to not include", "stayed away from"],
+    "answer": 3,
+    "explanation": "In context, 'avoided pneumonia' means stayed away from / prevented contracting it.",
+    "verified": true,
+    "source": "icse-class-10-specimen-english-lang-2027"
+  },
+  {
+    "id": "lang-002",
+    "topic": "comprehension",
+    "question": "Choose the correct meaning of 'following' as used in: 'I could see he was not following me.'",
+    "options": ["running after", "paying attention", "distracted", "one after another"],
+    "answer": 1,
+    "explanation": "While reading aloud, 'not following' means not paying attention to or understanding the story.",
+    "verified": true,
+    "source": "icse-class-10-specimen-english-lang-2027"
+  },
+  {
+    "id": "lang-003",
+    "topic": "comprehension",
+    "question": "Which word means the OPPOSITE of 'concluded'?",
+    "options": ["evidently", "commenced", "waiting", "relaxed"],
+    "answer": 1,
+    "explanation": "'Commenced' means started or began — the antonym of 'concluded' (ended).",
+    "verified": true,
+    "source": "icse-class-10-specimen-english-lang-2027"
+  },
+  {
+    "id": "lang-004",
+    "topic": "synthesis",
+    "question": "Join without using and, but or so: 'He picked up the bundle. He walked away.'",
+    "options": [
+      "He picked up the bundle and walked away.",
+      "Packing up the bundle, he walked away.",
+      "Picking up the bundle, he walked away.",
+      "He walked away by picking up the bundle."
+    ],
+    "answer": 2,
+    "explanation": "The present participle 'Picking up' cleanly joins the two sequential actions with the same subject.",
+    "verified": true,
+    "source": "icse-class-10-english-lang-2026"
+  },
+  {
+    "id": "lang-005",
+    "topic": "synthesis",
+    "question": "Join without using and, but or so: 'Ravi is not a technician. Ravi is not a musician.'",
+    "options": [
+      "Ravi is both a technician also a musician.",
+      "Ravi is neither a technician nor a musician.",
+      "Besides not being a technician, Ravi is a musician.",
+      "Ravi is not a musician but a technician."
+    ],
+    "answer": 1,
+    "explanation": "The correlative conjunction 'neither ... nor' joins two negative facts accurately.",
+    "verified": true,
+    "source": "icse-class-10-english-lang-2026"
+  },
+  {
+    "id": "lang-006",
+    "topic": "synthesis",
+    "question": "Join without using and, but or so: 'Tanya is extremely polite. We like her.'",
+    "options": [
+      "Tanya is extremely polite but we like her.",
+      "We like Tanya despite her being extremely polite.",
+      "Tanya's extremely polite ways make us like her.",
+      "We like Tanya because she is extremely polite."
+    ],
+    "answer": 3,
+    "explanation": "'because' clearly expresses the cause-and-effect relationship between politeness and liking her.",
+    "verified": true,
+    "source": "icse-class-10-english-lang-2026"
+  },
+  {
+    "id": "lang-007",
+    "topic": "synthesis",
+    "question": "Join without using and, but or so: 'The construction started on time. It was delayed due to the bad weather.'",
+    "options": [
+      "Although the construction started on time, it was delayed due to the bad weather.",
+      "Since the construction started on time, it was delayed due to the bad weather.",
+      "The construction started on time, so it was delayed due to the bad weather.",
+      "The construction started on time, as well as got delayed due to the bad weather."
+    ],
+    "answer": 0,
+    "explanation": "'Although' accurately conveys the contrast between starting on time and later delay.",
+    "verified": true,
+    "source": "icse-class-10-english-lang-2026"
+  },
+  {
+    "id": "lang-008",
+    "topic": "transformation",
+    "question": "Samudragupta was one of the greatest of the Indian kings. (End with: …Samudragupta.)",
+    "options": [
+      "No other king is as great as Samudragupta.",
+      "All other kings are greater than Samudragupta.",
+      "Very few Indian kings were as great as Samudragupta.",
+      "Some Indian kings are greatest as Samudragupta."
+    ],
+    "answer": 2,
+    "explanation": "'One of the + superlative' converts to 'Very few ... were as + positive + as ...'.",
+    "verified": true,
+    "source": "icse-class-10-english-lang-2026"
+  },
+  {
+    "id": "lang-009",
+    "topic": "transformation",
+    "question": "One should keep one's promises. (Begin with: Promises…)",
+    "options": [
+      "Promises should keep one.",
+      "One's promises are not meant to be kept.",
+      "Promises should be kept.",
+      "Promises are one's to keep."
+    ],
+    "answer": 2,
+    "explanation": "Passive voice drops the indefinite subject 'one' and uses 'should be + past participle'.",
+    "verified": true,
+    "source": "icse-class-10-english-lang-2026"
+  },
+  {
+    "id": "lang-010",
+    "topic": "transformation",
+    "question": "He said, “I have passed the examination.” (Begin: He said that…)",
+    "options": [
+      "He said that he had passed the examination.",
+      "He said that he passed the examination.",
+      "He said that he has passed the examination.",
+      "He said that he will pass the examination."
+    ],
+    "answer": 0,
+    "explanation": "In reported speech after past reporting verb 'said', present perfect 'have passed' shifts to past perfect 'had passed'.",
+    "verified": true,
+    "source": "icse-class-10-english-lang-2026"
+  },
+  {
+    "id": "lang-011",
+    "topic": "transformation",
+    "question": "He finished his exercise and put his books away. (Begin: Having…)",
+    "options": [
+      "Having his books put away, he exercised.",
+      "Having put his books away, he finished his exercise.",
+      "Having finished his exercise, he put his books away.",
+      "Having to finish his exercise, he put his books away."
+    ],
+    "answer": 2,
+    "explanation": "The perfect participle 'Having finished' preserves the exact order of completed action followed by putting books away.",
+    "verified": true,
+    "source": "icse-class-10-english-lang-2026"
+  },
+  {
+    "id": "lang-012",
+    "topic": "transformation",
+    "question": "Unless she practises every day, she will not be able to meet her goal. (Begin with: If…)",
+    "options": [
+      "If she practises every day, she will be able to meet her goal.",
+      "If she practises every day, she will not be able to meet her goal.",
+      "If she does not practise every day, her goal will be met.",
+      "If she practises every day, her goal will not be met."
+    ],
+    "answer": 0,
+    "explanation": "'Unless X, not Y' is logically equivalent to 'If X, Y'.",
+    "verified": true,
+    "source": "icse-class-10-english-lang-2026"
+  },
+  {
+    "id": "lang-013",
+    "topic": "transformation",
+    "question": "Rashmi was too late to hear the first speech. (Use: …so…that…)",
+    "options": [
+      "Rashmi was so late for the first speech.",
+      "Rashmi was so late that she could hear the first speech.",
+      "Rashmi is so late that she cannot hear the first speech.",
+      "Rashmi was so late that she could not hear the first speech."
+    ],
+    "answer": 3,
+    "explanation": "Past tense 'was' matches 'could not hear' when converting 'too ... to'.",
+    "verified": true,
+    "source": "icse-class-10-english-lang-2026"
+  },
+  {
+    "id": "lang-014",
+    "topic": "transformation",
+    "question": "There is a slight difference between the two shades. (Use: 'different')",
+    "options": [
+      "The slight difference is between two shades.",
+      "The two shades are slightly different.",
+      "The slightly different shades are between two.",
+      "The two different shades are slightly different."
+    ],
+    "answer": 1,
+    "explanation": "Noun phrase 'slight difference' transforms cleanly into adverb + adjective 'slightly different'.",
+    "verified": true,
+    "source": "icse-class-10-english-lang-2026"
+  },
+  {
+    "id": "lang-015",
+    "topic": "transformation",
+    "question": "Dr. Shetty is a professor and a research scientist. (Begin with: Not only…)",
+    "options": [
+      "Not only was Dr. Shetty a professor but also a research scientist.",
+      "Not only is Dr. Shetty a professor as well as a research scientist.",
+      "Dr. Shetty is both a professor and research scientist.",
+      "Not only is Dr. Shetty a professor but also a research scientist."
+    ],
+    "answer": 3,
+    "explanation": "Beginning with 'Not only' requires subject-verb inversion ('is Dr. Shetty') paired with 'but also'.",
+    "verified": true,
+    "source": "icse-class-10-english-lang-2026"
+  },
+  {
+    "id": "lang-016",
+    "topic": "prepositions",
+    "question": "He acted according _____ my instructions.",
+    "options": ["with", "to", "for", "from"],
+    "answer": 1,
+    "explanation": "The fixed prepositional phrase is 'according to'.",
+    "verified": true,
+    "source": "icse-class-10-english-lang-2026"
+  },
+  {
+    "id": "lang-017",
+    "topic": "prepositions",
+    "question": "I have not seen Sonia _____ last May.",
+    "options": ["for", "from", "since", "during"],
+    "answer": 2,
+    "explanation": "'since' is used with a specific starting point in time ('last May') with the present perfect tense.",
+    "verified": true,
+    "source": "icse-class-10-english-lang-2026"
+  },
+  {
+    "id": "lang-018",
+    "topic": "prepositions",
+    "question": "Ms. Sharma refused to buy a new car because the cost was _____ her means.",
+    "options": ["beside", "under", "beyond", "without"],
+    "answer": 2,
+    "explanation": "The idiomatic phrase 'beyond one's means' indicates something unaffordable.",
+    "verified": true,
+    "source": "icse-class-10-english-lang-2026"
+  },
+  {
+    "id": "lang-019",
+    "topic": "prepositions",
+    "question": "They scaled up the wall _____ means of a rope.",
+    "options": ["with", "by", "through", "over"],
+    "answer": 1,
+    "explanation": "The fixed phrase is 'by means of'.",
+    "verified": true,
+    "source": "icse-class-10-english-lang-2026"
+  },
+  {
+    "id": "lang-020",
+    "topic": "prepositions",
+    "question": "Father patted Jai _____ his back for his good results.",
+    "options": ["over", "at", "on", "upon"],
+    "answer": 2,
+    "explanation": "We say 'pat someone on the back'.",
+    "verified": true,
+    "source": "icse-class-10-english-lang-2026"
+  },
+  {
+    "id": "lang-021",
+    "topic": "prepositions",
+    "question": "Gina has a great passion _____ classical music.",
+    "options": ["for", "in", "to", "with"],
+    "answer": 0,
+    "explanation": "The noun 'passion' takes the preposition 'for'.",
+    "verified": true,
+    "source": "icse-class-10-english-lang-2026"
+  },
+  {
+    "id": "lang-022",
+    "topic": "grammar",
+    "question": "Neither the captain nor the players _____ happy with the umpire's decision.",
+    "options": ["was", "were", "has been", "is"],
+    "answer": 1,
+    "explanation": "With 'neither ... nor', the verb agrees with the nearer subject ('players', plural → 'were').",
+    "verified": true,
+    "source": "icse-class-10-english-lang-2025"
+  },
+  {
+    "id": "lang-023",
+    "topic": "grammar",
+    "question": "Hardly had the train arrived _____ the passengers rushed out.",
+    "options": ["than", "when", "then", "while"],
+    "answer": 1,
+    "explanation": "'Hardly / Scarcely ... when' is the correct correlative pair (unlike 'No sooner ... than').",
+    "verified": true,
+    "source": "icse-class-10-english-lang-2024"
+  },
+  {
+    "id": "lang-024",
+    "topic": "grammar",
+    "question": "No sooner did the bell ring _____ the students ran into the playground.",
+    "options": ["when", "than", "then", "before"],
+    "answer": 1,
+    "explanation": "'No sooner' is always paired with 'than'.",
+    "verified": true,
+    "source": "icse-class-10-english-lang-2025"
+  },
+  {
+    "id": "lang-025",
+    "topic": "grammar",
+    "question": "By the time we reached the station, the train _____ already left.",
+    "options": ["has", "have", "had", "was"],
+    "answer": 2,
+    "explanation": "Past perfect ('had left') shows the earlier of two past events.",
+    "verified": true,
+    "source": "icse-class-10-english-lang-2024"
+  },
+  {
+    "id": "lang-026",
+    "topic": "grammar",
+    "question": "If I _____ you, I would apologise immediately.",
+    "options": ["am", "was", "were", "had been"],
+    "answer": 2,
+    "explanation": "The unreal/hypothetical conditional uses the subjunctive 'were' for all subjects.",
+    "verified": true,
+    "source": "icse-class-10-english-lang-2025"
+  },
+  {
+    "id": "lang-027",
+    "topic": "transformation",
+    "question": "As soon as the teacher entered, the class fell silent. (Begin with: No sooner…)",
+    "options": [
+      "No sooner the teacher entered than the class fell silent.",
+      "No sooner did the teacher enter than the class fell silent.",
+      "No sooner had the teacher entered when the class fell silent.",
+      "No sooner did the teacher entered than the class fell silent."
+    ],
+    "answer": 1,
+    "explanation": "'No sooner' triggers inversion ('did the teacher enter' — base verb after 'did') and pairs with 'than'.",
+    "verified": true,
+    "source": "icse-class-10-english-lang-2024"
+  },
+  {
+    "id": "lang-028",
+    "topic": "transformation",
+    "question": "He is too proud to admit his mistake. (Use: …so…that…)",
+    "options": [
+      "He is so proud that he can admit his mistake.",
+      "He is so proud that he cannot admit his mistake.",
+      "He is so proud that he could not admit his mistake.",
+      "He was so proud that he cannot admit his mistake."
+    ],
+    "answer": 1,
+    "explanation": "Present tense 'is' requires 'cannot' in the result clause.",
+    "verified": true,
+    "source": "icse-class-10-english-lang-2025"
+  },
+  {
+    "id": "lang-029",
+    "topic": "comprehension",
+    "question": "Which word is closest in meaning to 'reluctant'?",
+    "options": ["eager", "unwilling", "careless", "confident"],
+    "answer": 1,
+    "explanation": "'Reluctant' means hesitant or unwilling to do something.",
+    "verified": true,
+    "source": "icse-class-10-english-lang-2024"
+  },
+  {
+    "id": "lang-030",
+    "topic": "comprehension",
+    "question": "Which phrase correctly replaces the idiomatic verb 'put off' in: 'The match was put off due to rain'?",
+    "options": ["cancelled", "postponed", "started", "enjoyed"],
+    "answer": 1,
+    "explanation": "'Put off' means postponed to a later date or time.",
+    "verified": true,
+    "source": "icse-class-10-english-lang-2025"
+  },
+  {
+    "id": "lang-031",
+    "topic": "grammar",
+    "question": "The principal, along with the teachers, _____ attending the annual conference.",
+    "options": ["is", "are", "were", "have been"],
+    "answer": 0,
+    "explanation": "When subjects are linked by 'along with', 'as well as', or 'together with', the verb agrees with the first subject ('The principal', singular → 'is').",
+    "verified": true,
+    "source": "icse-class-10-english-lang-2025"
+  },
+  {
+    "id": "lang-032",
+    "topic": "grammar",
+    "question": "Each of the participants _____ given a certificate of merit at the ceremony.",
+    "options": ["were", "are", "was", "have been"],
+    "answer": 2,
+    "explanation": "'Each of' takes a singular verb even when followed by a plural noun ('participants').",
+    "verified": true,
+    "source": "icse-class-10-english-lang-2024"
+  },
+  {
+    "id": "lang-033",
+    "topic": "grammar",
+    "question": "If she had studied harder, she _____ the scholarship easily.",
+    "options": ["would win", "will win", "had won", "would have won"],
+    "answer": 3,
+    "explanation": "The third conditional uses 'If + past perfect' in the if-clause and 'would have + past participle' in the main clause.",
+    "verified": true,
+    "source": "icse-class-10-english-lang-2025"
+  },
+  {
+    "id": "lang-034",
+    "topic": "grammar",
+    "question": "My uncle is _____ European tourist who arrived in India _____ hour ago.",
+    "options": ["an, an", "a, an", "a, a", "the, a"],
+    "answer": 1,
+    "explanation": "'European' begins with a consonant 'y' sound (takes 'a'), while 'hour' has a silent 'h' and begins with a vowel sound (takes 'an').",
+    "verified": true,
+    "source": "icse-class-10-english-lang-2024"
+  },
+  {
+    "id": "lang-035",
+    "topic": "grammar",
+    "question": "You _____ not park your vehicle in front of the hospital gate; it is strictly prohibited.",
+    "options": ["might", "need", "must", "would"],
+    "answer": 2,
+    "explanation": "'Must not' expresses strong prohibition or an absolute rule.",
+    "verified": true,
+    "source": "icse-class-10-english-lang-2025"
+  },
+  {
+    "id": "lang-036",
+    "topic": "grammar",
+    "question": "Riya _____ in this library since eight o'clock this morning.",
+    "options": ["is studying", "has been studying", "studied", "was studying"],
+    "answer": 1,
+    "explanation": "An action that began in the past ('since eight o'clock') and is still continuing takes the present perfect continuous tense.",
+    "verified": true,
+    "source": "icse-class-10-english-lang-2024"
+  },
+  {
+    "id": "lang-037",
+    "topic": "grammar",
+    "question": "The manager asked his assistant to _____ the minutes of the meeting carefully.",
+    "options": ["take down", "give up", "turn down", "break into"],
+    "answer": 0,
+    "explanation": "'Take down' means to write down or record notes; 'turn down' means reject, 'give up' means quit, and 'break into' means enter forcibly.",
+    "verified": true,
+    "source": "icse-class-10-english-lang-2025"
+  },
+  {
+    "id": "lang-038",
+    "topic": "prepositions",
+    "question": "All students must abide _____ the rules of the school.",
+    "options": ["with", "by", "to", "for"],
+    "answer": 1,
+    "explanation": "The fixed phrasal preposition with 'abide' meaning obey or follow is 'by'.",
+    "verified": true,
+    "source": "icse-class-10-english-lang-2025"
+  },
+  {
+    "id": "lang-039",
+    "topic": "prepositions",
+    "question": "A wise leader is never blind _____ the suffering of the common people.",
+    "options": ["in", "of", "with", "to"],
+    "answer": 3,
+    "explanation": "'Blind to' means ignoring or unaware of something figuratively (whereas 'blind in' refers to physical sight loss in an eye).",
+    "verified": true,
+    "source": "icse-class-10-english-lang-2024"
+  },
+  {
+    "id": "lang-040",
+    "topic": "prepositions",
+    "question": "The clerk was accused _____ forging his superior's signature.",
+    "options": ["of", "for", "with", "by"],
+    "answer": 0,
+    "explanation": "The verb 'accuse' always takes the preposition 'of' to introduce the charge.",
+    "verified": true,
+    "source": "icse-class-10-english-lang-2025"
+  },
+  {
+    "id": "lang-041",
+    "topic": "prepositions",
+    "question": "My grandmother always preferred walking in the garden _____ watching television.",
+    "options": ["than", "over", "to", "from"],
+    "answer": 2,
+    "explanation": "The verb 'prefer' takes 'to' (never 'than') when comparing two nouns or gerunds.",
+    "verified": true,
+    "source": "icse-class-10-english-lang-2024"
+  },
+  {
+    "id": "lang-042",
+    "topic": "prepositions",
+    "question": "Many villagers died _____ cholera before the medical team arrived.",
+    "options": ["from", "by", "with", "of"],
+    "answer": 3,
+    "explanation": "We use 'die of' for a disease or illness (e.g., cholera, fever, cancer).",
+    "verified": true,
+    "source": "icse-class-10-english-lang-2025"
+  },
+  {
+    "id": "lang-043",
+    "topic": "prepositions",
+    "question": "The coach congratulated the team _____ winning the interstate championship.",
+    "options": ["for", "on", "at", "about"],
+    "answer": 1,
+    "explanation": "The fixed collocation is 'congratulate someone on' an achievement or occasion.",
+    "verified": true,
+    "source": "icse-class-10-english-lang-2024"
+  },
+  {
+    "id": "lang-044",
+    "topic": "synthesis",
+    "question": "Join without using and, but or so: 'The boy won the gold medal. He is my neighbour.'",
+    "options": [
+      "The boy who won the gold medal is my neighbour.",
+      "The boy won the gold medal and he is my neighbour.",
+      "The boy which won the gold medal is my neighbour.",
+      "My neighbour is the boy whose won the gold medal."
+    ],
+    "answer": 0,
+    "explanation": "The relative pronoun 'who' refers to a person and joins the two clauses smoothly without using 'and', 'but', or 'so'.",
+    "verified": true,
+    "source": "icse-class-10-english-lang-2025"
+  },
+  {
+    "id": "lang-045",
+    "topic": "synthesis",
+    "question": "Join without using and, but or so: 'She went to the market. She wanted to buy fresh vegetables.'",
+    "options": [
+      "She went to the market so she wanted to buy fresh vegetables.",
+      "She went to the market because buying fresh vegetables.",
+      "She went to the market to buy fresh vegetables.",
+      "She went to the market for buy fresh vegetables."
+    ],
+    "answer": 2,
+    "explanation": "The infinitive 'to buy' concisely expresses purpose without using 'and', 'but', or 'so'.",
+    "verified": true,
+    "source": "icse-class-10-english-lang-2024"
+  },
+  {
+    "id": "lang-046",
+    "topic": "synthesis",
+    "question": "Join without using and, but or so: 'Do not touch the hot pan. You will burn your hand.'",
+    "options": [
+      "If you touch the hot pan, you will not burn your hand.",
+      "If you touch the hot pan, you will burn your hand.",
+      "Unless you touch the hot pan, you will burn your hand.",
+      "Do not touch the hot pan, so you will burn your hand."
+    ],
+    "answer": 1,
+    "explanation": "'If you touch the hot pan, you will burn your hand' expresses the warning as a clear first conditional sentence.",
+    "verified": true,
+    "source": "icse-class-10-english-lang-2025"
+  },
+  {
+    "id": "lang-047",
+    "topic": "synthesis",
+    "question": "Join without using and, but or so: 'The box is very heavy. I cannot lift it.'",
+    "options": [
+      "The box is very heavy, so I cannot lift it.",
+      "The box is too heavy that I cannot lift it.",
+      "The box is too heavy for me to lift.",
+      "The box is very heavy for me to lift."
+    ],
+    "answer": 2,
+    "explanation": "'too + adjective + for me + to + verb' preserves the original subject 'I' and expresses impossibility.",
+    "verified": true,
+    "source": "icse-class-10-english-lang-2024"
+  },
+  {
+    "id": "lang-048",
+    "topic": "synthesis",
+    "question": "Join without using and, but or so: 'It was raining heavily. The match continued.'",
+    "options": [
+      "It was raining heavily, but the match continued.",
+      "Despite of the heavy rain, the match continued.",
+      "Because of the heavy rain, the match continued.",
+      "In spite of the heavy rain, the match continued."
+    ],
+    "answer": 3,
+    "explanation": "'In spite of' takes a noun phrase ('the heavy rain') to show contrast. Note that 'despite' is never followed by 'of'.",
+    "verified": true,
+    "source": "icse-class-10-english-lang-2025"
+  },
+  {
+    "id": "lang-049",
+    "topic": "synthesis",
+    "question": "Join without using and, but or so: 'This is the village. My grandfather was born here.'",
+    "options": [
+      "This is the village where my grandfather was born.",
+      "This is the village when my grandfather was born.",
+      "This is the village who my grandfather was born.",
+      "This is the village, and my grandfather was born here."
+    ],
+    "answer": 0,
+    "explanation": "The relative adverb 'where' refers to a place ('the village') and joins the clauses accurately.",
+    "verified": true,
+    "source": "icse-class-10-english-lang-2024"
+  },
+  {
+    "id": "lang-050",
+    "topic": "synthesis",
+    "question": "Join without using and, but or so: 'I met a girl yesterday. Her father is an astronaut.'",
+    "options": [
+      "I met a girl yesterday who father is an astronaut.",
+      "I met a girl yesterday whose father is an astronaut.",
+      "I met a girl yesterday whom father is an astronaut.",
+      "I met a girl yesterday and her father is an astronaut."
+    ],
+    "answer": 1,
+    "explanation": "The possessive relative pronoun 'whose' replaces 'her' to link the two sentences.",
+    "verified": true,
+    "source": "icse-class-10-english-lang-2025"
+  },
+  {
+    "id": "lang-051",
+    "topic": "synthesis",
+    "question": "Join without using and, but or so: 'The thief saw the policeman. He ran away immediately.'",
+    "options": [
+      "The thief saw the policeman and ran away immediately.",
+      "Because seeing the policeman, the thief ran away immediately.",
+      "Having ran away, the thief saw the policeman.",
+      "Seeing the policeman, the thief ran away immediately."
+    ],
+    "answer": 3,
+    "explanation": "The present participle 'Seeing' joins two immediate, sequential actions performed by the same subject ('the thief').",
+    "verified": true,
+    "source": "icse-class-10-english-lang-2024"
+  },
+  {
+    "id": "lang-052",
+    "topic": "transformation",
+    "question": "She said to me, “Where are you going?” (Begin with: She asked me…)",
+    "options": [
+      "She asked me where was I going.",
+      "She asked me where I was going.",
+      "She asked me where am I going.",
+      "She asked me that where I was going."
+    ],
+    "answer": 1,
+    "explanation": "In indirect questions, the verb follows the subject ('where I was going'), 'that' is omitted, and the present tense shifts to past.",
+    "verified": true,
+    "source": "icse-class-10-english-lang-2025"
+  },
+  {
+    "id": "lang-053",
+    "topic": "transformation",
+    "question": "As soon as the lights went out, the children began to shout. (Begin with: Hardly…)",
+    "options": [
+      "Hardly the lights went out when the children began to shout.",
+      "Hardly had the lights gone out than the children began to shout.",
+      "Hardly did the lights went out when the children began to shout.",
+      "Hardly had the lights gone out when the children began to shout."
+    ],
+    "answer": 3,
+    "explanation": "'Hardly' triggers inversion with past perfect ('had the lights gone out') and must be paired with 'when', not 'than'.",
+    "verified": true,
+    "source": "icse-class-10-english-lang-2024"
+  },
+  {
+    "id": "lang-054",
+    "topic": "comprehension",
+    "question": "Which word means the OPPOSITE of 'generous'?",
+    "options": ["charitable", "miserly", "courteous", "humble"],
+    "answer": 1,
+    "explanation": "'Miserly' means unwilling to spend or share money, which is the opposite of 'generous'.",
+    "verified": true,
+    "source": "icse-class-10-english-lang-2024"
+  },
+  {
+    "id": "lang-055",
+    "topic": "comprehension",
+    "question": "Choose the correct meaning of 'faint' as used in: 'She heard a faint knock at the door.'",
+    "options": ["dizzy", "unconscious", "barely audible", "angry"],
+    "answer": 2,
+    "explanation": "In this context, 'faint' describes a very weak or barely audible sound.",
+    "verified": true,
+    "source": "icse-class-10-english-lang-2025"
+  },
+  {
+    "id": "lang-056",
+    "topic": "comprehension",
+    "question": "Which word is closest in meaning to 'abundant'?",
+    "options": ["scarce", "plentiful", "fragile", "ordinary"],
+    "answer": 1,
+    "explanation": "'Abundant' means existing or available in large quantities, i.e., 'plentiful'.",
+    "verified": true,
+    "source": "icse-class-10-english-lang-2024"
+  },
+  {
+    "id": "lang-057",
+    "topic": "comprehension",
+    "question": "What does the idiom 'once in a blue moon' mean in: 'He visits his hometown once in a blue moon.'?",
+    "options": ["very rarely", "every single month", "during winter nights", "with great excitement"],
+    "answer": 0,
+    "explanation": "The idiom 'once in a blue moon' means happening very seldom or rarely.",
+    "verified": true,
+    "source": "icse-class-10-english-lang-2025"
+  },
+  {
+    "id": "lang-058",
+    "topic": "comprehension",
+    "question": "Which word means the OPPOSITE of 'ancient'?",
+    "options": ["antique", "historic", "sacred", "modern"],
+    "answer": 3,
+    "explanation": "'Modern' refers to present or recent times, the antonym of 'ancient' (very old).",
+    "verified": true,
+    "source": "icse-class-10-english-lang-2024"
+  },
+  {
+    "id": "lang-059",
+    "topic": "comprehension",
+    "question": "Which word correctly replaces the phrase 'called off' in: 'The strike was called off after talks succeeded.'?",
+    "options": ["extended", "delayed", "cancelled", "announced"],
+    "answer": 2,
+    "explanation": "'Call off' means to cancel a planned event or action.",
+    "verified": true,
+    "source": "icse-class-10-english-lang-2025"
+  },
+  {
+    "id": "lang-060",
+    "topic": "comprehension",
+    "question": "Choose the correct meaning of 'harbour' as used in: 'Do not harbour resentment against your friends.'",
+    "options": ["a place where ships dock", "keep or hold in the mind", "forget completely", "share openly"],
+    "answer": 1,
+    "explanation": "As a verb here, 'harbour' means to keep or nurse a feeling such as resentment over time.",
+    "verified": true,
+    "source": "icse-class-10-english-lang-2025"
+  }
+]

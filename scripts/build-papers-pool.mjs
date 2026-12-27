@@ -11,8 +11,13 @@ const SOURCES = [
   { file: "src/data/economics.json", subjectId: "economics" },
   { file: "src/data/geography.json", subjectId: "geography" },
   { file: "src/data/maths.json", subjectId: "maths" },
+  { file: "src/data/english-lang.json", subjectId: "english-lang" },
   { file: "src/data/english-lit.json", subjectId: "english-lit" },
-  { file: "src/data/physical-education.json", subjectId: "pe" }
+  { file: "src/data/physics.json", subjectId: "physics" },
+  { file: "src/data/chemistry.json", subjectId: "chemistry" },
+  { file: "src/data/biology.json", subjectId: "biology" },
+  { file: "src/data/physical-education.json", subjectId: "pe" },
+  { file: "src/data/mass-media.json", subjectId: "mass-media" }
 ];
 
 function parseSource(rawSource, subjectId) {

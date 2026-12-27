@@ -1,0 +1,577 @@
+[
+  {
+    "id": "mmc-001",
+    "topic": "communication",
+    "question": "The response sent back by the receiver to the sender confirming whether a message was understood is called:",
+    "options": ["Noise", "Channel", "Feedback", "Encoding"],
+    "answer": 2,
+    "explanation": "Feedback completes the communication cycle by letting the sender know how the receiver interpreted the message.",
+    "verified": true,
+    "source": "icse-class-10-mmc-2025"
+  },
+  {
+    "id": "mmc-002",
+    "topic": "communication",
+    "question": "Which communication barrier arises when jargon, unfamiliar vocabulary, or ambiguous words distort meaning?",
+    "options": ["Physical barrier", "Semantic (linguistic) barrier", "Mechanical barrier", "Organisational barrier"],
+    "answer": 1,
+    "explanation": "Semantic barriers occur when sender and receiver assign different meanings to words, symbols, or technical terms.",
+    "verified": true,
+    "source": "icse-class-10-mmc-2024"
+  },
+  {
+    "id": "mmc-003",
+    "topic": "communication",
+    "question": "Converting an idea or thought into words, gestures, or images before transmitting it is known as:",
+    "options": ["Decoding", "Encoding", "Filtering", "Feedback"],
+    "answer": 1,
+    "explanation": "The sender encodes thoughts into a communicable symbol system; the receiver decodes them.",
+    "verified": true,
+    "source": "icse-class-10-mmc-2023"
+  },
+  {
+    "id": "mmc-004",
+    "topic": "communication",
+    "question": "Communication that presents information in as few clear words as possible follows the principle of:",
+    "options": ["Completeness", "Conciseness", "Redundancy", "Abstraction"],
+    "answer": 1,
+    "explanation": "Conciseness (one of the 7 Cs of communication) avoids wordiness while retaining essential meaning.",
+    "verified": true,
+    "source": "icse-class-10-mmc-2023"
+  },
+  {
+    "id": "mmc-005",
+    "topic": "communication",
+    "question": "Which of the following is NOT a requirement for correctness in effective communication?",
+    "options": ["Accurate facts and figures", "Correct grammar and spelling", "Appropriate level of language", "Using maximum technical jargon"],
+    "answer": 3,
+    "explanation": "Unnecessary jargon confuses audiences and harms clarity and correctness.",
+    "verified": true,
+    "source": "icse-class-10-mmc-2024"
+  },
+  {
+    "id": "mmc-006",
+    "topic": "communication",
+    "question": "One-to-one communication between two people standing face-to-face is classified as:",
+    "options": ["Intrapersonal communication", "Interpersonal communication", "Mass communication", "Broadcasting"],
+    "answer": 1,
+    "explanation": "Interpersonal communication involves direct interaction between two or a small number of people.",
+    "verified": true,
+    "source": "icse-class-10-mmc-2025"
+  },
+  {
+    "id": "mmc-007",
+    "topic": "communication",
+    "question": "Assertion (A): Advertising is generally a free means of publicity.\nReason (R): Paid space and time are purchased by advertisers in mass media.",
+    "options": [
+      "Both (A) and (R) are true, and (R) explains (A).",
+      "Both (A) and (R) are true, but (R) does not explain (A).",
+      "(A) is true, (R) is false.",
+      "(A) is false, (R) is true."
+    ],
+    "answer": 3,
+    "explanation": "Advertising is PAID promotion (publicity/PR is typically unpaid/earned), so (A) is false and (R) is true.",
+    "verified": true,
+    "source": "icse-class-10-mmc-2024"
+  },
+  {
+    "id": "mmc-008",
+    "topic": "print-media",
+    "question": "The line in a newspaper article that prints the name of the writer/reporter is called the:",
+    "options": ["Masthead", "Byline", "Dateline", "Caption"],
+    "answer": 1,
+    "explanation": "A byline credits the journalist who wrote the news story or feature.",
+    "verified": true,
+    "source": "icse-class-10-mmc-2024"
+  },
+  {
+    "id": "mmc-009",
+    "topic": "print-media",
+    "question": "Who invented the movable-type mechanical printing press in Europe around 1440?",
+    "options": ["John Logie Baird", "Johannes Gutenberg", "Guglielmo Marconi", "Thomas Edison"],
+    "answer": 1,
+    "explanation": "Johannes Gutenberg revolutionised mass communication with movable metal type printing in Germany.",
+    "verified": true,
+    "source": "icse-class-10-mmc-2023"
+  },
+  {
+    "id": "mmc-010",
+    "topic": "print-media",
+    "question": "The most prominent printed title/name of a newspaper displayed across the top of Page 1 is the:",
+    "options": ["Lead", "Masthead (Flag/Nameplate)", "Kicker", "Gutter"],
+    "answer": 1,
+    "explanation": "The masthead/nameplate establishes the newspaper's brand identity at the top of the front page.",
+    "verified": true,
+    "source": "icse-class-10-mmc-2025"
+  },
+  {
+    "id": "mmc-011",
+    "topic": "print-media",
+    "question": "In the Inverted Pyramid style of news writing, where are the most important facts placed?",
+    "options": ["In the very last paragraph", "In the opening lead paragraph", "Inside the footnote only", "Split evenly without order"],
+    "answer": 1,
+    "explanation": "The lead answers Who, What, When, Where, Why, and How first so readers grasp key facts immediately.",
+    "verified": true,
+    "source": "icse-class-10-mmc-2025"
+  },
+  {
+    "id": "mmc-012",
+    "topic": "print-media",
+    "question": "The short explanatory text printed directly beneath a newspaper photograph is known as a:",
+    "options": ["Byline", "Caption (Cutline)", "Editorial", "Banner"],
+    "answer": 1,
+    "explanation": "A caption identifies who/what is pictured and adds brief context to the photograph.",
+    "verified": true,
+    "source": "icse-class-10-mmc-2024"
+  },
+  {
+    "id": "mmc-013",
+    "topic": "print-media",
+    "question": "Which smaller, compact newspaper format is known for sensational headlines and easy commuter handling?",
+    "options": ["Broadsheet", "Tabloid", "Folio", "Almanac"],
+    "answer": 1,
+    "explanation": "Tabloids are roughly half the size of broadsheets and often feature bold front-page visuals.",
+    "verified": true,
+    "source": "icse-class-10-mmc-2025"
+  },
+  {
+    "id": "mmc-014",
+    "topic": "photography",
+    "question": "In photography and page layout, the 'Rule of Thirds' divides an image into:",
+    "options": ["Two equal vertical halves", "Four squares", "Nine equal segments using two horizontal and two vertical lines", "Twelve concentric circles"],
+    "answer": 2,
+    "explanation": "Placing key subjects along the grid lines or intersections of the 3×3 grid creates balanced, dynamic composition.",
+    "verified": true,
+    "source": "icse-class-10-mmc-2024"
+  },
+  {
+    "id": "mmc-015",
+    "topic": "photography",
+    "question": "The smallest individual coloured square or dot that makes up a digital screen image is called a:",
+    "options": ["Frame", "Pixel", "Shutter", "DPI"],
+    "answer": 1,
+    "explanation": "Pixel (picture element) is the tiny unit of colour/brightness on a digital display or sensor.",
+    "verified": true,
+    "source": "icse-class-10-mmc-2024"
+  },
+  {
+    "id": "mmc-016",
+    "topic": "photography",
+    "question": "The blank white space left around text blocks, headlines, and images on a magazine page to aid readability is:",
+    "options": ["Gutter noise", "White space (negative space)", "Bleed error", "Kerning"],
+    "answer": 1,
+    "explanation": "Intentional white space prevents clutter and guides the reader's eye cleanly across the layout.",
+    "verified": true,
+    "source": "icse-class-10-mmc-2025"
+  },
+  {
+    "id": "mmc-017",
+    "topic": "photography",
+    "question": "The distance between the nearest and farthest objects in a photograph that appear acceptably sharp is:",
+    "options": ["Aspect ratio", "Depth of field", "Shutter lag", "White balance"],
+    "answer": 1,
+    "explanation": "Shallow depth of field blurs the background (wide aperture), whereas deep depth keeps foreground and background sharp.",
+    "verified": true,
+    "source": "icse-class-10-mmc-2023"
+  },
+  {
+    "id": "mmc-018",
+    "topic": "photography",
+    "question": "Which camera setting controls the duration of time that light is allowed to hit the sensor?",
+    "options": ["ISO", "Aperture", "Shutter speed", "Zoom"],
+    "answer": 2,
+    "explanation": "Fast shutter speeds freeze rapid motion; slow shutter speeds capture motion blur or more light.",
+    "verified": true,
+    "source": "icse-class-10-mmc-2025"
+  },
+  {
+    "id": "mmc-019",
+    "topic": "photography",
+    "question": "The visual relationship of space, scale, and depth between objects in a frame is called:",
+    "options": ["Resolution", "Perspective", "Typography", "Masthead"],
+    "answer": 1,
+    "explanation": "Perspective creates the illusion of three-dimensional depth on a flat two-dimensional photograph.",
+    "verified": true,
+    "source": "icse-class-10-mmc-2023"
+  },
+  {
+    "id": "mmc-020",
+    "topic": "broadcast",
+    "question": "Who demonstrated the first mechanical television system and is widely regarded as a pioneer/creator of TV?",
+    "options": ["John Logie Baird", "Johannes Gutenberg", "Paul Nipkow", "Samuel Morse"],
+    "answer": 0,
+    "explanation": "John Logie Baird demonstrated live televised images in the 1920s (building on Paul Nipkow's 1884 scanning disc patent).",
+    "verified": true,
+    "source": "icse-class-10-mmc-2023"
+  },
+  {
+    "id": "mmc-021",
+    "topic": "broadcast",
+    "question": "In 1884, Paul Nipkow proposed and patented the rotating scanning disc that laid the groundwork for:",
+    "options": ["Radio FM", "Television", "Offset printing", "Digital cameras"],
+    "answer": 1,
+    "explanation": "Nipkow's mechanical scanning disc broke an image into lines of light signals for early television experiments.",
+    "verified": true,
+    "source": "icse-class-10-mmc-specimen-2023"
+  },
+  {
+    "id": "mmc-022",
+    "topic": "broadcast",
+    "question": "Commercial television production and broadcasting were largely halted worldwide during:",
+    "options": ["World War I", "World War II", "The Crimean War", "The Cold War"],
+    "answer": 1,
+    "explanation": "Manufacturing shifted to military electronics/radar during World War II (1939–1945).",
+    "verified": true,
+    "source": "icse-class-10-mmc-2023"
+  },
+  {
+    "id": "mmc-023",
+    "topic": "broadcast",
+    "question": "4K and 8K video resolution specifications refer directly to:",
+    "options": ["Audio bass levels", "High-definition pixel density/clarity", "Radio frequency bands", "Newspaper column width"],
+    "answer": 1,
+    "explanation": "4K (~3840×2160) and 8K (~7680×4320) specify ultra-high-definition horizontal pixel counts.",
+    "verified": true,
+    "source": "icse-class-10-mmc-2023"
+  },
+  {
+    "id": "mmc-024",
+    "topic": "broadcast",
+    "question": "Who is credited with inventing practical long-distance wireless radio telegraphy?",
+    "options": ["Guglielmo Marconi", "John Logie Baird", "Louis Daguerre", "Walter Lippmann"],
+    "answer": 0,
+    "explanation": "Marconi achieved transatlantic wireless radio transmission in 1901.",
+    "verified": true,
+    "source": "icse-class-10-mmc-2024"
+  },
+  {
+    "id": "mmc-025",
+    "topic": "broadcast",
+    "question": "In India, the public-service radio broadcaster operated under Prasar Bharati is:",
+    "options": ["Doordarshan", "All India Radio (Akashvani)", "PTI", "ANI"],
+    "answer": 1,
+    "explanation": "All India Radio (Akashvani) is India's national public radio network; Doordarshan is its TV counterpart.",
+    "verified": true,
+    "source": "icse-class-10-mmc-2025"
+  },
+  {
+    "id": "mmc-026",
+    "topic": "advertising-pr",
+    "question": "Sales promotion aimed directly at wholesalers, distributors, and retailers rather than final consumers is:",
+    "options": ["Consumer-oriented promotion", "Trade-oriented promotion", "Covert advertising", "Public service ad"],
+    "answer": 1,
+    "explanation": "Trade promotions (discounts, dealer incentives, display allowances) motivate intermediaries to stock and push products.",
+    "verified": true,
+    "source": "icse-class-10-mmc-2023"
+  },
+  {
+    "id": "mmc-027",
+    "topic": "advertising-pr",
+    "question": "Subtly featuring a branded product inside a movie or TV show scene without an explicit ad break is called:",
+    "options": ["Hard selling", "Covert advertising (product placement)", "Press release", "Editorialising"],
+    "answer": 1,
+    "explanation": "Product placement integrates brand visibility organically into entertainment media.",
+    "verified": true,
+    "source": "icse-class-10-mmc-2023"
+  },
+  {
+    "id": "mmc-028",
+    "topic": "advertising-pr",
+    "question": "Handling sudden negative publicity or a reputational emergency to protect an organisation's public image is:",
+    "options": ["Layout design", "Crisis management", "Proofreading", "Syndication"],
+    "answer": 1,
+    "explanation": "Crisis management in PR ensures timely, transparent, and consistent communication during emergencies.",
+    "verified": true,
+    "source": "icse-class-10-mmc-2023"
+  },
+  {
+    "id": "mmc-029",
+    "topic": "advertising-pr",
+    "question": "An official written statement sent by an organisation to news media announcing a newsworthy event is a:",
+    "options": ["Jingle", "Press release", "Classified ad", "Storyboards"],
+    "answer": 1,
+    "explanation": "A press release provides concise, ready-to-report facts for journalists and editors.",
+    "verified": true,
+    "source": "icse-class-10-mmc-2025"
+  },
+  {
+    "id": "mmc-030",
+    "topic": "advertising-pr",
+    "question": "Short, catchy musical slogans created to make a brand easy to remember on radio and TV are called:",
+    "options": ["Bylines", "Jingles", "Captions", "Mastheads"],
+    "answer": 1,
+    "explanation": "Jingles combine rhythm and repetition to boost instant audio brand recall.",
+    "verified": true,
+    "source": "icse-class-10-mmc-2024"
+  },
+  {
+    "id": "mmc-031",
+    "topic": "advertising-pr",
+    "question": "Unlike advertising, the primary goal of Public Relations (PR) is to:",
+    "options": ["Buy guaranteed ad slots only", "Build long-term goodwill and mutual understanding", "Eliminate all competitors", "Set factory wages"],
+    "answer": 1,
+    "explanation": "PR cultivates positive relationships and trust with stakeholders, customers, media, and the public.",
+    "verified": true,
+    "source": "icse-class-10-mmc-2025"
+  },
+  {
+    "id": "mmc-032",
+    "topic": "advertising-pr",
+    "question": "An advertisement promoting road safety, vaccination, or saving water rather than selling a product is a:",
+    "options": ["Trade ad", "Public Service Announcement (PSA)", "Classified ad", "Barter ad"],
+    "answer": 1,
+    "explanation": "PSAs raise awareness and encourage positive civic behaviour for the public good.",
+    "verified": true,
+    "source": "icse-class-10-mmc-2025"
+  },
+  {
+    "id": "mmc-033",
+    "topic": "communication",
+    "question": "Thinking silently to oneself, reflecting on a decision, or writing a private diary entry is classified as:",
+    "options": ["Mass communication", "Intrapersonal communication", "Group communication", "Public communication"],
+    "answer": 1,
+    "explanation": "Intrapersonal communication takes place entirely within one individual's mind.",
+    "verified": true,
+    "source": "icse-class-10-mmc-2024"
+  },
+  {
+    "id": "mmc-034",
+    "topic": "communication",
+    "question": "In a communication model, static on a phone line or loud traffic outside a classroom that distorts the message is called:",
+    "options": ["Feedback", "Decoding", "Noise", "Redundancy"],
+    "answer": 2,
+    "explanation": "Noise is any interference or barrier that disrupts accurate transmission or reception of a message.",
+    "verified": true,
+    "source": "icse-class-10-mmc-2025"
+  },
+  {
+    "id": "mmc-035",
+    "topic": "communication",
+    "question": "Which of the following is an example of non-verbal communication?",
+    "options": ["A printed newspaper editorial", "An email memo", "A radio news bulletin", "Body language, facial expressions, and gestures"],
+    "answer": 3,
+    "explanation": "Non-verbal communication conveys meaning through visual cues such as posture, eye contact, and gestures without spoken or written words.",
+    "verified": true,
+    "source": "icse-class-10-mmc-2024"
+  },
+  {
+    "id": "mmc-036",
+    "topic": "communication",
+    "question": "Including all essential details such as date, time, venue, and contact information in an event notice ensures which of the 7 Cs of communication?",
+    "options": ["Completeness", "Conciseness", "Courtesy", "Correctness"],
+    "answer": 0,
+    "explanation": "Completeness guarantees that the receiver has all facts needed to understand and act on the message.",
+    "verified": true,
+    "source": "icse-class-10-mmc-2025"
+  },
+  {
+    "id": "mmc-037",
+    "topic": "print-media",
+    "question": "The line placed at the beginning of a news story showing the place of origin and date of the report is the:",
+    "options": ["Dateline", "Byline", "Kicker", "Masthead"],
+    "answer": 0,
+    "explanation": "A dateline (for example, 'NEW DELHI, Dec 27:') tells readers where and when the news event was reported.",
+    "verified": true,
+    "source": "icse-class-10-mmc-2024"
+  },
+  {
+    "id": "mmc-038",
+    "topic": "print-media",
+    "question": "An unsigned article in a newspaper expressing the official opinion or stance of the publication on a current issue is called:",
+    "options": ["Hard news", "A classified advertisement", "An editorial", "A weather brief"],
+    "answer": 2,
+    "explanation": "Unlike objective news reports, an editorial reflects the newspaper's collective viewpoint and aims to shape public debate.",
+    "verified": true,
+    "source": "icse-class-10-mmc-2025"
+  },
+  {
+    "id": "mmc-039",
+    "topic": "print-media",
+    "question": "A breaking report about a severe earthquake or a national election result is best classified as:",
+    "options": ["Soft news", "Hard news", "An obituary", "An editorial cartoon"],
+    "answer": 1,
+    "explanation": "Hard news covers urgent, factual, high-impact events that readers need to know immediately.",
+    "verified": true,
+    "source": "icse-class-10-mmc-2023"
+  },
+  {
+    "id": "mmc-040",
+    "topic": "print-media",
+    "question": "Which large-format newspaper is traditionally associated with serious, in-depth political, business, and international coverage?",
+    "options": ["Tabloid", "Broadsheet", "Pamphlet", "Comic strip"],
+    "answer": 1,
+    "explanation": "Broadsheets use larger pages with multiple columns and maintain a formal, analytical journalistic style.",
+    "verified": true,
+    "source": "icse-class-10-mmc-2024"
+  },
+  {
+    "id": "mmc-041",
+    "topic": "print-media",
+    "question": "Assertion (A): Magazines generally have a longer shelf life and a more specialised readership than daily newspapers.\nReason (R): Magazines are usually bound, printed on higher-quality paper, and focus on specific themes such as science, sports, or fashion.",
+    "options": [
+      "Both (A) and (R) are true, and (R) explains (A).",
+      "Both (A) and (R) are true, but (R) does not explain (A).",
+      "(A) is true, (R) is false.",
+      "(A) is false, (R) is true."
+    ],
+    "answer": 0,
+    "explanation": "Durable printing and focused, evergreen feature content give magazines lasting value for niche audiences.",
+    "verified": true,
+    "source": "icse-class-10-mmc-2025"
+  },
+  {
+    "id": "mmc-042",
+    "topic": "photography",
+    "question": "The adjustable opening inside a camera lens that controls how much light enters and directly affects depth of field is the:",
+    "options": ["Shutter", "ISO sensor", "Aperture", "Viewfinder"],
+    "answer": 2,
+    "explanation": "Aperture size is measured in f-stops (e.g., f/2.8, f/16); wider openings let in more light and blur the background.",
+    "verified": true,
+    "source": "icse-class-10-mmc-2025"
+  },
+  {
+    "id": "mmc-043",
+    "topic": "photography",
+    "question": "Raising the ISO setting on a digital camera in low light brightens the photo, but if pushed too high it introduces unwanted:",
+    "options": ["Digital noise (grain)", "Optical zoom", "Depth of field", "Faster shutter lag"],
+    "answer": 0,
+    "explanation": "High ISO amplifies the sensor's electrical signal, which also amplifies random speckling known as noise or grain.",
+    "verified": true,
+    "source": "icse-class-10-mmc-2024"
+  },
+  {
+    "id": "mmc-044",
+    "topic": "photography",
+    "question": "In page layout, the blank inner margin between two facing pages along the binding fold of a magazine or book is called the:",
+    "options": ["Masthead", "Bleed", "Byline", "Gutter"],
+    "answer": 3,
+    "explanation": "The gutter prevents text and important visual elements from disappearing into the spine during binding.",
+    "verified": true,
+    "source": "icse-class-10-mmc-2025"
+  },
+  {
+    "id": "mmc-045",
+    "topic": "photography",
+    "question": "The resolution quality required for crisp photographs in print newspapers and magazines is commonly measured in:",
+    "options": ["Bytes per second (Bps)", "Frames per second (FPS)", "Hertz (Hz)", "Dots per inch (DPI)"],
+    "answer": 3,
+    "explanation": "Higher DPI means more tiny ink dots per inch, resulting in sharper printed images (typically 300 DPI for magazines).",
+    "verified": true,
+    "source": "icse-class-10-mmc-2024"
+  },
+  {
+    "id": "mmc-046",
+    "topic": "photography",
+    "question": "In photojournalism, digitally removing key people or altering a news image to mislead readers violates:",
+    "options": ["Rule of Thirds guidelines", "Journalistic ethics and accuracy", "Aspect ratio standards", "Colour balance settings"],
+    "answer": 1,
+    "explanation": "News photographs must truthfully represent events; deceptive manipulation destroys public trust and journalistic integrity.",
+    "verified": true,
+    "source": "icse-class-10-mmc-2025"
+  },
+  {
+    "id": "mmc-047",
+    "topic": "broadcast",
+    "question": "Doordarshan, India's public-service television broadcaster, began its first experimental telecasts in Delhi in:",
+    "options": ["1959", "1947", "1982", "1991"],
+    "answer": 0,
+    "explanation": "Doordarshan started on 15 September 1959 in Delhi as an educational and developmental television experiment.",
+    "verified": true,
+    "source": "icse-class-10-mmc-2024"
+  },
+  {
+    "id": "mmc-048",
+    "topic": "broadcast",
+    "question": "Compared to AM radio, FM (Frequency Modulation) radio is widely preferred for music broadcasting because it delivers:",
+    "options": [
+      "Clearer audio with less static interference",
+      "Global shortwave coverage across continents",
+      "Black-and-white video signals",
+      "Printed text summaries"
+    ],
+    "answer": 0,
+    "explanation": "FM resists electrical and atmospheric interference better than AM, making it ideal for high-fidelity local music broadcasts.",
+    "verified": true,
+    "source": "icse-class-10-mmc-2025"
+  },
+  {
+    "id": "mmc-049",
+    "topic": "broadcast",
+    "question": "Which landmark 1975–76 Indian project used satellite broadcasting to beam educational TV programmes to rural villages?",
+    "options": ["SITE (Satellite Instructional Television Experiment)", "Project Tiger", "Operation Flood", "INSAT-Press"],
+    "answer": 0,
+    "explanation": "SITE was a collaboration between ISRO and Doordarshan that demonstrated the power of satellite TV for rural education.",
+    "verified": true,
+    "source": "icse-class-10-mmc-2024"
+  },
+  {
+    "id": "mmc-050",
+    "topic": "broadcast",
+    "question": "Internet-based streaming services such as Netflix, Prime Video, and Disney+ Hotstar that bypass traditional cable TV are called:",
+    "options": ["Terrestrial networks", "Print syndicates", "OTT (Over-The-Top) platforms", "AM relay stations"],
+    "answer": 2,
+    "explanation": "OTT platforms deliver audio and video content directly over the internet on demand to smartphones, laptops, and smart TVs.",
+    "verified": true,
+    "source": "icse-class-10-mmc-2025"
+  },
+  {
+    "id": "mmc-051",
+    "topic": "broadcast",
+    "question": "Assertion (A): Radio is called a 'blind medium' yet remains highly effective in rural and remote areas.\nReason (R): It relies purely on sound, requires no literacy, and is affordable and portable.",
+    "options": [
+      "Both (A) and (R) are true, and (R) explains (A).",
+      "Both (A) and (R) are true, but (R) does not explain (A).",
+      "(A) is true, (R) is false.",
+      "(A) is false, (R) is true."
+    ],
+    "answer": 0,
+    "explanation": "Without visual demands, radio reaches audiences regardless of literacy and travels easily where TV or print infrastructure is limited.",
+    "verified": true,
+    "source": "icse-class-10-mmc-2025"
+  },
+  {
+    "id": "mmc-052",
+    "topic": "advertising-pr",
+    "question": "Brief, text-only newspaper ads arranged under headings such as 'Jobs', 'Real Estate', or 'Matrimonial' are known as:",
+    "options": ["Display advertisements", "Public Service Announcements", "Advertorials", "Classified advertisements"],
+    "answer": 3,
+    "explanation": "Classified ads are grouped by category and charged mainly by word count or column lines.",
+    "verified": true,
+    "source": "icse-class-10-mmc-2024"
+  },
+  {
+    "id": "mmc-053",
+    "topic": "advertising-pr",
+    "question": "Which self-regulatory organisation in India promotes truthful, decent, and non-misleading advertising?",
+    "options": ["Press Trust of India (PTI)", "Prasar Bharati", "Doordarshan", "Advertising Standards Council of India (ASCI)"],
+    "answer": 3,
+    "explanation": "ASCI reviews consumer complaints and upholds ethical standards in Indian advertising.",
+    "verified": true,
+    "source": "icse-class-10-mmc-2025"
+  },
+  {
+    "id": "mmc-054",
+    "topic": "advertising-pr",
+    "question": "Dividing a broad consumer market into distinct groups based on age, income, gender, or lifestyle to target ads effectively is:",
+    "options": ["Syndication", "Proofreading", "Market segmentation", "Lobbying"],
+    "answer": 2,
+    "explanation": "Market segmentation helps advertisers tailor messages and choose media channels that resonate with specific audiences.",
+    "verified": true,
+    "source": "icse-class-10-mmc-2024"
+  },
+  {
+    "id": "mmc-055",
+    "topic": "advertising-pr",
+    "question": "In the classic AIDA model used for designing persuasive advertisements, the acronym stands for:",
+    "options": [
+      "Attention, Interest, Desire, Action",
+      "Accuracy, Integrity, Design, Appeal",
+      "Audience, Image, Distribution, Audio",
+      "Agency, Idea, Deadline, Ad"
+    ],
+    "answer": 0,
+    "explanation": "An effective ad first grabs attention, builds interest, creates desire for the product, and prompts the consumer to act (buy).",
+    "verified": true,
+    "source": "icse-class-10-mmc-2025"
+  }
+]

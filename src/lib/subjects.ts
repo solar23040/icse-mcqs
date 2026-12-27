@@ -12,9 +12,12 @@ export const SUBJECTS: SubjectInfo[] = [
   { slug: 'economics', title: 'Economics' },
   { slug: 'geography', title: 'Geography' },
   { slug: 'maths', title: 'Maths' },
+  { slug: 'english-lang', title: 'English Language' },
   { slug: 'english-lit', title: 'English Literature' },
   { slug: 'physics', title: 'Physics' },
   { slug: 'chemistry', title: 'Chemistry' },
+  { slug: 'biology', title: 'Biology' },
   { slug: 'computer-applications', title: 'Computer Applications', placeholder: true },
   { slug: 'physical-education', title: 'Physical Education' },
+  { slug: 'mass-media', title: 'Mass Media & Communication' },
 ];

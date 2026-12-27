@@ -184,5 +184,83 @@ window.ICSE_SYLLABUS_RULES = {
     requiredAttemptedMarks: {
       total: 80
     }
+  },
+  physics: {
+    id: "physics",
+    name: "Physics",
+    targetMarks: 80,
+    minCompatibleYear: 2018,
+    maxCompatibleYear: 2027,
+    windowLabel: "2018–2027 (Code 521 core units)",
+    note: "Force, Work/Energy/Power, Machines, Refraction/Lenses, Sound, Current Electricity, Household Circuits, Electromagnetism, Calorimetry & Radioactivity remain consistent across 2018–2027.",
+    minorChangesCut: [
+      "Pre-2023 subjective Q1 normalized to 15 MCQs",
+      "Removed older thermal expansion / barometer / legacy DC-motor sub-derivations"
+    ],
+    excludedPatterns: [
+      /\bmercury\s+barometer\b/i,
+      /\bsimple\s+pendulum\s+length\s+graph\b/i
+    ],
+    requiredAttemptedMarks: {
+      total: 80
+    }
+  },
+  chemistry: {
+    id: "chemistry",
+    name: "Chemistry",
+    targetMarks: 80,
+    minCompatibleYear: 2018,
+    maxCompatibleYear: 2027,
+    windowLabel: "2018–2027 (Code 522)",
+    note: "Periodic Properties, Bonding, Acids/Bases/Salts, Analytical Chem, Mole Concept, Electrolysis, Metallurgy, Study of Compounds (HCl, NH₃, HNO₃, H₂SO₄) & Organic Chem stay consistent across 2018–2027.",
+    minorChangesCut: [
+      "Removed outdated non-IUPAC common naming requirements",
+      "Normalized Section A to 15 MCQs + 5×5m blocks"
+    ],
+    excludedPatterns: [
+      /\bavogadro\s+constant\s+derivation\b/i,
+      /\bdow's\s+process\b/i
+    ],
+    requiredAttemptedMarks: {
+      total: 80
+    }
+  },
+  biology: {
+    id: "biology",
+    name: "Biology",
+    targetMarks: 80,
+    minCompatibleYear: 2018,
+    maxCompatibleYear: 2027,
+    windowLabel: "2018–2027 (Code 523)",
+    note: "Cell Cycle/Genetics, Plant Physiology, Circulatory/Excretory/Nervous/Endocrine/Reproductive Systems, Human Evolution, Population & Pollution match 2018–2027.",
+    minorChangesCut: [
+      "Outdated pre-2019 hygiene/first-aid chapters excluded",
+      "Normalized Section A to 15 MCQs + 5×5m structured blocks"
+    ],
+    excludedPatterns: [
+      /\bhealth\s+organisations\s+who\s+red\s+cross\b/i
+    ],
+    requiredAttemptedMarks: {
+      total: 80
+    }
+  },
+  "mass-media": {
+    id: "mass-media",
+    name: "Mass Media & Communication",
+    targetMarks: 100,
+    minCompatibleYear: 2020,
+    maxCompatibleYear: 2027,
+    windowLabel: "2020–2027 (Code 901)",
+    note: "Communication Principles, Print Media, Photography/Layout, Radio/Television, Advertising & Public Relations remain aligned across 2020–2027 (100 marks theory + 100 internal).",
+    minorChangesCut: [
+      "Normalized Section A to 20 MCQs + two 10m short-answer blocks",
+      "Section B kept at 4 of 6 questions (15m each = 60m)"
+    ],
+    excludedPatterns: [
+      /\btelegraph\s+code\s+chart\b/i
+    ],
+    requiredAttemptedMarks: {
+      total: 100
+    }
   }
 };

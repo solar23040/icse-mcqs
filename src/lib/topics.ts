@@ -52,6 +52,14 @@ export const TOPICS: Record<Subject, TopicInfo[]> = {
     { slug: 'coordinate', label: 'Coordinate Geometry' },
     { slug: 'general', label: 'General' }
   ],
+  'english-lang': [
+    { slug: 'grammar', label: 'Grammar & Verbs' },
+    { slug: 'prepositions', label: 'Prepositions & Connectors' },
+    { slug: 'synthesis', label: 'Joining Sentences' },
+    { slug: 'transformation', label: 'Transformation of Sentences' },
+    { slug: 'comprehension', label: 'Comprehension & Vocabulary' },
+    { slug: 'general', label: 'General' }
+  ],
   'english-lit': [
     { slug: 'julius-caesar', label: 'Julius Caesar' },
     { slug: 'poetry', label: 'Poetry' },
@@ -79,6 +87,15 @@ export const TOPICS: Record<Subject, TopicInfo[]> = {
     { slug: 'stoichiometry', label: 'Mole Concept' },
     { slug: 'general', label: 'General' }
   ],
+  biology: [
+    { slug: 'cell-genetics', label: 'Cell Division & Genetics' },
+    { slug: 'plant-physiology', label: 'Plant Physiology' },
+    { slug: 'human-anatomy', label: 'Circulatory & Excretory' },
+    { slug: 'nervous-endocrine', label: 'Nervous & Endocrine' },
+    { slug: 'reproduction', label: 'Reproduction & Evolution' },
+    { slug: 'pollution', label: 'Population & Pollution' },
+    { slug: 'general', label: 'General' }
+  ],
   'computer-applications': [
     { slug: 'basics', label: 'Computer Basics' },
     { slug: 'general', label: 'General' }
@@ -91,6 +108,14 @@ export const TOPICS: Record<Subject, TopicInfo[]> = {
     { slug: 'biomechanics', label: 'Biomechanics & Skills' },
     { slug: 'psychology', label: 'Sports Psychology' },
     { slug: 'games', label: 'Games & Sports Culture' },
+    { slug: 'general', label: 'General' }
+  ],
+  'mass-media': [
+    { slug: 'communication', label: 'Communication Process' },
+    { slug: 'print-media', label: 'Print Media' },
+    { slug: 'photography', label: 'Photography & Layout' },
+    { slug: 'broadcast', label: 'Radio & Television' },
+    { slug: 'advertising-pr', label: 'Advertising & PR' },
     { slug: 'general', label: 'General' }
   ]
 };
