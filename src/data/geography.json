@@ -1048,5 +1048,455 @@
     "explanation": "A fire line is a cleared path cut through forested areas to act as a barrier that stops forest fires from spreading. A raised road across a stream is a causeway.",
     "verified": true,
     "source": "icse-class-10-geography-2024"
+  },
+  {
+    "id": "geo-071",
+    "topic": "climate",
+    "question": "What are the pre-monsoon showers in Kerala and coastal Karnataka that help in the early ripening of mangoes called?",
+    "options": [
+      "Mango Showers",
+      "Kal Baisakhi",
+      "Loo",
+      "Western Disturbances"
+    ],
+    "answer": 0,
+    "explanation": "Mango Showers (April showers) occur along the Kerala and Karnataka coasts before the southwest monsoon and aid mango ripening.",
+    "verified": true,
+    "source": "icse-class-10-geography-syllabus"
+  },
+  {
+    "id": "geo-072",
+    "topic": "climate",
+    "question": "The oppressive weather condition known as 'October Heat' during the retreating monsoon season is caused by:",
+    "options": [
+      "Dry cold winds blowing from Central Asia",
+      "High temperature combined with high humidity and moist soil",
+      "Snowfall over the Western Himalayas",
+      "Continuous cyclonic rainfall from the Arabian Sea"
+    ],
+    "answer": 1,
+    "explanation": "After the southwest monsoon withdraws, clear skies raise daytime temperatures while moist land maintains high humidity, creating oppressive 'October Heat'.",
+    "verified": true,
+    "source": "icse-class-10-geography-syllabus"
+  },
+  {
+    "id": "geo-073",
+    "topic": "climate",
+    "question": "The sudden onset of heavy rainfall accompanied by thunder and lightning along the Malabar coast in early June is known as:",
+    "options": [
+      "Break of the monsoon",
+      "Retreat of the monsoon",
+      "Burst of the monsoon",
+      "Rain shadow effect"
+    ],
+    "answer": 2,
+    "explanation": "The abrupt arrival of southwest monsoon rains with thunder and lightning along the Kerala (Malabar) coast is termed the 'burst of the monsoon'.",
+    "verified": true,
+    "source": "icse-class-10-geography-syllabus"
+  },
+  {
+    "id": "geo-074",
+    "topic": "climate",
+    "question": "Why does Tamil Nadu receive very little rainfall from the South-West Monsoon?",
+    "options": [
+      "It lies far away from the equator",
+      "Cold ocean currents cool the Bay of Bengal coast",
+      "High altitude prevents condensation of water vapour",
+      "It lies in the rain shadow of the Western Ghats and parallel to the Bay of Bengal branch"
+    ],
+    "answer": 3,
+    "explanation": "Tamil Nadu sits on the leeward side of the Western Ghats for the Arabian Sea branch and runs parallel to the Bay of Bengal branch, so it gets minimal southwest monsoon rain.",
+    "verified": true,
+    "source": "icse-class-10-geography-syllabus"
+  },
+  {
+    "id": "geo-075",
+    "topic": "soil",
+    "question": "Which process of intense washing away of soluble silica and lime by heavy seasonal rainfall leads to the formation of Laterite soil?",
+    "options": [
+      "Leaching",
+      "Salinisation",
+      "Weathering by wind",
+      "Alluviation"
+    ],
+    "answer": 0,
+    "explanation": "Heavy alternating wet and dry seasons cause leaching, dissolving lime and silica downward and leaving iron and aluminium oxides behind.",
+    "verified": true,
+    "source": "icse-class-10-geography-syllabus"
+  },
+  {
+    "id": "geo-076",
+    "topic": "soil",
+    "question": "Deep gullies and ravines (badlands topography) formed by severe water erosion are most famously associated with which river valley in India?",
+    "options": [
+      "Kaveri valley",
+      "Chambal valley",
+      "Brahmaputra valley",
+      "Narmada estuary"
+    ],
+    "answer": 1,
+    "explanation": "The Chambal valley in Madhya Pradesh and Rajasthan is well known for extensive gully erosion producing ravines.",
+    "verified": true,
+    "source": "icse-class-10-geography-syllabus"
+  },
+  {
+    "id": "geo-077",
+    "topic": "soil",
+    "question": "Planting rows of trees along field boundaries as 'shelter belts' is MOST effective in controlling:",
+    "options": [
+      "Salinity in irrigated canals",
+      "Gully erosion in river deltas",
+      "Wind erosion in arid and coastal areas",
+      "Volcanic weathering on plateaus"
+    ],
+    "answer": 2,
+    "explanation": "Shelter belts act as windbreaks that reduce wind speed and prevent topsoil from being blown away in dry and sandy coastal regions.",
+    "verified": true,
+    "source": "icse-class-10-geography-syllabus"
+  },
+  {
+    "id": "geo-078",
+    "topic": "forests",
+    "question": "Long deep roots, small waxy leaves, and sharp spines are typical adaptations found in which vegetation type?",
+    "options": [
+      "Tropical Evergreen forests",
+      "Littoral (Mangrove) forests",
+      "Montane forests",
+      "Tropical Desert (Thorn) vegetation"
+    ],
+    "answer": 3,
+    "explanation": "Desert plants show xerophytic adaptations—deep roots to tap groundwater and spines or waxy leaves to minimise water loss by transpiration.",
+    "verified": true,
+    "source": "icse-class-10-geography-syllabus"
+  },
+  {
+    "id": "geo-079",
+    "topic": "forests",
+    "question": "Conical-shaped trees with needle-like leaves such as pine, deodar, spruce, and silver fir are characteristic of:",
+    "options": [
+      "Montane (Mountain) forests",
+      "Littoral forests",
+      "Tropical Deciduous forests",
+      "Tropical Desert forests"
+    ],
+    "answer": 0,
+    "explanation": "Coniferous trees at higher Himalayan altitudes have conical crowns and needle-shaped leaves that help shed snow easily.",
+    "verified": true,
+    "source": "icse-class-10-geography-syllabus"
+  },
+  {
+    "id": "geo-080",
+    "topic": "forests",
+    "question": "Teak and sal, prized for furniture, construction, and railway sleepers, are the two most important commercial trees of:",
+    "options": [
+      "Tropical Desert forests",
+      "Tropical Deciduous (Monsoon) forests",
+      "Littoral forests",
+      "Alpine meadows"
+    ],
+    "answer": 1,
+    "explanation": "Teak and sal are the signature hardwood timber species of India's Tropical Deciduous (Monsoon) forests.",
+    "verified": true,
+    "source": "icse-class-10-geography-syllabus"
+  },
+  {
+    "id": "geo-081",
+    "topic": "forests",
+    "question": "The Chipko Movement, in which villagers hugged trees to stop commercial logging, originated in which present-day Indian state?",
+    "options": [
+      "Kerala",
+      "Assam",
+      "Uttarakhand",
+      "Rajasthan"
+    ],
+    "answer": 2,
+    "explanation": "The Chipko Movement began in the 1970s in the Garhwal Himalayas of Uttarakhand as a peaceful grassroots effort to conserve forests.",
+    "verified": true,
+    "source": "icse-class-10-geography-syllabus"
+  },
+  {
+    "id": "geo-082",
+    "topic": "water",
+    "question": "How do perennial canals differ from inundation canals?",
+    "options": [
+      "Inundation canals require electric pumps to lift water",
+      "Perennial canals carry water only during monsoon floods",
+      "Inundation canals are built exclusively underground",
+      "Perennial canals are drawn from dams/barrages and carry water throughout the year"
+    ],
+    "answer": 3,
+    "explanation": "Perennial canals are linked to reservoirs or barrages on snow-fed rivers so they supply irrigation water year-round, unlike seasonal inundation canals.",
+    "verified": true,
+    "source": "icse-class-10-geography-syllabus"
+  },
+  {
+    "id": "geo-083",
+    "topic": "water",
+    "question": "Which traditional rainwater harvesting system is practised in the arid regions of Rajasthan (such as Jaisalmer and Alwar)?",
+    "options": [
+      "Johad and Khadin",
+      "Zing",
+      "Korambu",
+      "Surangam"
+    ],
+    "answer": 0,
+    "explanation": "Johads (small earthen check dams) and Khadins (embanked runoff farms) are traditional rainwater harvesting systems of Rajasthan.",
+    "verified": true,
+    "source": "icse-class-10-geography-syllabus"
+  },
+  {
+    "id": "geo-084",
+    "topic": "water",
+    "question": "Which set of conditions is MOST essential for the successful development of tube well irrigation?",
+    "options": [
+      "Hard crystalline rock and steep slopes",
+      "Abundant groundwater, soft alluvial soil, and cheap regular electricity",
+      "High tidal range and coastal marshes",
+      "Scanty groundwater and sandy desert dunes"
+    ],
+    "answer": 1,
+    "explanation": "Tube wells thrive in the Northern Plains because soft alluvium allows easy boring, the water table is high, and electricity powers deep pumps.",
+    "verified": true,
+    "source": "icse-class-10-geography-syllabus"
+  },
+  {
+    "id": "geo-085",
+    "topic": "water",
+    "question": "The Bhakra Nangal multipurpose river valley project is constructed across which river?",
+    "options": [
+      "Ganga",
+      "Mahanadi",
+      "Sutlej",
+      "Godavari"
+    ],
+    "answer": 2,
+    "explanation": "Bhakra Nangal Dam stands across the Sutlej river in Himachal Pradesh/Punjab, supplying irrigation water and hydroelectric power.",
+    "verified": true,
+    "source": "icse-class-10-geography-syllabus"
+  },
+  {
+    "id": "geo-086",
+    "topic": "agriculture",
+    "question": "In Indian agriculture, the practice of leaving the lower stubble of sugarcane in the soil after harvesting so that a second crop grows from it is called:",
+    "options": [
+      "Retting",
+      "Ginning",
+      "Broadcasting",
+      "Ratooning"
+    ],
+    "answer": 3,
+    "explanation": "Ratooning is a labour-saving method of sugarcane propagation where shoots sprout from the roots left after the first harvest.",
+    "verified": true,
+    "source": "icse-class-10-geography-syllabus"
+  },
+  {
+    "id": "geo-087",
+    "topic": "agriculture",
+    "question": "Which group of crops is primarily grown during the short summer 'Zaid' season between the Rabi and Kharif harvests?",
+    "options": [
+      "Watermelon, muskmelon, and cucumber",
+      "Wheat, barley, and mustard",
+      "Cotton, jute, and rice",
+      "Tea, coffee, and rubber"
+    ],
+    "answer": 0,
+    "explanation": "Zaid crops (March–June) are fast-growing summer crops such as watermelon, muskmelon, cucumber, and gourds.",
+    "verified": true,
+    "source": "icse-class-10-geography-syllabus"
+  },
+  {
+    "id": "geo-088",
+    "topic": "agriculture",
+    "question": "Which Indian state is the leading producer of coffee, grown under shade trees on well-drained hill slopes?",
+    "options": [
+      "Assam",
+      "Karnataka",
+      "West Bengal",
+      "Gujarat"
+    ],
+    "answer": 1,
+    "explanation": "Karnataka produces the largest share of India's coffee, particularly in the Baba Budan Hills and Kodagu (Coorg) region.",
+    "verified": true,
+    "source": "icse-class-10-geography-syllabus"
+  },
+  {
+    "id": "geo-089",
+    "topic": "industry",
+    "question": "Digboi in Assam holds a historic place in India's mineral and energy sector because it has:",
+    "options": [
+      "The largest nuclear power station in India",
+      "India's biggest anthracite coal mine",
+      "The oldest oilfield and first oil refinery in India",
+      "The largest offshore wind farm"
+    ],
+    "answer": 2,
+    "explanation": "Digboi in Assam is India's oldest oil-producing centre and home to its first oil refinery.",
+    "verified": true,
+    "source": "icse-class-10-geography-syllabus"
+  },
+  {
+    "id": "geo-090",
+    "topic": "industry",
+    "question": "Why has the Indian sugar industry increasingly shifted from the Northern Plains toward Peninsular states like Maharashtra and Tamil Nadu?",
+    "options": [
+      "Maharashtra exports sugarcane directly by inland waterways",
+      "Northern India does not grow any sugarcane",
+      "Sugar mills in the south require no freshwater",
+      "Peninsular sugarcane has higher sucrose content and a longer crushing season"
+    ],
+    "answer": 3,
+    "explanation": "The tropical maritime climate of Peninsular India yields thicker cane with higher sucrose content and allows mills to operate longer each year.",
+    "verified": true,
+    "source": "icse-class-10-geography-syllabus"
+  },
+  {
+    "id": "geo-091",
+    "topic": "industry",
+    "question": "Which climatic factor historically favoured the concentration of cotton textile mills in Mumbai and Ahmedabad?",
+    "options": [
+      "A humid maritime climate that prevents cotton thread from snapping during spinning",
+      "Sub-zero winters that harden cotton fibres",
+      "Continuous dry dust storms during summer",
+      "Heavy annual snowfall along the Konkan coast"
+    ],
+    "answer": 0,
+    "explanation": "Humidity keeps cotton fibres pliable so they do not break easily while being spun into yarn.",
+    "verified": true,
+    "source": "icse-class-10-geography-syllabus"
+  },
+  {
+    "id": "geo-092",
+    "topic": "transport",
+    "question": "The North–South Corridor of the National Highways Development Project (NHDP) links:",
+    "options": [
+      "Delhi to Mumbai",
+      "Srinagar to Kanniyakumari",
+      "Kolkata to Chennai",
+      "Porbandar to Silchar"
+    ],
+    "answer": 1,
+    "explanation": "The North–South Corridor connects Srinagar in the north to Kanniyakumari at the southern tip of mainland India.",
+    "verified": true,
+    "source": "icse-class-10-geography-syllabus"
+  },
+  {
+    "id": "geo-093",
+    "topic": "transport",
+    "question": "Which of the following is a major limitation of inland waterway transport in Peninsular India?",
+    "options": [
+      "Too many deep year-round glacial rivers",
+      "Inland waterways are the most expensive mode per tonne-km",
+      "Rivers are largely seasonal, shallow, and interrupted by waterfalls and rapids",
+      "Boats cannot carry heavy or bulky minerals"
+    ],
+    "answer": 2,
+    "explanation": "Peninsular rivers are rain-fed and seasonal, often flowing through rocky beds with rapids that restrict year-round navigation.",
+    "verified": true,
+    "source": "icse-class-10-geography-syllabus"
+  },
+  {
+    "id": "geo-094",
+    "topic": "transport",
+    "question": "What is a key operational advantage of pipeline transport over road and rail for moving crude oil and natural gas?",
+    "options": [
+      "It can easily be rerouted every week to serve small villages",
+      "It is mainly used for perishable fruits and vegetables",
+      "It requires zero initial construction cost",
+      "It operates continuously while ruling out trans-shipment losses and delays"
+    ],
+    "answer": 3,
+    "explanation": "Pipelines offer uninterrupted, energy-efficient movement of fluids and gases with minimal leakage or trans-shipment loss.",
+    "verified": true,
+    "source": "icse-class-10-geography-syllabus"
+  },
+  {
+    "id": "geo-095",
+    "topic": "transport",
+    "question": "What is the standard distance between the inner faces of the rails on Broad Gauge tracks used across most of Indian Railways?",
+    "options": [
+      "1.676 m",
+      "1.000 m",
+      "0.610 m",
+      "2.150 m"
+    ],
+    "answer": 0,
+    "explanation": "Broad Gauge has a rail spacing of 1.676 metres (5 ft 6 in) and handles the vast majority of India's rail network.",
+    "verified": true,
+    "source": "icse-class-10-geography-syllabus"
+  },
+  {
+    "id": "geo-096",
+    "topic": "transport",
+    "question": "Which tidal port on the Gulf of Kutch was developed soon after Independence to reduce congestion at Mumbai Port?",
+    "options": [
+      "Visakhapatnam",
+      "Kandla (Deendayal Port)",
+      "Tuticorin",
+      "Paradip"
+    ],
+    "answer": 1,
+    "explanation": "Kandla (now Deendayal Port) in Gujarat was developed as a major tidal port to handle cargo diverted after the loss of Karachi Port in 1947.",
+    "verified": true,
+    "source": "icse-class-10-geography-syllabus"
+  },
+  {
+    "id": "geo-097",
+    "topic": "waste",
+    "question": "The biological process of using earthworms to convert kitchen and garden organic waste into nutrient-rich manure is known as:",
+    "options": [
+      "Incineration",
+      "Sanitary landfilling",
+      "Vermicomposting",
+      "Pyrolysis"
+    ],
+    "answer": 2,
+    "explanation": "Vermicomposting relies on earthworms (such as red wigglers) to break down biodegradable organic matter into fertile compost.",
+    "verified": true,
+    "source": "icse-class-10-geography-syllabus"
+  },
+  {
+    "id": "geo-098",
+    "topic": "waste",
+    "question": "Why is a sanitary landfill considered safer than open dumping of municipal solid waste?",
+    "options": [
+      "Waste is burned openly every evening to save space",
+      "It eliminates the need for any waste segregation",
+      "Only toxic industrial sludge is poured into unlined pits",
+      "Waste is compacted, lined to stop leachate reaching groundwater, and covered with soil daily"
+    ],
+    "answer": 3,
+    "explanation": "Sanitary landfills use impermeable bottom liners, compaction, and daily soil cover to prevent odours, pests, and groundwater contamination by leachate.",
+    "verified": true,
+    "source": "icse-class-10-geography-syllabus"
+  },
+  {
+    "id": "geo-099",
+    "topic": "waste",
+    "question": "Excessive enrichment of lakes and rivers with nitrates and phosphates from fertilisers and sewage, triggering algal blooms and oxygen depletion, is called:",
+    "options": [
+      "Eutrophication",
+      "Desertification",
+      "Afforestation",
+      "Carbonisation"
+    ],
+    "answer": 0,
+    "explanation": "Eutrophication causes dense algal growth that blocks sunlight and consumes dissolved oxygen when it decomposes, harming aquatic life.",
+    "verified": true,
+    "source": "icse-class-10-geography-syllabus"
+  },
+  {
+    "id": "geo-100",
+    "topic": "waste",
+    "question": "The progressive increase in the concentration of non-biodegradable toxic substances (such as DDT or mercury) at higher levels of a food chain is termed:",
+    "options": [
+      "Biodegradation",
+      "Biomagnification",
+      "Neutralisation",
+      "Composting"
+    ],
+    "answer": 1,
+    "explanation": "Biomagnification occurs because persistent toxins are not excreted or broken down, so predators accumulate higher concentrations from their prey.",
+    "verified": true,
+    "source": "icse-class-10-geography-syllabus"
   }
 ]

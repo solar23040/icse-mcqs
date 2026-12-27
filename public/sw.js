@@ -9,7 +9,7 @@
  * Bump VERSION whenever the caching strategy changes. Old caches are removed
  * on activation.
  */
-const VERSION = 'v1';
+const VERSION = 'v2';
 const SHELL_CACHE = `icse-shell-${VERSION}`;
 const PAGES_CACHE = `icse-pages-${VERSION}`;
 const ASSETS_CACHE = `icse-assets-${VERSION}`;
@@ -23,6 +23,11 @@ const CORE_ASSETS = [
   '/icon-512.png',
   '/icon-maskable-512.png',
   '/apple-touch-icon.png',
+  '/papers/',
+  '/papers/styles.css',
+  '/papers/app.js',
+  '/papers/generator.js',
+  '/papers/search.js',
 ];
 
 const OFFLINE_HTML = `<!doctype html>
