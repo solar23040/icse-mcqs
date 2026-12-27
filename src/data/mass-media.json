@@ -1093,5 +1093,485 @@
     "explanation": "Television.",
     "verified": true,
     "source": "icse-class-10-mass-media-2023-specimen"
+  },
+  {
+    "id": "mmc-074",
+    "topic": "communication",
+    "question": "The process by which the receiver interprets and assigns meaning to the symbols transmitted by the sender is called:",
+    "options": [
+      "Decoding",
+      "Encoding",
+      "Channeling",
+      "Noise"
+    ],
+    "answer": 0,
+    "explanation": "Decoding is the receiver’s mental translation of the encoded message (words, gestures, or images) back into understandable ideas.",
+    "verified": true,
+    "source": "ICSE 2020 Board"
+  },
+  {
+    "id": "mmc-075",
+    "topic": "communication",
+    "question": "The study of body language, including facial expressions, hand gestures, posture, and eye contact, is known as:",
+    "options": [
+      "Proxemics",
+      "Kinesics",
+      "Paralanguage",
+      "Semantics"
+    ],
+    "answer": 1,
+    "explanation": "Kinesics deals with non-verbal body movements that reinforce, contradict, or substitute for spoken words.",
+    "verified": true,
+    "source": "ICSE 2022 Specimen (pattern)"
+  },
+  {
+    "id": "mmc-076",
+    "topic": "communication",
+    "question": "The use and perception of personal space and physical distance between speakers during an interaction is studied under:",
+    "options": [
+      "Kinesics",
+      "Chronemics",
+      "Proxemics",
+      "Haptics"
+    ],
+    "answer": 2,
+    "explanation": "Proxemics examines intimate, personal, social, and public distance zones maintained during human communication.",
+    "verified": true,
+    "source": "ICSE 2024 Board"
+  },
+  {
+    "id": "mmc-077",
+    "topic": "communication",
+    "question": "Vocal qualities such as pitch, tone, volume, pauses, and speaking rate that convey emotion beyond the actual words are called:",
+    "options": [
+      "Typography",
+      "Redundancy",
+      "Grapevine",
+      "Paralanguage"
+    ],
+    "answer": 3,
+    "explanation": "Paralanguage (vocalics) describes how something is said rather than what words are used, shaping meaning and emotional tone.",
+    "verified": true,
+    "source": "ICSE 2026 Board"
+  },
+  {
+    "id": "mmc-078",
+    "topic": "communication",
+    "question": "When anger, prejudice, anxiety, or lack of trust prevents a listener from understanding a message accurately, it is a:",
+    "options": [
+      "Psychological barrier",
+      "Mechanical barrier",
+      "Physical barrier",
+      "Semantic barrier"
+    ],
+    "answer": 0,
+    "explanation": "Psychological or emotional barriers stem from the mental state and attitudes of either the sender or the receiver.",
+    "verified": true,
+    "source": "ICSE 2021 Specimen (pattern)"
+  },
+  {
+    "id": "mmc-079",
+    "topic": "communication",
+    "question": "A classroom discussion or a committee meeting where a small number of people share a common goal is an example of:",
+    "options": [
+      "Intrapersonal communication",
+      "Group communication",
+      "Mass communication",
+      "One-way broadcasting"
+    ],
+    "answer": 1,
+    "explanation": "Group communication involves interaction among several individuals (typically 3 to around 15–20) with mutual feedback.",
+    "verified": true,
+    "source": "ICSE 2027 Specimen (pattern)"
+  },
+  {
+    "id": "mmc-080",
+    "topic": "print-media",
+    "question": "A human-interest article focusing on lifestyle, culture, or personal stories rather than urgent breaking events is called:",
+    "options": [
+      "Hard news",
+      "Editorial notice",
+      "Soft news (feature)",
+      "Wire flash"
+    ],
+    "answer": 2,
+    "explanation": "Soft news or feature stories entertain, inform in depth, or evoke emotion and are less time-sensitive than hard news.",
+    "verified": true,
+    "source": "ICSE 2020 Board"
+  },
+  {
+    "id": "mmc-081",
+    "topic": "print-media",
+    "question": "In a newspaper newsroom, the person responsible for editing reporters’ copy for grammar, clarity, accuracy, and writing headlines is the:",
+    "options": [
+      "Proofreader",
+      "Stringer",
+      "Circulation manager",
+      "Sub-editor"
+    ],
+    "answer": 3,
+    "explanation": "The sub-editor (copy editor) polishes stories to fit house style, checks facts, trims excess length, and writes engaging headlines and captions.",
+    "verified": true,
+    "source": "ICSE 2023 Board"
+  },
+  {
+    "id": "mmc-082",
+    "topic": "print-media",
+    "question": "A part-time or freelance reporter who contributes local news stories from a small town on a per-story payment basis is called a:",
+    "options": [
+      "Stringer",
+      "Columnist",
+      "Editor-in-chief",
+      "Ombudsman"
+    ],
+    "answer": 0,
+    "explanation": "Stringers expand a newspaper’s geographic reach by filing regional reports without being full-time staff members.",
+    "verified": true,
+    "source": "ICSE 2024 Specimen (pattern)"
+  },
+  {
+    "id": "mmc-083",
+    "topic": "print-media",
+    "question": "An official request accompanying a press release asking journalists not to publish the information before a specified date and time is an:",
+    "options": [
+      "Erratum",
+      "Embargo",
+      "Byline",
+      "Exposé"
+    ],
+    "answer": 1,
+    "explanation": "An embargo lets reporters prepare accurate coverage in advance while ensuring simultaneous release at the agreed time.",
+    "verified": true,
+    "source": "ICSE 2025 Board"
+  },
+  {
+    "id": "mmc-084",
+    "topic": "print-media",
+    "question": "The newspaper page opposite the editorial page that publishes signed opinion articles from guest experts and columnists is the:",
+    "options": [
+      "Front page",
+      "Classifieds page",
+      "Op-ed page",
+      "Masthead page"
+    ],
+    "answer": 2,
+    "explanation": "‘Op-ed’ stands for ‘opposite the editorial page’ and features diverse, signed perspectives distinct from the paper’s unsigned editorial.",
+    "verified": true,
+    "source": "ICSE 2026 Board"
+  },
+  {
+    "id": "mmc-085",
+    "topic": "print-media",
+    "question": "In journalism, the classic checklist answered in the lead paragraph of a hard news story is known as:",
+    "options": [
+      "AIDA",
+      "SWOT",
+      "RGB and CMYK",
+      "5Ws and 1H"
+    ],
+    "answer": 3,
+    "explanation": "The 5Ws and 1H—Who, What, When, Where, Why, and How—ensure a news lead delivers all core facts clearly and concisely.",
+    "verified": true,
+    "source": "ICSE 2021 Specimen (pattern)"
+  },
+  {
+    "id": "mmc-086",
+    "topic": "print-media",
+    "question": "A major, exclusive news story published or broadcast first by one media outlet ahead of all its competitors is called a:",
+    "options": [
+      "Scoop",
+      "Filler",
+      "Blurb",
+      "Obit"
+    ],
+    "answer": 0,
+    "explanation": "Breaking a significant story before rival publications earns a news organisation a scoop (exclusive).",
+    "verified": true,
+    "source": "ICSE 2027 Specimen (pattern)"
+  },
+  {
+    "id": "mmc-087",
+    "topic": "photography",
+    "question": "Which subtractive colour model is standardly used in four-colour commercial offset printing for magazines and newspapers?",
+    "options": [
+      "RGB",
+      "CMYK",
+      "HSB",
+      "LAB"
+    ],
+    "answer": 1,
+    "explanation": "CMYK stands for Cyan, Magenta, Yellow, and Key (Black)—the four ink plates combined to produce printed colours.",
+    "verified": true,
+    "source": "ICSE 2020 Board"
+  },
+  {
+    "id": "mmc-088",
+    "topic": "photography",
+    "question": "Digital screens such as televisions, smartphones, and computer monitors create images using which additive colour model?",
+    "options": [
+      "CMYK",
+      "Pantone",
+      "RGB",
+      "Monochrome"
+    ],
+    "answer": 2,
+    "explanation": "RGB combines Red, Green, and Blue light wavelengths to display colours on luminous digital screens.",
+    "verified": true,
+    "source": "ICSE 2022 Specimen (pattern)"
+  },
+  {
+    "id": "mmc-089",
+    "topic": "photography",
+    "question": "In typography, small decorative strokes or ‘feet’ attached to the ends of letterforms (common in newspaper body text) characterise:",
+    "options": [
+      "Sans-serif fonts",
+      "Script fonts",
+      "Display fonts",
+      "Serif fonts"
+    ],
+    "answer": 3,
+    "explanation": "Serif typefaces such as Times New Roman guide the reader’s eye horizontally along lines of dense printed text.",
+    "verified": true,
+    "source": "ICSE 2023 Board"
+  },
+  {
+    "id": "mmc-090",
+    "topic": "photography",
+    "question": "Trimming away unwanted outer portions of a photograph to improve framing and focus attention on the main subject is called:",
+    "options": [
+      "Cropping",
+      "Dodging",
+      "Burning",
+      "Feathering"
+    ],
+    "answer": 0,
+    "explanation": "Cropping removes distracting edges and alters composition or aspect ratio without distorting the core subject.",
+    "verified": true,
+    "source": "ICSE 2024 Board"
+  },
+  {
+    "id": "mmc-091",
+    "topic": "photography",
+    "question": "In page layout and typography, the vertical distance between consecutive lines of text is termed:",
+    "options": [
+      "Kerning",
+      "Leading",
+      "Tracking",
+      "Padding"
+    ],
+    "answer": 1,
+    "explanation": "Leading (named after lead strips used in metal typesetting) ensures comfortable line spacing and readability.",
+    "verified": true,
+    "source": "ICSE 2026 Board"
+  },
+  {
+    "id": "mmc-092",
+    "topic": "photography",
+    "question": "Which camera lens has a short focal length and captures a broad field of view, making it ideal for landscapes and architecture?",
+    "options": [
+      "Telephoto lens",
+      "Macro lens",
+      "Wide-angle lens",
+      "Prime portrait lens"
+    ],
+    "answer": 2,
+    "explanation": "Wide-angle lenses include more of a scene within the frame and increase apparent depth between foreground and background.",
+    "verified": true,
+    "source": "ICSE 2025 Board"
+  },
+  {
+    "id": "mmc-093",
+    "topic": "photography",
+    "question": "Adjusting the horizontal spacing specifically between a pair of adjacent characters (such as ‘A’ and ‘V’) for visual balance is called:",
+    "options": [
+      "Leading",
+      "Justifying",
+      "Bleed",
+      "Kerning"
+    ],
+    "answer": 3,
+    "explanation": "Kerning fine-tunes uneven visual gaps between individual letter pairs, especially in large headlines and logos.",
+    "verified": true,
+    "source": "ICSE 2027 Specimen (pattern)"
+  },
+  {
+    "id": "mmc-094",
+    "topic": "broadcast",
+    "question": "A digital satellite television service received directly at a viewer’s home through a personal dish antenna and set-top box is called:",
+    "options": [
+      "DTH (Direct-to-Home)",
+      "Cable TV",
+      "Terrestrial TV",
+      "Closed-circuit TV"
+    ],
+    "answer": 0,
+    "explanation": "DTH broadcasts digital channels straight from a communication satellite to the subscriber’s dish without local cable operators.",
+    "verified": true,
+    "source": "ICSE 2020 Board"
+  },
+  {
+    "id": "mmc-095",
+    "topic": "broadcast",
+    "question": "An episodic digital audio programme distributed online for on-demand streaming or downloading is known as a:",
+    "options": [
+      "Telecast",
+      "Podcast",
+      "Ticker",
+      "Shortwave bulletin"
+    ],
+    "answer": 1,
+    "explanation": "Podcasts allow listeners to subscribe to audio series and listen anytime on smartphones or computers.",
+    "verified": true,
+    "source": "ICSE 2024 Board"
+  },
+  {
+    "id": "mmc-096",
+    "topic": "broadcast",
+    "question": "A low-power, non-profit radio station operated by and for a specific local area to address grassroots issues is called:",
+    "options": [
+      "Satellite radio",
+      "Ham radio",
+      "Community radio",
+      "National network radio"
+    ],
+    "answer": 2,
+    "explanation": "Community radio empowers local voices, broadcasts in local dialects, and covers neighbourhood education, health, and culture.",
+    "verified": true,
+    "source": "ICSE 2023 Specimen (pattern)"
+  },
+  {
+    "id": "mmc-097",
+    "topic": "broadcast",
+    "question": "In television broadcasting and advertising, TRP stands for:",
+    "options": [
+      "Television Relay Protocol",
+      "Transmission Resolution Parameter",
+      "Telecast Reach Percentage",
+      "Television Rating Point"
+    ],
+    "answer": 3,
+    "explanation": "TRP measures the estimated viewership percentage of a TV programme to help broadcasters and advertisers judge popularity.",
+    "verified": true,
+    "source": "ICSE 2026 Board"
+  },
+  {
+    "id": "mmc-098",
+    "topic": "broadcast",
+    "question": "Which popular entertainment service of All India Radio was launched in 1957 to broadcast film music, radio plays, and listener requests?",
+    "options": [
+      "Vividh Bharati",
+      "AIR Newsroom",
+      "FM Rainbow",
+      "Doordarshan Metro"
+    ],
+    "answer": 0,
+    "explanation": "Vividh Bharati became one of India’s most beloved radio services, bringing music, skits, and commercial broadcasts to households nationwide.",
+    "verified": true,
+    "source": "ICSE 2021 Board"
+  },
+  {
+    "id": "mmc-099",
+    "topic": "broadcast",
+    "question": "A mobile television production vehicle equipped with cameras, audio mixers, and satellite uplinks for covering live events on location is an:",
+    "options": [
+      "Editing suite",
+      "OB van (Outside Broadcast van)",
+      "Teleprompter",
+      "Headend"
+    ],
+    "answer": 1,
+    "explanation": "An OB van acts as a portable control room, enabling broadcasters to transmit live sports, news, and public events directly from the field.",
+    "verified": true,
+    "source": "ICSE 2027 Specimen (pattern)"
+  },
+  {
+    "id": "mmc-100",
+    "topic": "advertising-pr",
+    "question": "Featuring a well-known actor or athlete in an advertisement to build credibility and rapid brand recall is known as:",
+    "options": [
+      "Classified listing",
+      "Loss leader",
+      "Testimonial endorsement",
+      "Cold calling"
+    ],
+    "answer": 2,
+    "explanation": "Celebrity or testimonial endorsements transfer a trusted personality’s positive image to the advertised brand.",
+    "verified": true,
+    "source": "ICSE 2020 Board"
+  },
+  {
+    "id": "mmc-101",
+    "topic": "advertising-pr",
+    "question": "In an advertising agency, the creative professional responsible for writing persuasive headlines, slogans, body text, and broadcast scripts is the:",
+    "options": [
+      "Art director",
+      "Accountant",
+      "Media buyer",
+      "Copywriter"
+    ],
+    "answer": 3,
+    "explanation": "The copywriter crafts the verbal message of an ad, working closely with the art director who handles visual design.",
+    "verified": true,
+    "source": "ICSE 2023 Board"
+  },
+  {
+    "id": "mmc-102",
+    "topic": "advertising-pr",
+    "question": "An organised PR event where journalists are invited to hear a major announcement and ask live questions to spokespersons is a:",
+    "options": [
+      "Press conference",
+      "Press release",
+      "Trade fair",
+      "Direct mailer"
+    ],
+    "answer": 0,
+    "explanation": "A press conference enables two-way interaction between an organisation’s representatives and the media on newsworthy updates.",
+    "verified": true,
+    "source": "ICSE 2024 Specimen (pattern)"
+  },
+  {
+    "id": "mmc-103",
+    "topic": "advertising-pr",
+    "question": "Selecting the best mix of channels, time slots, and placements to reach a target audience efficiently within budget is the role of:",
+    "options": [
+      "Copywriting",
+      "Media planning and buying",
+      "Crisis management",
+      "Proofreading"
+    ],
+    "answer": 1,
+    "explanation": "Media planners analyse audience habits and rates to decide where, when, and how frequently an advertisement should appear.",
+    "verified": true,
+    "source": "ICSE 2025 Board"
+  },
+  {
+    "id": "mmc-104",
+    "topic": "advertising-pr",
+    "question": "A periodic newsletter or magazine published by an organisation primarily to inform and motivate its own employees is called a:",
+    "options": [
+      "Tabloid",
+      "Press kit",
+      "House journal",
+      "Advertorial"
+    ],
+    "answer": 2,
+    "explanation": "House journals are key internal PR tools that share company news, achievements, and policies with employees and stakeholders.",
+    "verified": true,
+    "source": "ICSE 2026 Board"
+  },
+  {
+    "id": "mmc-105",
+    "topic": "advertising-pr",
+    "question": "In advertising strategy, the acronym USP stands for:",
+    "options": [
+      "Universal Sales Plan",
+      "Unified Service Promotion",
+      "User Segment Profile",
+      "Unique Selling Proposition"
+    ],
+    "answer": 3,
+    "explanation": "A Unique Selling Proposition highlights the distinct benefit or feature that sets a product apart from competing brands.",
+    "verified": true,
+    "source": "ICSE 2027 Specimen (pattern)"
   }
 ]

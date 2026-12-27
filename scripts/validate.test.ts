@@ -272,8 +272,8 @@ describe('project files', () => {
     const report = validateProject(projectRoot);
 
     expect(report.errors).toEqual([]);
-    expect(report.total).toBe(913);
-    expect(report.counts.map((item) => item.count)).toEqual([103, 75, 70, 75, 60, 70, 115, 110, 74, 0, 88, 73]);
+    expect(report.total).toBe(1019);
+    expect(report.counts.map((item) => item.count)).toEqual([103, 75, 70, 75, 100, 70, 115, 110, 108, 0, 88, 105]);
   });
 });
 

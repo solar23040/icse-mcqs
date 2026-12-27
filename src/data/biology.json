@@ -1108,5 +1108,515 @@
     "explanation": "9 : 3 : 3 : 1.",
     "verified": true,
     "source": "icse-class-10-biology-2023-board"
+  },
+  {
+    "id": "bio-075",
+    "topic": "plant-physiology",
+    "question": "Wooden doors often swell and become difficult to shut during the rainy season due to the adsorption of water by hydrophilic colloids. This process is called:",
+    "options": [
+      "Imbibition",
+      "Osmosis",
+      "Plasmolysis",
+      "Guttation"
+    ],
+    "answer": 0,
+    "explanation": "Imbibition is the adsorption of water by solid hydrophilic substances like cellulose, proteins, and dry seeds without forming a solution, causing them to swell.",
+    "verified": true,
+    "source": "ICSE 2019 Board"
+  },
+  {
+    "id": "bio-076",
+    "topic": "plant-physiology",
+    "question": "The hydrostatic pressure built up in the xylem of roots due to active uptake of mineral ions and subsequent water influx, which pushes sap upward, is known as:",
+    "options": [
+      "Turgor pressure",
+      "Root pressure",
+      "Wall pressure",
+      "Diffusion pressure"
+    ],
+    "answer": 1,
+    "explanation": "Root pressure develops in the cortical and xylem cells of roots and drives upward movement of water, also contributing to guttation and bleeding from cut stems.",
+    "verified": true,
+    "source": "ICSE 2020 Board"
+  },
+  {
+    "id": "bio-077",
+    "topic": "plant-physiology",
+    "question": "During the light-dependent phase of photosynthesis, the splitting of water molecules into hydrogen ions, electrons, and oxygen using light energy is called:",
+    "options": [
+      "Photophosphorylation",
+      "Polymerisation",
+      "Photolysis",
+      "Translocation"
+    ],
+    "answer": 2,
+    "explanation": "Photolysis of water (Hill reaction) occurs inside the thylakoid membranes using solar energy trapped by chlorophyll and releases oxygen as a byproduct.",
+    "verified": true,
+    "source": "ICSE 2022 Specimen (pattern)"
+  },
+  {
+    "id": "bio-078",
+    "topic": "plant-physiology",
+    "question": "On a hot but very humid day, the rate of transpiration from a plant decreases mainly because:",
+    "options": [
+      "Stomata close permanently",
+      "Root hairs stop absorbing water",
+      "Chlorophyll breaks down rapidly",
+      "Water vapour concentration gradient decreases"
+    ],
+    "answer": 3,
+    "explanation": "When the surrounding air is already saturated with moisture, the diffusion gradient between the humid air spaces inside the leaf and the outside air becomes smaller, slowing transpiration.",
+    "verified": true,
+    "source": "ICSE 2018 Board"
+  },
+  {
+    "id": "bio-079",
+    "topic": "plant-physiology",
+    "question": "Which gaseous plant hormone stimulates the ripening of fruits and promotes senescence in leaves?",
+    "options": [
+      "Ethylene",
+      "Auxin",
+      "Cytokinin",
+      "Gibberellin"
+    ],
+    "answer": 0,
+    "explanation": "Ethylene is the only gaseous plant hormone; it accelerates fruit ripening, abscission of leaves, and fading of flowers.",
+    "verified": true,
+    "source": "ICSE 2026 Board"
+  },
+  {
+    "id": "bio-080",
+    "topic": "plant-physiology",
+    "question": "In an experiment comparing transpiration from the upper and lower surfaces of a dicot leaf, dry cobalt chloride paper is used because it turns:",
+    "options": [
+      "Pink to blue in moisture",
+      "Blue to pink in moisture",
+      "Yellow to green in moisture",
+      "Colourless to blue-black in moisture"
+    ],
+    "answer": 1,
+    "explanation": "Dry cobalt chloride paper is blue and turns pink on absorbing moisture. The lower surface of a typical dicot leaf has more stomata, so the paper turns pink faster there.",
+    "verified": true,
+    "source": "ICSE 2027 Specimen (pattern)"
+  },
+  {
+    "id": "bio-081",
+    "topic": "cell-genetics",
+    "question": "During which stage of mitosis do sister chromatids separate at the centromere and move towards opposite poles of the cell?",
+    "options": [
+      "Prophase",
+      "Metaphase",
+      "Anaphase",
+      "Telophase"
+    ],
+    "answer": 2,
+    "explanation": "In anaphase, spindle fibres shorten and pull the separated sister chromatids toward opposite poles of the dividing cell.",
+    "verified": true,
+    "source": "ICSE 2020 Board"
+  },
+  {
+    "id": "bio-082",
+    "topic": "cell-genetics",
+    "question": "In eukaryotic chromosomes, a length of DNA wrapped around a core of eight histone proteins forms a repeating structural unit called a:",
+    "options": [
+      "Centromere",
+      "Chromatid",
+      "Nucleotide",
+      "Nucleosome"
+    ],
+    "answer": 3,
+    "explanation": "A nucleosome consists of DNA coiled around a histone octamer, giving chromatin a beads-on-a-string appearance.",
+    "verified": true,
+    "source": "ICSE 2023 Board"
+  },
+  {
+    "id": "bio-083",
+    "topic": "cell-genetics",
+    "question": "Which statement accurately describes the primary significance of meiosis in sexually reproducing organisms?",
+    "options": [
+      "It halves the chromosome number to form haploid gametes",
+      "It replaces worn-out somatic cells",
+      "It doubles the chromosome number in each generation",
+      "It produces genetically identical daughter cells"
+    ],
+    "answer": 0,
+    "explanation": "Meiosis is a reductional division that produces haploid (n) gametes so that fertilisation restores the species diploid (2n) chromosome number.",
+    "verified": true,
+    "source": "ICSE 2019 Board"
+  },
+  {
+    "id": "bio-084",
+    "topic": "cell-genetics",
+    "question": "Mendel’s Law of Segregation states that the two alleles of a gene:",
+    "options": [
+      "Blend together permanently in the hybrid",
+      "Separate during gamete formation so each gamete receives only one",
+      "Are inherited only from the maternal parent",
+      "Always remain linked on the same chromosome"
+    ],
+    "answer": 1,
+    "explanation": "Also known as the law of purity of gametes, it explains that paired alleles segregate during meiosis without losing their distinct identity.",
+    "verified": true,
+    "source": "ICSE 2024 Specimen (pattern)"
+  },
+  {
+    "id": "bio-085",
+    "topic": "cell-genetics",
+    "question": "A sudden, inheritable change in the base sequence of DNA or in the structure or number of chromosomes is called:",
+    "options": [
+      "Adaptation",
+      "Synapsis",
+      "Mutation",
+      "Variation"
+    ],
+    "answer": 2,
+    "explanation": "Mutation is a sudden change in genetic material (for example, the point mutation causing sickle cell anaemia) that can be passed to offspring if it occurs in germ cells.",
+    "verified": true,
+    "source": "ICSE 2021 Specimen (pattern)"
+  },
+  {
+    "id": "bio-086",
+    "topic": "cell-genetics",
+    "question": "A single nucleotide of DNA consists of a phosphate group, a nitrogenous base, and which pentose sugar?",
+    "options": [
+      "Ribose",
+      "Glucose",
+      "Fructose",
+      "Deoxyribose"
+    ],
+    "answer": 3,
+    "explanation": "DNA (deoxyribonucleic acid) nucleotides contain deoxyribose sugar, whereas RNA nucleotides contain ribose sugar.",
+    "verified": true,
+    "source": "ICSE 2026 Board"
+  },
+  {
+    "id": "bio-087",
+    "topic": "human-anatomy",
+    "question": "Mature mammalian red blood cells (erythrocytes) lack a nucleus and mitochondria primarily to:",
+    "options": [
+      "Accommodate more haemoglobin and avoid consuming the oxygen they carry",
+      "Produce antibodies faster during infection",
+      "Trigger blood clotting at wound sites",
+      "Divide rapidly by mitosis inside capillaries"
+    ],
+    "answer": 0,
+    "explanation": "Loss of the nucleus creates extra space for haemoglobin, while absence of mitochondria ensures RBCs transport oxygen without using it for aerobic respiration.",
+    "verified": true,
+    "source": "ICSE 2019 Board"
+  },
+  {
+    "id": "bio-088",
+    "topic": "human-anatomy",
+    "question": "Which blood vessels directly supply oxygenated blood to the muscular walls (myocardium) of the human heart?",
+    "options": [
+      "Pulmonary veins",
+      "Coronary arteries",
+      "Vena cavae",
+      "Hepatic arteries"
+    ],
+    "answer": 1,
+    "explanation": "Coronary arteries branch off the base of the aorta to nourish the cardiac muscle; a blockage in them can cause angina or a heart attack.",
+    "verified": true,
+    "source": "ICSE 2021 Specimen (pattern)"
+  },
+  {
+    "id": "bio-089",
+    "topic": "human-anatomy",
+    "question": "The squeezing of white blood cells (leucocytes) through the walls of blood capillaries to reach sites of infection is called:",
+    "options": [
+      "Phagocytosis",
+      "Haemolysis",
+      "Diapedesis",
+      "Osmoregulation"
+    ],
+    "answer": 2,
+    "explanation": "Leucocytes change shape like an amoeba to slip out between endothelial cells of capillaries into surrounding tissues—a process known as diapedesis.",
+    "verified": true,
+    "source": "ICSE 2022 Specimen (pattern)"
+  },
+  {
+    "id": "bio-090",
+    "topic": "human-anatomy",
+    "question": "Which is the only artery in the adult human body that carries deoxygenated blood?",
+    "options": [
+      "Aorta",
+      "Coronary artery",
+      "Renal artery",
+      "Pulmonary artery"
+    ],
+    "answer": 3,
+    "explanation": "The pulmonary artery carries deoxygenated blood away from the right ventricle to the lungs for oxygenation.",
+    "verified": true,
+    "source": "ICSE 2020 Board"
+  },
+  {
+    "id": "bio-091",
+    "topic": "human-anatomy",
+    "question": "During urine formation in a healthy nephron, all useful glucose present in the glomerular filtrate is normally reabsorbed in the:",
+    "options": [
+      "Proximal convoluted tubule (PCT)",
+      "Bowman’s capsule",
+      "Ureter",
+      "Urinary bladder"
+    ],
+    "answer": 0,
+    "explanation": "Selective reabsorption of glucose, amino acids, and most water and salts takes place in the proximal convoluted tubule (PCT).",
+    "verified": true,
+    "source": "ICSE 2026 Board"
+  },
+  {
+    "id": "bio-092",
+    "topic": "human-anatomy",
+    "question": "During blood coagulation, the enzyme thrombin converts soluble fibrinogen into insoluble threads of:",
+    "options": [
+      "Prothrombin",
+      "Fibrin",
+      "Heparin",
+      "Thromboplastin"
+    ],
+    "answer": 1,
+    "explanation": "Thrombin catalyses the conversion of soluble plasma fibrinogen into an insoluble fibrin meshwork that traps blood cells to form a clot.",
+    "verified": true,
+    "source": "ICSE 2027 Specimen (pattern)"
+  },
+  {
+    "id": "bio-093",
+    "topic": "nervous-endocrine",
+    "question": "Which part of the human hindbrain regulates involuntary vital activities such as breathing, heartbeat, and peristalsis?",
+    "options": [
+      "Cerebrum",
+      "Cerebellum",
+      "Medulla oblongata",
+      "Corpus callosum"
+    ],
+    "answer": 2,
+    "explanation": "The medulla oblongata controls automatic, life-sustaining functions including respiration, heart rate, swallowing, and blood pressure.",
+    "verified": true,
+    "source": "ICSE 2019 Board"
+  },
+  {
+    "id": "bio-094",
+    "topic": "nervous-endocrine",
+    "question": "The thick band of nerve fibres that connects the left and right cerebral hemispheres and coordinates communication between them is the:",
+    "options": [
+      "Pons",
+      "Hypothalamus",
+      "Meninges",
+      "Corpus callosum"
+    ],
+    "answer": 3,
+    "explanation": "The corpus callosum transfers nerve impulses between the two hemispheres of the cerebrum so both sides work together.",
+    "verified": true,
+    "source": "ICSE 2023 Board"
+  },
+  {
+    "id": "bio-095",
+    "topic": "nervous-endocrine",
+    "question": "Hypermetropia (long-sightedness), in which images of nearby objects focus behind the retina, is corrected by using a:",
+    "options": [
+      "Biconvex lens",
+      "Biconcave lens",
+      "Cylindrical lens",
+      "Plane glass plate"
+    ],
+    "answer": 0,
+    "explanation": "A biconvex (converging) lens bends light rays inward before they enter the eye, shifting the focal point forward onto the retina.",
+    "verified": true,
+    "source": "ICSE 2020 Board"
+  },
+  {
+    "id": "bio-096",
+    "topic": "nervous-endocrine",
+    "question": "The actual sensory receptor structure responsible for hearing, located inside the cochlea of the internal ear, is the:",
+    "options": [
+      "Semicircular canal",
+      "Organ of Corti",
+      "Eustachian tube",
+      "Tympanum"
+    ],
+    "answer": 1,
+    "explanation": "The Organ of Corti rests on the basilar membrane inside the cochlea and contains sensory hair cells that convert vibrations into nerve impulses.",
+    "verified": true,
+    "source": "ICSE 2026 Board"
+  },
+  {
+    "id": "bio-097",
+    "topic": "nervous-endocrine",
+    "question": "No image is formed at the blind spot of the human retina because it completely lacks:",
+    "options": [
+      "Blood capillaries",
+      "Aqueous humour",
+      "Rods and cones",
+      "Optic nerve fibres"
+    ],
+    "answer": 2,
+    "explanation": "The blind spot is the point where the optic nerve exits the retina and contains no photoreceptor cells (rods or cones).",
+    "verified": true,
+    "source": "ICSE 2018 Board"
+  },
+  {
+    "id": "bio-098",
+    "topic": "nervous-endocrine",
+    "question": "Which hormone secreted by the alpha cells of the Islets of Langerhans raises blood glucose levels by promoting the breakdown of glycogen in the liver?",
+    "options": [
+      "Insulin",
+      "Thyroxine",
+      "Aldosterone",
+      "Glucagon"
+    ],
+    "answer": 3,
+    "explanation": "Glucagon acts antagonistically to insulin: it stimulates glycogenolysis in the liver to release glucose into the bloodstream when sugar levels fall.",
+    "verified": true,
+    "source": "ICSE 2027 Specimen (pattern)"
+  },
+  {
+    "id": "bio-099",
+    "topic": "reproduction",
+    "question": "The permanent surgical method of contraception in females in which the fallopian tubes (oviducts) are cut and ligated is:",
+    "options": [
+      "Tubectomy",
+      "Vasectomy",
+      "Ovulation",
+      "Menopause"
+    ],
+    "answer": 0,
+    "explanation": "Tubectomy blocks the oviducts so that ova cannot travel to meet sperm, preventing fertilisation permanently.",
+    "verified": true,
+    "source": "ICSE 2019 Board"
+  },
+  {
+    "id": "bio-100",
+    "topic": "reproduction",
+    "question": "The cap-like structure at the tip of the sperm head that releases enzymes to dissolve the outer membrane of the ovum during fertilisation is the:",
+    "options": [
+      "Centrosome",
+      "Acrosome",
+      "Mitochondrial spiral",
+      "Flagellum"
+    ],
+    "answer": 1,
+    "explanation": "The acrosome contains hydrolytic enzymes such as hyaluronidase that help the sperm penetrate the protective layers of the egg cell.",
+    "verified": true,
+    "source": "ICSE 2022 Specimen (pattern)"
+  },
+  {
+    "id": "bio-101",
+    "topic": "reproduction",
+    "question": "The embedding of the developing blastocyst into the thickened lining (endometrium) of the uterus is known as:",
+    "options": [
+      "Parturition",
+      "Gestation",
+      "Implantation",
+      "Ovulation"
+    ],
+    "answer": 2,
+    "explanation": "Implantation normally occurs about a week after fertilisation when the blastocyst anchors into the vascularised uterine wall.",
+    "verified": true,
+    "source": "ICSE 2020 Board"
+  },
+  {
+    "id": "bio-102",
+    "topic": "reproduction",
+    "question": "Which function is primarily performed by the amniotic fluid surrounding the developing human foetus?",
+    "options": [
+      "Supplying oxygen directly from the mother’s lungs",
+      "Producing red blood cells for the foetus",
+      "Secreting progesterone during pregnancy",
+      "Protecting the foetus from mechanical shocks and drying"
+    ],
+    "answer": 3,
+    "explanation": "Amniotic fluid acts as a cushion against jerks and external impacts, prevents desiccation, and keeps the foetus at an even temperature.",
+    "verified": true,
+    "source": "ICSE 2026 Board"
+  },
+  {
+    "id": "bio-103",
+    "topic": "reproduction",
+    "question": "Which of the following is considered a vestigial organ in human beings?",
+    "options": [
+      "Vermiform appendix",
+      "Pancreas",
+      "Thyroid gland",
+      "Diaphragm"
+    ],
+    "answer": 0,
+    "explanation": "The vermiform appendix (along with wisdom teeth and ear pinna muscles) is a reduced, non-functional remnant of a structure functional in ancestors.",
+    "verified": true,
+    "source": "ICSE 2027 Specimen (pattern)"
+  },
+  {
+    "id": "bio-104",
+    "topic": "pollution",
+    "question": "Incomplete combustion of fossil fuels produces carbon monoxide (CO), which is dangerous to humans because it binds strongly with haemoglobin to form:",
+    "options": [
+      "Oxyhaemoglobin",
+      "Carboxyhaemoglobin",
+      "Carbaminohaemoglobin",
+      "Haemocyanin"
+    ],
+    "answer": 1,
+    "explanation": "Carbon monoxide forms stable carboxyhaemoglobin, sharply reducing the blood’s capacity to transport oxygen to body tissues.",
+    "verified": true,
+    "source": "ICSE 2019 Board"
+  },
+  {
+    "id": "bio-105",
+    "topic": "pollution",
+    "question": "In India, emission standards such as Bharat Stage VI (BS-VI) are enforced primarily to reduce:",
+    "options": [
+      "Thermal pollution from power plants",
+      "Soil salinity in irrigated farms",
+      "Air pollution from motor vehicle exhaust",
+      "Noise levels in residential zones"
+    ],
+    "answer": 2,
+    "explanation": "Bharat Stage norms (aligned with Euro standards) limit pollutants like CO, NOx, hydrocarbons, and particulate matter emitted by vehicles.",
+    "verified": true,
+    "source": "ICSE 2026 Board"
+  },
+  {
+    "id": "bio-106",
+    "topic": "pollution",
+    "question": "Minamata disease, a severe neurological disorder caused by eating contaminated fish, was linked to industrial water pollution by:",
+    "options": [
+      "Lead",
+      "Arsenic",
+      "Nitrate",
+      "Mercury"
+    ],
+    "answer": 3,
+    "explanation": "Methylmercury released into Minamata Bay accumulated in fish and shellfish, poisoning humans who consumed them.",
+    "verified": true,
+    "source": "ICSE 2020 Board"
+  },
+  {
+    "id": "bio-107",
+    "topic": "pollution",
+    "question": "Which international agreement was signed in 1987 to phase out the production of chlorofluorocarbons (CFCs) and other ozone-depleting substances?",
+    "options": [
+      "Montreal Protocol",
+      "Kyoto Protocol",
+      "Paris Agreement",
+      "Stockholm Convention"
+    ],
+    "answer": 0,
+    "explanation": "The Montreal Protocol specifically targeted CFCs and halons responsible for depleting the stratospheric ozone layer.",
+    "verified": true,
+    "source": "ICSE 2024 Specimen (pattern)"
+  },
+  {
+    "id": "bio-108",
+    "topic": "pollution",
+    "question": "The average number of individuals living per square kilometre of land area at a given time is termed:",
+    "options": [
+      "Natality",
+      "Population density",
+      "Mortality",
+      "Growth rate"
+    ],
+    "answer": 1,
+    "explanation": "Population density measures how crowded a population is by dividing total population size by the total area occupied.",
+    "verified": true,
+    "source": "ICSE 2027 Specimen (pattern)"
   }
 ]

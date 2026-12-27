@@ -3,7 +3,12 @@
     "id": "lang-001",
     "topic": "comprehension",
     "question": "Choose the correct meaning of 'avoided' as used in: 'There was no danger if you avoided pneumonia.'",
-    "options": ["steering clear away", "a huge hole or gap", "to not include", "stayed away from"],
+    "options": [
+      "steering clear away",
+      "a huge hole or gap",
+      "to not include",
+      "stayed away from"
+    ],
     "answer": 3,
     "explanation": "In context, 'avoided pneumonia' means stayed away from / prevented contracting it.",
     "verified": true,
@@ -13,7 +18,12 @@
     "id": "lang-002",
     "topic": "comprehension",
     "question": "Choose the correct meaning of 'following' as used in: 'I could see he was not following me.'",
-    "options": ["running after", "paying attention", "distracted", "one after another"],
+    "options": [
+      "running after",
+      "paying attention",
+      "distracted",
+      "one after another"
+    ],
     "answer": 1,
     "explanation": "While reading aloud, 'not following' means not paying attention to or understanding the story.",
     "verified": true,
@@ -23,7 +33,12 @@
     "id": "lang-003",
     "topic": "comprehension",
     "question": "Which word means the OPPOSITE of 'concluded'?",
-    "options": ["evidently", "commenced", "waiting", "relaxed"],
+    "options": [
+      "evidently",
+      "commenced",
+      "waiting",
+      "relaxed"
+    ],
     "answer": 1,
     "explanation": "'Commenced' means started or began — the antonym of 'concluded' (ended).",
     "verified": true,
@@ -213,7 +228,12 @@
     "id": "lang-016",
     "topic": "prepositions",
     "question": "He acted according _____ my instructions.",
-    "options": ["with", "to", "for", "from"],
+    "options": [
+      "with",
+      "to",
+      "for",
+      "from"
+    ],
     "answer": 1,
     "explanation": "The fixed prepositional phrase is 'according to'.",
     "verified": true,
@@ -223,7 +243,12 @@
     "id": "lang-017",
     "topic": "prepositions",
     "question": "I have not seen Sonia _____ last May.",
-    "options": ["for", "from", "since", "during"],
+    "options": [
+      "for",
+      "from",
+      "since",
+      "during"
+    ],
     "answer": 2,
     "explanation": "'since' is used with a specific starting point in time ('last May') with the present perfect tense.",
     "verified": true,
@@ -233,7 +258,12 @@
     "id": "lang-018",
     "topic": "prepositions",
     "question": "Ms. Sharma refused to buy a new car because the cost was _____ her means.",
-    "options": ["beside", "under", "beyond", "without"],
+    "options": [
+      "beside",
+      "under",
+      "beyond",
+      "without"
+    ],
     "answer": 2,
     "explanation": "The idiomatic phrase 'beyond one's means' indicates something unaffordable.",
     "verified": true,
@@ -243,7 +273,12 @@
     "id": "lang-019",
     "topic": "prepositions",
     "question": "They scaled up the wall _____ means of a rope.",
-    "options": ["with", "by", "through", "over"],
+    "options": [
+      "with",
+      "by",
+      "through",
+      "over"
+    ],
     "answer": 1,
     "explanation": "The fixed phrase is 'by means of'.",
     "verified": true,
@@ -253,7 +288,12 @@
     "id": "lang-020",
     "topic": "prepositions",
     "question": "Father patted Jai _____ his back for his good results.",
-    "options": ["over", "at", "on", "upon"],
+    "options": [
+      "over",
+      "at",
+      "on",
+      "upon"
+    ],
     "answer": 2,
     "explanation": "We say 'pat someone on the back'.",
     "verified": true,
@@ -263,7 +303,12 @@
     "id": "lang-021",
     "topic": "prepositions",
     "question": "Gina has a great passion _____ classical music.",
-    "options": ["for", "in", "to", "with"],
+    "options": [
+      "for",
+      "in",
+      "to",
+      "with"
+    ],
     "answer": 0,
     "explanation": "The noun 'passion' takes the preposition 'for'.",
     "verified": true,
@@ -273,7 +318,12 @@
     "id": "lang-022",
     "topic": "grammar",
     "question": "Neither the captain nor the players _____ happy with the umpire's decision.",
-    "options": ["was", "were", "has been", "is"],
+    "options": [
+      "was",
+      "were",
+      "has been",
+      "is"
+    ],
     "answer": 1,
     "explanation": "With 'neither ... nor', the verb agrees with the nearer subject ('players', plural → 'were').",
     "verified": true,
@@ -283,7 +333,12 @@
     "id": "lang-023",
     "topic": "grammar",
     "question": "Hardly had the train arrived _____ the passengers rushed out.",
-    "options": ["than", "when", "then", "while"],
+    "options": [
+      "than",
+      "when",
+      "then",
+      "while"
+    ],
     "answer": 1,
     "explanation": "'Hardly / Scarcely ... when' is the correct correlative pair (unlike 'No sooner ... than').",
     "verified": true,
@@ -293,7 +348,12 @@
     "id": "lang-024",
     "topic": "grammar",
     "question": "No sooner did the bell ring _____ the students ran into the playground.",
-    "options": ["when", "than", "then", "before"],
+    "options": [
+      "when",
+      "than",
+      "then",
+      "before"
+    ],
     "answer": 1,
     "explanation": "'No sooner' is always paired with 'than'.",
     "verified": true,
@@ -303,7 +363,12 @@
     "id": "lang-025",
     "topic": "grammar",
     "question": "By the time we reached the station, the train _____ already left.",
-    "options": ["has", "have", "had", "was"],
+    "options": [
+      "has",
+      "have",
+      "had",
+      "was"
+    ],
     "answer": 2,
     "explanation": "Past perfect ('had left') shows the earlier of two past events.",
     "verified": true,
@@ -313,7 +378,12 @@
     "id": "lang-026",
     "topic": "grammar",
     "question": "If I _____ you, I would apologise immediately.",
-    "options": ["am", "was", "were", "had been"],
+    "options": [
+      "am",
+      "was",
+      "were",
+      "had been"
+    ],
     "answer": 2,
     "explanation": "The unreal/hypothetical conditional uses the subjunctive 'were' for all subjects.",
     "verified": true,
@@ -353,7 +423,12 @@
     "id": "lang-029",
     "topic": "comprehension",
     "question": "Which word is closest in meaning to 'reluctant'?",
-    "options": ["eager", "unwilling", "careless", "confident"],
+    "options": [
+      "eager",
+      "unwilling",
+      "careless",
+      "confident"
+    ],
     "answer": 1,
     "explanation": "'Reluctant' means hesitant or unwilling to do something.",
     "verified": true,
@@ -363,7 +438,12 @@
     "id": "lang-030",
     "topic": "comprehension",
     "question": "Which phrase correctly replaces the idiomatic verb 'put off' in: 'The match was put off due to rain'?",
-    "options": ["cancelled", "postponed", "started", "enjoyed"],
+    "options": [
+      "cancelled",
+      "postponed",
+      "started",
+      "enjoyed"
+    ],
     "answer": 1,
     "explanation": "'Put off' means postponed to a later date or time.",
     "verified": true,
@@ -373,7 +453,12 @@
     "id": "lang-031",
     "topic": "grammar",
     "question": "The principal, along with the teachers, _____ attending the annual conference.",
-    "options": ["is", "are", "were", "have been"],
+    "options": [
+      "is",
+      "are",
+      "were",
+      "have been"
+    ],
     "answer": 0,
     "explanation": "When subjects are linked by 'along with', 'as well as', or 'together with', the verb agrees with the first subject ('The principal', singular → 'is').",
     "verified": true,
@@ -383,7 +468,12 @@
     "id": "lang-032",
     "topic": "grammar",
     "question": "Each of the participants _____ given a certificate of merit at the ceremony.",
-    "options": ["were", "are", "was", "have been"],
+    "options": [
+      "were",
+      "are",
+      "was",
+      "have been"
+    ],
     "answer": 2,
     "explanation": "'Each of' takes a singular verb even when followed by a plural noun ('participants').",
     "verified": true,
@@ -393,7 +483,12 @@
     "id": "lang-033",
     "topic": "grammar",
     "question": "If she had studied harder, she _____ the scholarship easily.",
-    "options": ["would win", "will win", "had won", "would have won"],
+    "options": [
+      "would win",
+      "will win",
+      "had won",
+      "would have won"
+    ],
     "answer": 3,
     "explanation": "The third conditional uses 'If + past perfect' in the if-clause and 'would have + past participle' in the main clause.",
     "verified": true,
@@ -403,7 +498,12 @@
     "id": "lang-034",
     "topic": "grammar",
     "question": "My uncle is _____ European tourist who arrived in India _____ hour ago.",
-    "options": ["an, an", "a, an", "a, a", "the, a"],
+    "options": [
+      "an, an",
+      "a, an",
+      "a, a",
+      "the, a"
+    ],
     "answer": 1,
     "explanation": "'European' begins with a consonant 'y' sound (takes 'a'), while 'hour' has a silent 'h' and begins with a vowel sound (takes 'an').",
     "verified": true,
@@ -413,7 +513,12 @@
     "id": "lang-035",
     "topic": "grammar",
     "question": "You _____ not park your vehicle in front of the hospital gate; it is strictly prohibited.",
-    "options": ["might", "need", "must", "would"],
+    "options": [
+      "might",
+      "need",
+      "must",
+      "would"
+    ],
     "answer": 2,
     "explanation": "'Must not' expresses strong prohibition or an absolute rule.",
     "verified": true,
@@ -423,7 +528,12 @@
     "id": "lang-036",
     "topic": "grammar",
     "question": "Riya _____ in this library since eight o'clock this morning.",
-    "options": ["is studying", "has been studying", "studied", "was studying"],
+    "options": [
+      "is studying",
+      "has been studying",
+      "studied",
+      "was studying"
+    ],
     "answer": 1,
     "explanation": "An action that began in the past ('since eight o'clock') and is still continuing takes the present perfect continuous tense.",
     "verified": true,
@@ -433,7 +543,12 @@
     "id": "lang-037",
     "topic": "grammar",
     "question": "The manager asked his assistant to _____ the minutes of the meeting carefully.",
-    "options": ["take down", "give up", "turn down", "break into"],
+    "options": [
+      "take down",
+      "give up",
+      "turn down",
+      "break into"
+    ],
     "answer": 0,
     "explanation": "'Take down' means to write down or record notes; 'turn down' means reject, 'give up' means quit, and 'break into' means enter forcibly.",
     "verified": true,
@@ -443,7 +558,12 @@
     "id": "lang-038",
     "topic": "prepositions",
     "question": "All students must abide _____ the rules of the school.",
-    "options": ["with", "by", "to", "for"],
+    "options": [
+      "with",
+      "by",
+      "to",
+      "for"
+    ],
     "answer": 1,
     "explanation": "The fixed phrasal preposition with 'abide' meaning obey or follow is 'by'.",
     "verified": true,
@@ -453,7 +573,12 @@
     "id": "lang-039",
     "topic": "prepositions",
     "question": "A wise leader is never blind _____ the suffering of the common people.",
-    "options": ["in", "of", "with", "to"],
+    "options": [
+      "in",
+      "of",
+      "with",
+      "to"
+    ],
     "answer": 3,
     "explanation": "'Blind to' means ignoring or unaware of something figuratively (whereas 'blind in' refers to physical sight loss in an eye).",
     "verified": true,
@@ -463,7 +588,12 @@
     "id": "lang-040",
     "topic": "prepositions",
     "question": "The clerk was accused _____ forging his superior's signature.",
-    "options": ["of", "for", "with", "by"],
+    "options": [
+      "of",
+      "for",
+      "with",
+      "by"
+    ],
     "answer": 0,
     "explanation": "The verb 'accuse' always takes the preposition 'of' to introduce the charge.",
     "verified": true,
@@ -473,7 +603,12 @@
     "id": "lang-041",
     "topic": "prepositions",
     "question": "My grandmother always preferred walking in the garden _____ watching television.",
-    "options": ["than", "over", "to", "from"],
+    "options": [
+      "than",
+      "over",
+      "to",
+      "from"
+    ],
     "answer": 2,
     "explanation": "The verb 'prefer' takes 'to' (never 'than') when comparing two nouns or gerunds.",
     "verified": true,
@@ -483,7 +618,12 @@
     "id": "lang-042",
     "topic": "prepositions",
     "question": "Many villagers died _____ cholera before the medical team arrived.",
-    "options": ["from", "by", "with", "of"],
+    "options": [
+      "from",
+      "by",
+      "with",
+      "of"
+    ],
     "answer": 3,
     "explanation": "We use 'die of' for a disease or illness (e.g., cholera, fever, cancer).",
     "verified": true,
@@ -493,7 +633,12 @@
     "id": "lang-043",
     "topic": "prepositions",
     "question": "The coach congratulated the team _____ winning the interstate championship.",
-    "options": ["for", "on", "at", "about"],
+    "options": [
+      "for",
+      "on",
+      "at",
+      "about"
+    ],
     "answer": 1,
     "explanation": "The fixed collocation is 'congratulate someone on' an achievement or occasion.",
     "verified": true,
@@ -653,7 +798,12 @@
     "id": "lang-054",
     "topic": "comprehension",
     "question": "Which word means the OPPOSITE of 'generous'?",
-    "options": ["charitable", "miserly", "courteous", "humble"],
+    "options": [
+      "charitable",
+      "miserly",
+      "courteous",
+      "humble"
+    ],
     "answer": 1,
     "explanation": "'Miserly' means unwilling to spend or share money, which is the opposite of 'generous'.",
     "verified": true,
@@ -663,7 +813,12 @@
     "id": "lang-055",
     "topic": "comprehension",
     "question": "Choose the correct meaning of 'faint' as used in: 'She heard a faint knock at the door.'",
-    "options": ["dizzy", "unconscious", "barely audible", "angry"],
+    "options": [
+      "dizzy",
+      "unconscious",
+      "barely audible",
+      "angry"
+    ],
     "answer": 2,
     "explanation": "In this context, 'faint' describes a very weak or barely audible sound.",
     "verified": true,
@@ -673,7 +828,12 @@
     "id": "lang-056",
     "topic": "comprehension",
     "question": "Which word is closest in meaning to 'abundant'?",
-    "options": ["scarce", "plentiful", "fragile", "ordinary"],
+    "options": [
+      "scarce",
+      "plentiful",
+      "fragile",
+      "ordinary"
+    ],
     "answer": 1,
     "explanation": "'Abundant' means existing or available in large quantities, i.e., 'plentiful'.",
     "verified": true,
@@ -683,7 +843,12 @@
     "id": "lang-057",
     "topic": "comprehension",
     "question": "What does the idiom 'once in a blue moon' mean in: 'He visits his hometown once in a blue moon.'?",
-    "options": ["very rarely", "every single month", "during winter nights", "with great excitement"],
+    "options": [
+      "very rarely",
+      "every single month",
+      "during winter nights",
+      "with great excitement"
+    ],
     "answer": 0,
     "explanation": "The idiom 'once in a blue moon' means happening very seldom or rarely.",
     "verified": true,
@@ -693,7 +858,12 @@
     "id": "lang-058",
     "topic": "comprehension",
     "question": "Which word means the OPPOSITE of 'ancient'?",
-    "options": ["antique", "historic", "sacred", "modern"],
+    "options": [
+      "antique",
+      "historic",
+      "sacred",
+      "modern"
+    ],
     "answer": 3,
     "explanation": "'Modern' refers to present or recent times, the antonym of 'ancient' (very old).",
     "verified": true,
@@ -703,7 +873,12 @@
     "id": "lang-059",
     "topic": "comprehension",
     "question": "Which word correctly replaces the phrase 'called off' in: 'The strike was called off after talks succeeded.'?",
-    "options": ["extended", "delayed", "cancelled", "announced"],
+    "options": [
+      "extended",
+      "delayed",
+      "cancelled",
+      "announced"
+    ],
     "answer": 2,
     "explanation": "'Call off' means to cancel a planned event or action.",
     "verified": true,
@@ -713,10 +888,615 @@
     "id": "lang-060",
     "topic": "comprehension",
     "question": "Choose the correct meaning of 'harbour' as used in: 'Do not harbour resentment against your friends.'",
-    "options": ["a place where ships dock", "keep or hold in the mind", "forget completely", "share openly"],
+    "options": [
+      "a place where ships dock",
+      "keep or hold in the mind",
+      "forget completely",
+      "share openly"
+    ],
     "answer": 1,
     "explanation": "As a verb here, 'harbour' means to keep or nurse a feeling such as resentment over time.",
     "verified": true,
     "source": "icse-class-10-english-lang-2025"
+  },
+  {
+    "id": "lang-061",
+    "topic": "comprehension",
+    "question": "Choose the correct meaning of 'grave' as used in: 'The doctor wore a grave expression as he stepped out of the ward.'",
+    "options": [
+      "cheerful and relaxed",
+      "serious and solemn",
+      "burial place",
+      "deeply exhausted"
+    ],
+    "answer": 1,
+    "explanation": "Used as an adjective describing an expression, 'grave' means serious, solemn, or giving cause for alarm.",
+    "verified": true,
+    "source": "icse-class-10-english-lang-2026"
+  },
+  {
+    "id": "lang-062",
+    "topic": "comprehension",
+    "question": "Which word means the OPPOSITE of 'timid'?",
+    "options": [
+      "nervous",
+      "shy",
+      "bold",
+      "gentle"
+    ],
+    "answer": 2,
+    "explanation": "'Timid' means lacking courage or confidence; its antonym is 'bold' (confident and courageous).",
+    "verified": true,
+    "source": "icse-class-10-english-lang-2023"
+  },
+  {
+    "id": "lang-063",
+    "topic": "comprehension",
+    "question": "Which word is closest in meaning to 'meticulous' as used in: 'She kept meticulous records of every lab experiment.'",
+    "options": [
+      "careless",
+      "careful and thorough",
+      "incomplete",
+      "hurried"
+    ],
+    "answer": 1,
+    "explanation": "'Meticulous' means showing great attention to detail — careful, precise, and thorough.",
+    "verified": true,
+    "source": "icse-class-10-specimen-english-lang-2027"
+  },
+  {
+    "id": "lang-064",
+    "topic": "comprehension",
+    "question": "What does the idiom 'burn the midnight oil' mean in: 'Before the final examinations, Aarav used to burn the midnight oil.'?",
+    "options": [
+      "waste lamp fuel carelessly",
+      "study or work late into the night",
+      "wake up very early at dawn",
+      "sleep soundly through the night"
+    ],
+    "answer": 1,
+    "explanation": "The idiom 'burn the midnight oil' means to study or work late into the night.",
+    "verified": true,
+    "source": "icse-class-10-english-lang-2022"
+  },
+  {
+    "id": "lang-065",
+    "topic": "comprehension",
+    "question": "Read the extract: 'Despite three failed prototypes, Meera smiled and sketched a fourth design. \"Every mistake ruled out one wrong path,\" she told her team.' What tone does Meera display?",
+    "options": [
+      "bitter and resentful",
+      "anxious and defeated",
+      "optimistic and determined",
+      "indifferent and bored"
+    ],
+    "answer": 2,
+    "explanation": "Smiling after setbacks and framing failures as progress reflects an optimistic and determined attitude.",
+    "verified": true,
+    "source": "icse-class-10-specimen-english-lang-2027"
+  },
+  {
+    "id": "lang-066",
+    "topic": "comprehension",
+    "question": "Choose the correct meaning of 'bear' as used in: 'I cannot bear the constant noise from the construction site next door.'",
+    "options": [
+      "carry a heavy load",
+      "give birth to",
+      "endure or tolerate",
+      "turn sharply"
+    ],
+    "answer": 2,
+    "explanation": "In this context, 'bear' means to tolerate or endure something unpleasant.",
+    "verified": true,
+    "source": "icse-class-10-english-lang-2021"
+  },
+  {
+    "id": "lang-067",
+    "topic": "comprehension",
+    "question": "Which word means the OPPOSITE of 'transparent'?",
+    "options": [
+      "clear",
+      "fragile",
+      "glossy",
+      "opaque"
+    ],
+    "answer": 3,
+    "explanation": "'Opaque' means not allowing light to pass through, which is the direct opposite of 'transparent'.",
+    "verified": true,
+    "source": "icse-class-10-english-lang-2020"
+  },
+  {
+    "id": "lang-068",
+    "topic": "comprehension",
+    "question": "Choose the correct meaning of 'weathered' as used in: 'The old lighthouse had weathered decades of fierce coastal storms.'",
+    "options": [
+      "predicted accurately",
+      "survived without destruction",
+      "grown stronger every year",
+      "caused severe damage"
+    ],
+    "answer": 1,
+    "explanation": "As a verb here, 'weathered' means came safely through or endured difficult conditions.",
+    "verified": true,
+    "source": "icse-class-10-english-lang-2019"
+  },
+  {
+    "id": "lang-069",
+    "topic": "synthesis",
+    "question": "Join without using and, but or so: 'The fog was very dense. The flights could not take off.'",
+    "options": [
+      "The fog was so dense that the flights could not take off.",
+      "The fog was very dense, so the flights could not take off.",
+      "The fog was too dense that the flights could not take off.",
+      "Although the fog was dense, the flights could not take off."
+    ],
+    "answer": 0,
+    "explanation": "'so + adjective + that + result clause' correctly expresses cause and effect without using 'and', 'but', or 'so' as a coordinating conjunction.",
+    "verified": true,
+    "source": "icse-class-10-english-lang-2023"
+  },
+  {
+    "id": "lang-070",
+    "topic": "synthesis",
+    "question": "Join without using and, but or so: 'Hurry up. You will miss the last train.'",
+    "options": [
+      "Unless you hurry up, you will not miss the last train.",
+      "Unless you hurry up, you will miss the last train.",
+      "If you hurry up, you will miss the last train.",
+      "Hurry up, so you will not miss the last train."
+    ],
+    "answer": 1,
+    "explanation": "'Unless' means 'if not': if you do not hurry up, you will miss the last train.",
+    "verified": true,
+    "source": "icse-class-10-english-lang-2022"
+  },
+  {
+    "id": "lang-071",
+    "topic": "synthesis",
+    "question": "Join without using and, but or so: 'Take an umbrella. It might rain in the evening.'",
+    "options": [
+      "Take an umbrella lest it should not rain in the evening.",
+      "Take an umbrella so it might rain in the evening.",
+      "Take an umbrella lest it should rain in the evening.",
+      "Take an umbrella unless it should rain in the evening."
+    ],
+    "answer": 2,
+    "explanation": "'Lest' means 'for fear that' and is already negative, so it is followed by 'should' (never 'should not').",
+    "verified": true,
+    "source": "icse-class-10-english-lang-2021"
+  },
+  {
+    "id": "lang-072",
+    "topic": "synthesis",
+    "question": "Join without using and, but or so: 'He completed the report. He submitted it to the director.'",
+    "options": [
+      "Having completed the report, he submitted it to the director.",
+      "He completed the report and submitted it to the director.",
+      "Having submitted the report, he completed it to the director.",
+      "Completing to the director, he submitted the report."
+    ],
+    "answer": 0,
+    "explanation": "The perfect participle 'Having completed' preserves the exact order of the two completed actions.",
+    "verified": true,
+    "source": "icse-class-10-english-lang-2020"
+  },
+  {
+    "id": "lang-073",
+    "topic": "synthesis",
+    "question": "Join without using and, but or so: 'You can take the blue bus. You can take the metro.'",
+    "options": [
+      "You can take neither the blue bus nor the metro.",
+      "You can take either the blue bus or the metro.",
+      "You can take either the blue bus nor the metro.",
+      "You can take both the blue bus or the metro."
+    ],
+    "answer": 1,
+    "explanation": "The correlative conjunction 'either ... or' joins two positive alternatives cleanly.",
+    "verified": true,
+    "source": "icse-class-10-english-lang-2019"
+  },
+  {
+    "id": "lang-074",
+    "topic": "synthesis",
+    "question": "Join without using and, but or so: 'Yesterday I lost my watch. It was a gift from my uncle.'",
+    "options": [
+      "Yesterday I lost my watch, who was a gift from my uncle.",
+      "Yesterday I lost my watch, whose was a gift from my uncle.",
+      "Yesterday I lost my watch, which was a gift from my uncle.",
+      "Yesterday I lost my watch, where was a gift from my uncle."
+    ],
+    "answer": 2,
+    "explanation": "The relative pronoun 'which' refers to a non-living object ('watch') and introduces the additional information.",
+    "verified": true,
+    "source": "icse-class-10-english-lang-2018"
+  },
+  {
+    "id": "lang-075",
+    "topic": "synthesis",
+    "question": "Join without using and, but or so: 'He tried very hard. He could not solve the puzzle.'",
+    "options": [
+      "Despite of trying very hard, he could not solve the puzzle.",
+      "Despite trying very hard, he could not solve the puzzle.",
+      "Because of trying very hard, he could not solve the puzzle.",
+      "He tried very hard, but he could not solve the puzzle."
+    ],
+    "answer": 1,
+    "explanation": "'Despite' takes a gerund or noun phrase directly (never 'despite of') to express contrast.",
+    "verified": true,
+    "source": "icse-class-10-specimen-english-lang-2027"
+  },
+  {
+    "id": "lang-076",
+    "topic": "synthesis",
+    "question": "Join without using and, but or so: 'The rain stopped. The children ran out to play.'",
+    "options": [
+      "As soon as the rain stopped, the children ran out to play.",
+      "The rain stopped and the children ran out to play.",
+      "While the rain stopped, the children ran out to play.",
+      "Before the rain stopped, the children ran out to play."
+    ],
+    "answer": 0,
+    "explanation": "'As soon as' accurately shows that the second action happened immediately after the first.",
+    "verified": true,
+    "source": "icse-class-10-english-lang-2023"
+  },
+  {
+    "id": "lang-077",
+    "topic": "transformation",
+    "question": "No other metal is as useful as iron. (Use: 'most useful')",
+    "options": [
+      "Iron is one of the most useful metals.",
+      "Iron is the most useful metal.",
+      "Iron is more useful than any metal.",
+      "Iron is most useful than all other metals."
+    ],
+    "answer": 1,
+    "explanation": "'No other X is as + positive + as Y' converts directly to the superlative 'Y is the + superlative + X'.",
+    "verified": true,
+    "source": "icse-class-10-english-lang-2023"
+  },
+  {
+    "id": "lang-078",
+    "topic": "transformation",
+    "question": "He is very generous to help everyone. (Begin with: How…)",
+    "options": [
+      "How generous is he to help everyone!",
+      "How very generous he is to help everyone!",
+      "How generous he is to help everyone!",
+      "How he is generous to help everyone!"
+    ],
+    "answer": 2,
+    "explanation": "An exclamatory sentence beginning with 'How' drops 'very' and keeps statement word order ('he is').",
+    "verified": true,
+    "source": "icse-class-10-english-lang-2022"
+  },
+  {
+    "id": "lang-079",
+    "topic": "transformation",
+    "question": "The committee has approved the new policy. (Begin with: The new policy…)",
+    "options": [
+      "The new policy had been approved by the committee.",
+      "The new policy is approved by the committee.",
+      "The new policy has been approved by the committee.",
+      "The new policy was approved by the committee."
+    ],
+    "answer": 2,
+    "explanation": "Present perfect active ('has approved') becomes present perfect passive ('has been approved').",
+    "verified": true,
+    "source": "icse-class-10-english-lang-2021"
+  },
+  {
+    "id": "lang-080",
+    "topic": "transformation",
+    "question": "She rarely visits her hometown these days. (Choose the correct question tag.)",
+    "options": [
+      "She rarely visits her hometown these days, doesn't she?",
+      "She rarely visits her hometown these days, does she?",
+      "She rarely visits her hometown these days, did she?",
+      "She rarely visits her hometown these days, isn't she?"
+    ],
+    "answer": 1,
+    "explanation": "'Rarely' is a negative adverb, so the sentence takes a positive question tag ('does she?').",
+    "verified": true,
+    "source": "icse-class-10-specimen-english-lang-2027"
+  },
+  {
+    "id": "lang-081",
+    "topic": "transformation",
+    "question": "The doctor said to the patient, “Take this medicine twice a day.” (Begin with: The doctor advised…)",
+    "options": [
+      "The doctor advised the patient to take this medicine twice a day.",
+      "The doctor advised the patient that take that medicine twice a day.",
+      "The doctor advised the patient to take that medicine twice a day.",
+      "The doctor advised the patient for taking that medicine twice a day."
+    ],
+    "answer": 2,
+    "explanation": "Indirect commands use 'advised + object + to + base verb' and shift 'this' to 'that'.",
+    "verified": true,
+    "source": "icse-class-10-english-lang-2020"
+  },
+  {
+    "id": "lang-082",
+    "topic": "transformation",
+    "question": "If you do not water the plants, they will wither. (Begin with: Unless…)",
+    "options": [
+      "Unless you do not water the plants, they will wither.",
+      "Unless you water the plants, they will not wither.",
+      "Unless you water the plants, they will wither.",
+      "Unless you watered the plants, they would wither."
+    ],
+    "answer": 2,
+    "explanation": "'Unless' replaces 'If ... not' without repeating the negative inside the same clause.",
+    "verified": true,
+    "source": "icse-class-10-english-lang-2019"
+  },
+  {
+    "id": "lang-083",
+    "topic": "transformation",
+    "question": "He is so weak that he cannot walk without support. (Use: 'too')",
+    "options": [
+      "He is too weak for walking without support.",
+      "He is too weak to walk without support.",
+      "He is too weak that he cannot walk without support.",
+      "He is too weak not to walk without support."
+    ],
+    "answer": 1,
+    "explanation": "'so + adjective + that + cannot + verb' converts cleanly to 'too + adjective + to + verb'.",
+    "verified": true,
+    "source": "icse-class-10-english-lang-2018"
+  },
+  {
+    "id": "lang-084",
+    "topic": "transformation",
+    "question": "Everyone was impressed by her singing. (Begin with: Her singing…)",
+    "options": [
+      "Her singing impresses everyone.",
+      "Her singing had impressed everyone.",
+      "Her singing impressed everyone.",
+      "Her singing was impressing everyone."
+    ],
+    "answer": 2,
+    "explanation": "Simple past passive ('was impressed') changes to simple past active ('impressed').",
+    "verified": true,
+    "source": "icse-class-10-english-lang-2023"
+  },
+  {
+    "id": "lang-085",
+    "topic": "prepositions",
+    "question": "All employees are expected to comply _____ the safety guidelines.",
+    "options": [
+      "to",
+      "with",
+      "by",
+      "from"
+    ],
+    "answer": 1,
+    "explanation": "The verb 'comply' takes the preposition 'with' (whereas 'abide' takes 'by').",
+    "verified": true,
+    "source": "icse-class-10-english-lang-2023"
+  },
+  {
+    "id": "lang-086",
+    "topic": "prepositions",
+    "question": "My elder brother is three years senior _____ me in college.",
+    "options": [
+      "than",
+      "from",
+      "to",
+      "over"
+    ],
+    "answer": 2,
+    "explanation": "Latin comparatives like 'senior', 'junior', 'superior', and 'inferior' take 'to', never 'than'.",
+    "verified": true,
+    "source": "icse-class-10-english-lang-2022"
+  },
+  {
+    "id": "lang-087",
+    "topic": "prepositions",
+    "question": "The doctor advised him to abstain _____ fried and sugary food.",
+    "options": [
+      "of",
+      "from",
+      "with",
+      "against"
+    ],
+    "answer": 1,
+    "explanation": "The fixed collocation is 'abstain from' something (avoid or refrain from it).",
+    "verified": true,
+    "source": "icse-class-10-english-lang-2021"
+  },
+  {
+    "id": "lang-088",
+    "topic": "prepositions",
+    "question": "Priya is exceptionally good _____ solving algebraic puzzles.",
+    "options": [
+      "in",
+      "at",
+      "with",
+      "for"
+    ],
+    "answer": 1,
+    "explanation": "We use 'good at' when referring to a skill or subject.",
+    "verified": true,
+    "source": "icse-class-10-specimen-english-lang-2027"
+  },
+  {
+    "id": "lang-089",
+    "topic": "prepositions",
+    "question": "My parents insisted _____ attending the school annual day.",
+    "options": [
+      "on",
+      "at",
+      "for",
+      "with"
+    ],
+    "answer": 0,
+    "explanation": "The verb 'insist' is followed by the preposition 'on' (or 'upon') before a noun or gerund.",
+    "verified": true,
+    "source": "icse-class-10-english-lang-2020"
+  },
+  {
+    "id": "lang-090",
+    "topic": "prepositions",
+    "question": "The climate of Shimla is quite different _____ that of Mumbai.",
+    "options": [
+      "with",
+      "by",
+      "from",
+      "to"
+    ],
+    "answer": 2,
+    "explanation": "In standard formal and ICSE usage, 'different' is followed by 'from'.",
+    "verified": true,
+    "source": "icse-class-10-english-lang-2019"
+  },
+  {
+    "id": "lang-091",
+    "topic": "prepositions",
+    "question": "The old bridge collapsed _____ the weight of the heavy truck.",
+    "options": [
+      "under",
+      "over",
+      "beside",
+      "across"
+    ],
+    "answer": 0,
+    "explanation": "We say something collapses 'under' the weight or pressure of a heavy load.",
+    "verified": true,
+    "source": "icse-class-10-english-lang-2018"
+  },
+  {
+    "id": "lang-092",
+    "topic": "prepositions",
+    "question": "She divided the box of chocolates _____ her four cousins.",
+    "options": [
+      "between",
+      "among",
+      "through",
+      "against"
+    ],
+    "answer": 1,
+    "explanation": "'Among' is used when dividing or sharing among more than two people ('between' is generally for two).",
+    "verified": true,
+    "source": "icse-class-10-english-lang-2023"
+  },
+  {
+    "id": "lang-093",
+    "topic": "grammar",
+    "question": "Bread and butter _____ his favourite breakfast every morning.",
+    "options": [
+      "are",
+      "were",
+      "is",
+      "have been"
+    ],
+    "answer": 2,
+    "explanation": "When two nouns linked by 'and' refer to a single idea or dish ('bread and butter'), they take a singular verb ('is').",
+    "verified": true,
+    "source": "icse-class-10-english-lang-2023"
+  },
+  {
+    "id": "lang-094",
+    "topic": "grammar",
+    "question": "One of my closest friends _____ visiting us tomorrow evening.",
+    "options": [
+      "are",
+      "is",
+      "were",
+      "have been"
+    ],
+    "answer": 1,
+    "explanation": "The subject is 'One' (singular), not 'friends', so it takes the singular verb 'is'.",
+    "verified": true,
+    "source": "icse-class-10-english-lang-2022"
+  },
+  {
+    "id": "lang-095",
+    "topic": "grammar",
+    "question": "A bouquet of fresh roses _____ placed on the teacher's desk.",
+    "options": [
+      "were",
+      "was",
+      "are",
+      "have been"
+    ],
+    "answer": 1,
+    "explanation": "The head noun 'bouquet' is singular, so the verb must be singular ('was').",
+    "verified": true,
+    "source": "icse-class-10-english-lang-2021"
+  },
+  {
+    "id": "lang-096",
+    "topic": "grammar",
+    "question": "The teacher asked the students to _____ the difficult words in a dictionary.",
+    "options": [
+      "look after",
+      "look up",
+      "look down",
+      "look into"
+    ],
+    "answer": 1,
+    "explanation": "'Look up' means to search for information or a word in a reference book or dictionary.",
+    "verified": true,
+    "source": "icse-class-10-specimen-english-lang-2027"
+  },
+  {
+    "id": "lang-097",
+    "topic": "grammar",
+    "question": "He admitted _____ the glass vase by mistake.",
+    "options": [
+      "to break",
+      "break",
+      "breaking",
+      "broken"
+    ],
+    "answer": 2,
+    "explanation": "The verb 'admit' is followed by a gerund ('breaking'), not a bare infinitive or 'to'-infinitive.",
+    "verified": true,
+    "source": "icse-class-10-english-lang-2020"
+  },
+  {
+    "id": "lang-098",
+    "topic": "grammar",
+    "question": "While Meera _____ her homework, the power suddenly went out.",
+    "options": [
+      "is doing",
+      "has done",
+      "was doing",
+      "does"
+    ],
+    "answer": 2,
+    "explanation": "An ongoing past action interrupted by another past event ('went out') takes the past continuous tense ('was doing').",
+    "verified": true,
+    "source": "icse-class-10-english-lang-2019"
+  },
+  {
+    "id": "lang-099",
+    "topic": "grammar",
+    "question": "You _____ wear a helmet while riding a two-wheeler for your own safety.",
+    "options": [
+      "ought",
+      "should",
+      "might",
+      "could"
+    ],
+    "answer": 1,
+    "explanation": "'Should' gives advice directly with a bare infinitive ('wear'); 'ought' would require 'to' before 'wear'.",
+    "verified": true,
+    "source": "icse-class-10-english-lang-2018"
+  },
+  {
+    "id": "lang-100",
+    "topic": "grammar",
+    "question": "The latest news about the board results _____ been announced on the portal.",
+    "options": [
+      "have",
+      "were",
+      "has",
+      "are"
+    ],
+    "answer": 2,
+    "explanation": "'News' is an uncountable singular noun, so it always takes a singular verb ('has been announced').",
+    "verified": true,
+    "source": "icse-class-10-english-lang-2023"
   }
 ]

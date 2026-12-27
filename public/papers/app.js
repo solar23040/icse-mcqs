@@ -28,6 +28,7 @@
     navTabs: document.querySelectorAll(".nav-tab"),
     views: {
       papers: document.getElementById("view-papers"),
+      search: document.getElementById("view-search"),
       archive: document.getElementById("view-archive"),
       rules: document.getElementById("view-rules")
     },
@@ -45,6 +46,7 @@
     jsonPaperLink: document.getElementById("json-paper-link"),
     printBtn: document.getElementById("print-paper"),
     paperContainer: document.getElementById("paper-container"),
+    searchContainer: document.getElementById("search-container"),
     archiveContainer: document.getElementById("archive-container"),
     rulesContainer: document.getElementById("rules-container")
   };
@@ -880,6 +882,24 @@
     renderPaper();
     renderArchive();
     renderRules();
+    if (window.ICSESearch && el.searchContainer) {
+      window.ICSESearch.renderSearchView(el.searchContainer, {
+        onJumpToPaper(subjectId, setIdx) {
+          state.view = "papers";
+          state.subject = subjectId;
+          state.setIndex = setIdx || 0;
+          delete state.generatedPapers[subjectId];
+          state.allAnswersOpen = false;
+          resetTimer(false);
+          el.navTabs.forEach((t) => t.classList.toggle("active", t.dataset.view === "papers"));
+          Object.keys(el.views).forEach((k) => {
+            el.views[k].classList.toggle("active", k === "papers");
+          });
+          renderPaper();
+          window.scrollTo({ top: 0, behavior: "smooth" });
+        }
+      });
+    }
     bindEvents();
   }
 
