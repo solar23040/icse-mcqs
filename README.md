@@ -95,7 +95,9 @@ Only answered questions are written to stats, mastery, mistakes, and the leaderb
 - **Biology** (Science Paper 3, Code 523 — 80m, 2 hrs; stomatal apparatus SVG)
 - **Mass Media & Communication** (Code 901 — 100m theory, 2 hrs; communication cycle & Rule of Thirds SVGs)
 
-Clicking **Refresh Paper** inside `/papers/` runs a deterministic seeded reshuffler (`public/papers/generator.js`) backed by `public/papers/data/syllabus-rules.js` and `public/papers/data/reshuffle-pool.js` (913 real ICSE MCQs exported from `src/data/*.json`). It enforces each subject's 2027-compatible year window, cuts any discontinued/out-of-syllabus items, swaps in equal-mark replacements to preserve exact `80/80` (`100/100` for PE & Mass Media) marks, shows the generation seed & blended years, and lets you restore the original compiled set in one click. Re-run `node scripts/build-papers-pool.mjs` after adding new MCQs to `src/data/`.
+Clicking **Refresh Paper** inside `/papers/` runs a deterministic seeded reshuffler (`public/papers/generator.js`) backed by `public/papers/data/syllabus-rules.js` and `public/papers/data/reshuffle-pool.js` (1019 real ICSE MCQs exported from `src/data/*.json`). It enforces each subject's 2027-compatible year window, cuts any discontinued/out-of-syllabus items, swaps in equal-mark replacements to preserve exact `80/80` (`100/100` for PE & Mass Media) marks, shows the generation seed & blended years, and lets you restore the original compiled set in one click. Re-run `node scripts/build-papers-pool.mjs` after adding new MCQs to `src/data/`.
+
+The **Chapter Search** tab (`public/papers/search.js`) lets you search any chapter or keyword across all 12 subjects — surfacing both structured 80m/100m compiled paper questions and deduplicated board/specimen MCQs, with quick chapter chips, year/type filters, interactive MCQ checking, and answer toggles.
 
 ## Weekly summary
 
