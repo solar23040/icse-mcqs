@@ -398,6 +398,9 @@
       const isActive = btn.dataset.subject === state.subject;
       btn.classList.toggle("active", isActive);
       btn.setAttribute("aria-selected", String(isActive));
+      if (isActive && typeof btn.scrollIntoView === "function" && window.innerWidth <= 640) {
+        btn.scrollIntoView({ behavior: "smooth", inline: "center", block: "nearest" });
+      }
     });
 
     // English explanatory note
