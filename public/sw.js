@@ -9,7 +9,7 @@
  * Bump VERSION whenever the caching strategy changes. Old caches are removed
  * on activation.
  */
-const VERSION = 'v2';
+const VERSION = 'v3';
 const SHELL_CACHE = `icse-shell-${VERSION}`;
 const PAGES_CACHE = `icse-pages-${VERSION}`;
 const ASSETS_CACHE = `icse-assets-${VERSION}`;
