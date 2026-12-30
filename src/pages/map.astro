@@ -1,0 +1,16 @@
+---
+import Base from '../layouts/Base.astro';
+import IndiaMapQuiz from '../components/map/IndiaMapQuiz.svelte';
+---
+
+<Base title="Interactive India Map Quiz" description="Practise ICSE Class 10 Geography Question 2 (10 marks) with an interactive India outline map quiz and Study Atlas covering mountains, rivers, coasts, plateaus, cities, and dams.">
+  <section class="mb-6 max-w-2xl">
+    <p class="text-sm font-semibold uppercase tracking-widest text-emerald-600 dark:text-emerald-400">Geography Q2 · 10 Marks</p>
+    <h1 class="mt-2 text-3xl font-bold tracking-tight sm:text-4xl">Interactive India Map Quiz</h1>
+    <p class="mt-2 text-base leading-relaxed text-slate-600 dark:text-slate-400">
+      Tap to locate <strong>28 high-yield ICSE board map items</strong> — mountains, rivers, coasts, plateaus, ports &amp; dams — or switch to <strong>Study Atlas</strong> mode to revise every clue.
+    </p>
+  </section>
+
+  <IndiaMapQuiz client:load />
+</Base>

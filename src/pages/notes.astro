@@ -1,0 +1,16 @@
+---
+import Base from '../layouts/Base.astro';
+import CheatSheets from '../components/notes/CheatSheets.svelte';
+---
+
+<Base title="Cheat Sheets & Formulas" description="Quick-revision ICSE Class 10 (2027) cheat sheets for Physics, Chemistry, Mathematics, and Biology — formulas, SI units, precipitate colours, industrial processes, and endocrine tables.">
+  <section class="mb-6 max-w-2xl print:hidden">
+    <p class="text-sm font-semibold uppercase tracking-widest text-indigo-600 dark:text-indigo-400">Quick Revision</p>
+    <h1 class="mt-2 text-3xl font-bold tracking-tight sm:text-4xl">Formula &amp; Concept Cheat Sheets</h1>
+    <p class="mt-2 text-base leading-relaxed text-slate-600 dark:text-slate-400">
+      Printable, offline-ready one-stop reference sheets for <strong>Physics</strong>, <strong>Chemistry</strong>, <strong>Maths</strong>, and <strong>Biology</strong>.
+    </p>
+  </section>
+
+  <CheatSheets client:load />
+</Base>
