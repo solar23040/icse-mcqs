@@ -63,26 +63,46 @@ const pageTitle = title ? `${title} | ICSE 10 MCQs` : 'ICSE Class 10 MCQ Practic
     </a>
 
     <header class="sticky top-0 z-40 border-b border-slate-200 bg-slate-50/90 backdrop-blur dark:border-slate-800 dark:bg-slate-950/90">
-      <div class="mx-auto flex w-full max-w-5xl items-center justify-between gap-4 px-4 py-3">
-        <a href="/" class="flex items-center gap-2 rounded-lg text-sm font-semibold tracking-tight text-slate-900 dark:text-slate-100">
+      <div class="mx-auto flex w-full max-w-5xl items-center justify-between gap-2 px-3 py-2.5 sm:gap-4 sm:px-4 sm:py-3">
+        <a href="/" class="flex shrink-0 items-center gap-2 rounded-lg text-sm font-semibold tracking-tight text-slate-900 dark:text-slate-100">
           <span class="grid h-8 w-8 place-items-center rounded-lg bg-indigo-600 text-sm font-bold text-white dark:bg-indigo-500">
             10
           </span>
-          <span>ICSE MCQs</span>
+          <span class="hidden sm:inline">ICSE MCQs</span>
         </a>
-        <div class="flex items-center gap-2">
+        <div class="flex min-w-0 items-center gap-1 overflow-x-auto sm:gap-2">
           <a
             href="/papers/"
-            class="flex items-center gap-1.5 rounded-lg px-2.5 py-1 text-sm font-semibold text-slate-700 transition-colors hover:bg-slate-200/70 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-indigo-500 dark:text-slate-200 dark:hover:bg-slate-800"
+            class="flex shrink-0 items-center gap-1.5 rounded-lg px-2 py-1 text-sm font-semibold text-slate-700 transition-colors hover:bg-slate-200/70 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-indigo-500 dark:text-slate-200 dark:hover:bg-slate-800 sm:px-2.5"
             title="Compiled 2027 Board-Pattern Papers"
+            aria-label="Compiled 2027 Board-Pattern Papers"
           >
             <span aria-hidden="true">📄</span>
             <span class="hidden sm:inline">Papers</span>
           </a>
           <a
+            href="/notes"
+            class="flex shrink-0 items-center gap-1.5 rounded-lg px-2 py-1 text-sm font-semibold text-slate-700 transition-colors hover:bg-slate-200/70 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-indigo-500 dark:text-slate-200 dark:hover:bg-slate-800 sm:px-2.5"
+            title="Formula & Concept Cheat Sheets"
+            aria-label="Formula & Concept Cheat Sheets"
+          >
+            <span aria-hidden="true">📘</span>
+            <span class="hidden sm:inline">Notes</span>
+          </a>
+          <a
+            href="/map"
+            class="flex shrink-0 items-center gap-1.5 rounded-lg px-2 py-1 text-sm font-semibold text-slate-700 transition-colors hover:bg-slate-200/70 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-indigo-500 dark:text-slate-200 dark:hover:bg-slate-800 sm:px-2.5"
+            title="Interactive India Map Quiz"
+            aria-label="Interactive India Map Quiz"
+          >
+            <span aria-hidden="true">🗺️</span>
+            <span class="hidden sm:inline">Map</span>
+          </a>
+          <a
             href="/profile"
-            class="flex items-center gap-1.5 rounded-lg px-2.5 py-1 text-sm font-semibold text-slate-700 transition-colors hover:bg-slate-200/70 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-indigo-500 dark:text-slate-200 dark:hover:bg-slate-800"
+            class="flex shrink-0 items-center gap-1.5 rounded-lg px-2 py-1 text-sm font-semibold text-slate-700 transition-colors hover:bg-slate-200/70 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-indigo-500 dark:text-slate-200 dark:hover:bg-slate-800 sm:px-2.5"
             title="My Profile & Stats"
+            aria-label="My Profile & Stats"
           >
             <span aria-hidden="true">👤</span>
             <span class="hidden sm:inline">Profile</span>
@@ -90,7 +110,7 @@ const pageTitle = title ? `${title} | ICSE 10 MCQs` : 'ICSE Class 10 MCQ Practic
           <HeaderGame client:load />
           <a
             href="/settings"
-            class="inline-flex h-10 items-center gap-2 rounded-full border border-slate-300 px-3 text-sm font-semibold text-slate-700 transition-colors hover:bg-slate-200/70 dark:border-slate-700 dark:text-slate-200 dark:hover:bg-slate-800"
+            class="inline-flex h-9 shrink-0 items-center gap-2 rounded-full border border-slate-300 px-2.5 text-sm font-semibold text-slate-700 transition-colors hover:bg-slate-200/70 dark:border-slate-700 dark:text-slate-200 dark:hover:bg-slate-800 sm:h-10 sm:px-3"
             aria-label="Settings"
             title="Settings"
           >
@@ -119,6 +139,12 @@ const pageTitle = title ? `${title} | ICSE 10 MCQs` : 'ICSE Class 10 MCQ Practic
         <div class="flex flex-wrap items-center gap-4">
           <a href="/papers/" class="font-semibold text-indigo-600 underline-offset-4 hover:underline dark:text-indigo-400">
             2027 Papers
+          </a>
+          <a href="/notes" class="font-semibold text-indigo-600 underline-offset-4 hover:underline dark:text-indigo-400">
+            Cheat Sheets
+          </a>
+          <a href="/map" class="font-semibold text-indigo-600 underline-offset-4 hover:underline dark:text-indigo-400">
+            India Map
           </a>
           <a href="/settings" class="font-semibold text-indigo-600 underline-offset-4 hover:underline dark:text-indigo-400">
             Accounts &amp; sync

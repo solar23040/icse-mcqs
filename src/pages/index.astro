@@ -65,6 +65,36 @@ const allQuestionIds = Object.values(questionIds).flat();
     </span>
   </a>
 
+  <div class="mb-8 grid gap-4 sm:grid-cols-2">
+    <a
+      href="/notes"
+      class="flex flex-col justify-between gap-3 rounded-3xl border border-violet-200 bg-violet-50 p-5 transition-colors hover:border-violet-400 hover:bg-violet-100 dark:border-violet-500/40 dark:bg-violet-950/30 dark:hover:border-violet-400 dark:hover:bg-violet-950/50"
+    >
+      <div>
+        <p class="text-xs font-semibold uppercase tracking-wide text-violet-700 dark:text-violet-300">Quick Revision</p>
+        <p class="mt-1 text-lg font-bold tracking-tight">Formula &amp; Concept Cheat Sheets</p>
+        <p class="mt-1 text-sm text-violet-900/80 dark:text-violet-200/80">
+          Printable 1-page cards for Physics, Chemistry, Maths &amp; Biology — formulas, precipitates, processes &amp; hormones.
+        </p>
+      </div>
+      <span class="text-sm font-semibold text-violet-700 dark:text-violet-300">Open cheat sheets →</span>
+    </a>
+
+    <a
+      href="/map"
+      class="flex flex-col justify-between gap-3 rounded-3xl border border-emerald-200 bg-emerald-50 p-5 transition-colors hover:border-emerald-400 hover:bg-emerald-100 dark:border-emerald-500/40 dark:bg-emerald-950/30 dark:hover:border-emerald-400 dark:hover:bg-emerald-950/50"
+    >
+      <div>
+        <p class="text-xs font-semibold uppercase tracking-wide text-emerald-700 dark:text-emerald-300">Geography Q2 · 10 Marks</p>
+        <p class="mt-1 text-lg font-bold tracking-tight">Interactive India Map Quiz</p>
+        <p class="mt-1 text-sm text-emerald-900/80 dark:text-emerald-200/80">
+          Tap 28 board-exam map locations — mountains, rivers, coasts, plateaus, ports &amp; dams — or revise in Study Atlas mode.
+        </p>
+      </div>
+      <span class="text-sm font-semibold text-emerald-700 dark:text-emerald-300">Open map quiz →</span>
+    </a>
+  </div>
+
   <LeaderboardPanel client:load />
 
   <SubjectGrid client:load subjects={SUBJECTS} questionIds={questionIds} />
